@@ -447,6 +447,16 @@
 
 ---
 
+## 2026-11-30 llbean-capacity-guide 新規（campkit-20261130-N101）
+
+- **変更記録（効果測定用）**: 2026-11-30 llbean-capacity-guide 新規／狙いKW llbean リュック 30l・40l（l.l.bean リュック・llbean リュック・エルエルビーン リュック 何リットル）／基準: llbean-backpack 28日 クリック11・表示253・平均9.7位（実行側で GSC から取得・`_tasks/data-campkit-gsc-page-28d-20261123.tsv`。data/ に GSC ファイル無し）（カニバリ確認: llbean-backpack・backpack-35l・backpack-40l。backpack-35l・backpack-40l は L.L.Bean の製品を扱っていない＝grep 0件。llbean-backpack とはモデル紹介／容量早見で役割分担）。GSC 該当クエリ（`_tasks/data-campkit-gsc-qp-28d-20261123.tsv`・すべて llbean-backpack が受けている）: llbean リュック 30l 表示17・9.7位／llbean リュック 40l 15・8.9位／llbean リュック 12・11.1位（クリック1）／l.l.bean リュック 10・11.2位／l.l.bean 読み方 5・10.4位／l.l.bean バックパック 4・11.0位／llビーン リュック 3・18.0位（クリック1）／エルエル ビーン リュック 30l 3・13.0位（クリック1）／llbean ブック パック 大人 2・11.0位／ほか表示1の5行（ll bean リュック・l l bean リュック・llbean comfort carry laptop pack・llbean リュック 20l・llbean読み方）。計14行・表示76・クリック3。
+- **狙い**: 上位（BE-PAL の30L台リュック15選・BE-PAL のL.L.Bean単品紹介・hinata・BAILA・zappos／llbean.com の30Lモデル）は単品紹介か海外サイトで、L.L.Bean の容量別の重量・サイズ・PC収納の早見や、国内の両モールで今買えるかの整理は無い（WebSearch の要約で確認）。「L.L.Bean 11モデルの容量早見表（18〜37L・販売状況つき）」と「30L・40L前後で今買える代わりのモデル」を主役にし、「L.L.Beanに30L／40Lはあるか」を FAQ の見出しにして狙いKWを受ける。
+- **変更内容**: 10製品（L.L.Bean 1／比較枠9）。2026-11-30 時点で L.L.Bean は楽天公式店・楽天ファッションともほぼ全モデル売切（一部404）、Amazon 公式ストアも30〜37Lは購入ボタンなしで、両モールで同色の新品が揃ったのはストアウェイ・ウルトラライト・ドローコード・デイ・パック18L（ブライトネイビー）のみ。比較枠はケルティ アーシャー25・ノース・フェイス ホットショット／BCヒューズボックス2・コロンビア パナシーア30L・コールマン ウォーカー33・ジャンスポーツ ビッグスチューデント／オデッセイ・アウトドアプロダクツ クラシック22L／ドットロゴ40L（同一ブランド2モデルまで）。全製品 楽天 hb.afl＋Amazon amazonAsin・card-name-vs-sku 10枚 OK。結論3行＋QuickPickMdx（ドローコード18L・パナシーア30L・ビッグスチューデント）、L.L.Bean容量早見表、用途別の容量目安表、比較表（容量・重量・サイズ・PC・楽天/Amazon税込・buy列）、容量帯別の製品解説、Tips5、見出し形式FAQ5問、選定基準と情報源、他の記事で比べる、まとめ。title「L.L.Bean（エルエルビーン）リュックは何リットル？容量18〜37Lの早見と30L・40Lで今買える10モデル【2026年】」。
+- **内部リンク**: 本文→既存 llbean-backpack・camp-backpack-capacity-guide・backpack-rain-cover・backpack-25l・backpack-35l・backpack-40l・outdoor-commute-backpack・jansport-backpack・northface-commute-backpack。被リンクは llbean-backpack（「L.L.Beanの他モデルと買える場所」の注記の後に1文）。updatedAt 不変。
+- **効果測定**: 2〜3週間後に本記事の表示・クリックと、「llbean リュック 30l／40l」の受け先・順位を確認する。llbean-backpack（9.7位）の順位が落ちていないかも併せて見る。L.L.Bean の再入荷があれば、容量早見表の販売状況とカードを更新する。
+
+---
+
 ## 2026-11-29 eastpak-backpack 新規 → jansport-backpack に差し替え（campkit-20261129-N100）
 
 - **変更記録（効果測定用）**: 2026-11-29 eastpak-backpack 新規（※実施は jansport-backpack に差し替え）／狙いKW イーストパック リュック → 差し替え後の狙いKW ジャンスポーツ リュック（JanSport リュック・ジャンスポーツ バックパック・ジャンスポーツ リュック 通勤／通学・ジャンスポーツ リュック 容量）／基準: outdoor-commute-backpack 28日 クリック5・表示78・平均7.5位、herschel-backpack クリック3・表示20・平均5.9位（参考: outdoorproducts-backpack 1・3・8.0位、osprey-daily-backpack 90・670・5.9位）（実行側で GSC から取得・`_tasks/data-campkit-gsc-page-28d-20261123.tsv`。data/ に GSC ファイル無し）（カニバリ確認: outdoor-commute-backpack・herschel-backpack・outdoorproducts-backpack。いずれもジャンスポーツ・イーストパックの製品を扱っていない＝grep 0件）。GSC 該当クエリ（`_tasks/data-campkit-gsc-qp-28d-20261123.tsv`）: 「イーストパック／eastpak」を含む行は0件。「ジャンスポーツ／jansport」は1行（「10l ジャンスポーツ リュック」→ camp-backpack-capacity-guide・表示1・平均4.0位）。
