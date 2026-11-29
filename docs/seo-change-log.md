@@ -447,6 +447,16 @@
 
 ---
 
+## 2026-11-30 osprey-farpoint-fairview 新規（campkit-20261130-N103）
+
+- **変更記録（効果測定用）**: 2026-11-30 osprey-farpoint-fairview 新規／狙いKW オスプレー ファーポイント・機内持ち込み（オスプレー フェアビュー・オスプレー 機内持ち込み・オスプレイ バックパック 機内持ち込み）／基準: osprey-travel-backpack 28日 クリック8・表示56・CTR 14.29%・平均7.1位（実行側で GSC から取得・`_tasks/data-campkit-gsc-page-28d-20261123.tsv`。data/ に GSC ファイル無し。travel-backpack-40l は同ファイルに行なし）（カニバリ確認: osprey-travel-backpack・travel-backpack-40l・backpack-40l。osprey-travel-backpack＝トランスポーター等を含む旅行日数別10選、travel-backpack-40l＝他ブランド横断の40L、本記事＝ファーポイント／フェアビューのシリーズだけを国内線・LCC・国際線の機内持ち込み目安と容量・重量・外寸・税込価格で早見、と役割分担。backpack-40l は旅行専用ではない40Lの総合）。GSC 該当クエリ（`_tasks/data-campkit-gsc-qp-28d-20261123.tsv`・すべて osprey-travel-backpack が受けている）: オスプレイ バック パック 機内持ち込み 表示2・7.5位（クリック1）／55×40×25 リュック 1・11.0位／オスプレー ポーター46 機内持ち込み 1・9.0位。「ファーポイント」「フェアビュー」を含むクエリは0行。
+- **狙い**: 上位（楽天カンパネラのファーポイント特集ページ・BE-PAL の機内持ち込みバッグ5選・ライフハッカーのファーポイント55紹介・REI／海外レビューのファーポイント40・フェアビュー40比較）は、40Lと55Lの2サイズ紹介か単品・英語レビューが中心で、シリーズ全体を国内線（55×40×25cm）・LCC（56×36×23cm・7kg）の目安と並べた数値表や、7kg制限時に中身へ回せる重さ、国内の両モールで今買えるかの整理は無い（WebSearch の要約で確認）。「機内持ち込みサイズの考え方」表（国内線大手100席以上／100席未満／国内LCC／国際線）と、「国内線」「LCC」「7kg時の中身」列を持つ9モデル比較表を主役にした。
+- **変更内容**: 9製品（すべてオスプレーのファーポイント／フェアビュー系・比較枠0）。全製品 楽天 hb.afl＋Amazon amazonAsin・card-name-vs-sku 9枚 OK。既存記事から引き継いだ ASIN 5件（ファーポイント40 B0FGXYSZBZ・フェアビュー55 B0FGY2X3R9・ファーポイント70 B0FGXX4HPM・ウィールド36 B0FGXXYZK2・トラベルデイパック B0G6GGNHPG）と、dp の変種一覧から確認した4件（フェアビュー40 B0FGXXL2V2・ファーポイント55 ブラック B0FGY2VWQF・ウィールド65 B0FGXZQTPT・ファーポイントトレック55 B0FGXYLC75）。Amazon の検索ページ /s は0本。結論3行＋QuickPickMdx（ファーポイント40・フェアビュー40・ファーポイント55）、はじめに（両記事との役割分担）、機内持ち込みサイズの考え方、早見・比較表、用途別の製品解説、掲載を見送ったモデル、Tips5、見出し形式FAQ5問、選定基準と情報源、他の記事で比べる、まとめ。title「オスプレー（Osprey）ファーポイント・フェアビューの機内持ち込み早見【2026年】40L・1,480g〜の9モデルを容量・重量・外寸・税込価格で比較」。
+- **内部リンク**: 本文→既存 osprey-travel-backpack・travel-backpack-40l・backpack-40l・osprey-series-guide・osprey-backpack・camp-backpack-capacity-guide・backpack-70l-80l・packable-backpack・backpack-rain-cover。被リンクは osprey-travel-backpack（はじめにの末尾に1文）。updatedAt 不変。
+- **効果測定**: 2〜3週間後に本記事の表示・クリックと、「オスプレー ファーポイント／フェアビュー／機内持ち込み」の受け先・順位を確認する。osprey-travel-backpack（7.1位・CTR 14.29%）の順位が落ちていないか（カニバリ）も併せて見る。osprey-travel-backpack の「ファーポイント40・フェアビュー40は楽天で買えない」記述のずれは rewrite-backlog に起票済み。
+
+---
+
 ## 2026-11-30 blackdiamond-model-guide 新規（campkit-20261130-N102）
 
 - **変更記録（効果測定用）**: 2026-11-30 blackdiamond-model-guide 新規／狙いKW ブラックダイヤモンド リュック（ブラックダイヤモンド バックパック・ブラックダイヤモンド リュック 容量・ブラックダイヤモンド リュック 普段使い）／基準: blackdiamond-backpack 28日 クリック8・表示93・平均7.7位（実行側で GSC から取得・`_tasks/data-campkit-gsc-page-28d-20261123.tsv`。data/ に GSC ファイル無し）（カニバリ確認: blackdiamond-backpack・backpack-25l・backpack-35l。backpack-25l・backpack-35l はブラックダイヤモンドの製品を扱っていない＝ProductCard の name に Black Diamond を含むカードは blackdiamond-backpack・climbing-backpack・mountainhardwear-backpack・ultralight-backpack・trailrun-pack・backpack-50l-60l のみ。blackdiamond-backpack とはモデル紹介／モデル別の数値早見と登山・普段使いの使い分けで役割分担）。GSC 該当クエリ（`_tasks/data-campkit-gsc-qp-28d-20261123.tsv`・すべて blackdiamond-backpack が受けている）: ブラックダイヤモンド リュック 表示16・9.1位（クリック1）／ブラックダイヤモンド バックパック 10・9.6位（クリック1）／ブラックダイヤモンド リュック 普段使い 7・2.6位（クリック2）／ブラックダイヤモンドリュック 3・10.3位／black diamond リュック 2・11.0位／black diamond vs gregory 1・4.0位。計6行・表示39・クリック4。
