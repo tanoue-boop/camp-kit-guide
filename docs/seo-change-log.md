@@ -447,6 +447,16 @@
 
 ---
 
+## 2026-11-30 blackdiamond-model-guide 新規（campkit-20261130-N102）
+
+- **変更記録（効果測定用）**: 2026-11-30 blackdiamond-model-guide 新規／狙いKW ブラックダイヤモンド リュック（ブラックダイヤモンド バックパック・ブラックダイヤモンド リュック 容量・ブラックダイヤモンド リュック 普段使い）／基準: blackdiamond-backpack 28日 クリック8・表示93・平均7.7位（実行側で GSC から取得・`_tasks/data-campkit-gsc-page-28d-20261123.tsv`。data/ に GSC ファイル無し）（カニバリ確認: blackdiamond-backpack・backpack-25l・backpack-35l。backpack-25l・backpack-35l はブラックダイヤモンドの製品を扱っていない＝ProductCard の name に Black Diamond を含むカードは blackdiamond-backpack・climbing-backpack・mountainhardwear-backpack・ultralight-backpack・trailrun-pack・backpack-50l-60l のみ。blackdiamond-backpack とはモデル紹介／モデル別の数値早見と登山・普段使いの使い分けで役割分担）。GSC 該当クエリ（`_tasks/data-campkit-gsc-qp-28d-20261123.tsv`・すべて blackdiamond-backpack が受けている）: ブラックダイヤモンド リュック 表示16・9.1位（クリック1）／ブラックダイヤモンド バックパック 10・9.6位（クリック1）／ブラックダイヤモンド リュック 普段使い 7・2.6位（クリック2）／ブラックダイヤモンドリュック 3・10.3位／black diamond リュック 2・11.0位／black diamond vs gregory 1・4.0位。計6行・表示39・クリック4。
+- **狙い**: 上位（BE-PAL のアウトドアブランドリュック26選・実力派リュックの選び方・バックパック55選・ベータライト／トレイルブリッツ12の単品レビュー・ミステリーランチとの比較、楽天カンパネラのブランドページ）は、ブランド横断の「N選」にブラックダイヤモンドが1〜2点入る型か単品レビューで、ブラックダイヤモンドのモデル別の容量・重量・サイズ展開・PC収納インチ・税込価格を並べた表や、国内の両モールで今買えるかの整理は無い（WebSearch の要約で確認）。「モデル別の数値早見表（容量L・重量g・サイズ展開cm・PC収納・楽天/Amazon税込・buy列）」と「普段使い（PC収納あり）／日帰り登山／クライミング」の3分類を主役にし、「普段使い」「PCが入るか」を FAQ の見出しにした。
+- **変更内容**: 10製品（すべてブラックダイヤモンド・比較枠0）。全製品 楽天 hb.afl（全てカンパネラ）＋Amazon amazonAsin・card-name-vs-sku 10枚 OK。既存記事から引き継いだ ASIN 7件（ストリートクリーク24・30 RT・ロックブリッツ15・クラッグ40・パーシュート15・ディスタンス15・スピード22）と、新規に dp で確認した3件（トレイルビスタ20 B0DZXHDYXV・トレイルビスタ28 B0DZS9BDC3・パーシュート25 B0GKRBXGK2）。結論3行＋QuickPickMdx（ストリートクリーク24・パーシュート25・ロックブリッツ15）、はじめに（blackdiamond-backpack との役割分担）、容量の選び方（用途別容量表・PC収納・重さ）、早見・比較表、用途別の製品解説、Tips5、見出し形式FAQ5問、選定基準と情報源（不採用モデルの理由）、他の記事で比べる、まとめ。title「ブラックダイヤモンド（Black Diamond）リュックのモデル別早見【2026年】容量15〜30L・重量330〜980g・税込13,640円〜の10モデルを登山と普段使いで比較」。
+- **内部リンク**: 本文→既存 blackdiamond-backpack・camp-backpack-capacity-guide・outdoor-commute-backpack・mountain-backpack-30l・trailrun-pack・day-hike-backpack・backpack-20l・backpack-25l・backpack-35l・climbing-backpack・backpack-rain-cover・ultralight-backpack。被リンクは blackdiamond-backpack（はじめにの末尾に1文）。updatedAt 不変。
+- **効果測定**: 2〜3週間後に本記事の表示・クリックと、「ブラックダイヤモンド リュック／バックパック／普段使い」の受け先・順位を確認する。blackdiamond-backpack（7.7位）の順位が落ちていないか（カニバリ）も併せて見る。blackdiamond-backpack のパーシュート30（第1位）は両モールとも買えない状態のため article-fix-backlog に起票済み。
+
+---
+
 ## 2026-11-30 llbean-capacity-guide 新規（campkit-20261130-N101）
 
 - **変更記録（効果測定用）**: 2026-11-30 llbean-capacity-guide 新規／狙いKW llbean リュック 30l・40l（l.l.bean リュック・llbean リュック・エルエルビーン リュック 何リットル）／基準: llbean-backpack 28日 クリック11・表示253・平均9.7位（実行側で GSC から取得・`_tasks/data-campkit-gsc-page-28d-20261123.tsv`。data/ に GSC ファイル無し）（カニバリ確認: llbean-backpack・backpack-35l・backpack-40l。backpack-35l・backpack-40l は L.L.Bean の製品を扱っていない＝grep 0件。llbean-backpack とはモデル紹介／容量早見で役割分担）。GSC 該当クエリ（`_tasks/data-campkit-gsc-qp-28d-20261123.tsv`・すべて llbean-backpack が受けている）: llbean リュック 30l 表示17・9.7位／llbean リュック 40l 15・8.9位／llbean リュック 12・11.1位（クリック1）／l.l.bean リュック 10・11.2位／l.l.bean 読み方 5・10.4位／l.l.bean バックパック 4・11.0位／llビーン リュック 3・18.0位（クリック1）／エルエル ビーン リュック 30l 3・13.0位（クリック1）／llbean ブック パック 大人 2・11.0位／ほか表示1の5行（ll bean リュック・l l bean リュック・llbean comfort carry laptop pack・llbean リュック 20l・llbean読み方）。計14行・表示76・クリック3。
