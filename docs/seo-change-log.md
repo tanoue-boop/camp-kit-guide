@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-11-30 流入上位記事から高単価ギア記事への導線（campkit-20261130-C08）
+
+- **狙い**: 12/18 目標8万円（窓 11/18〜12/17）に対し 11/18〜29 で 10,344円。Amazon は1点あたり約3,100円で、BF に入っても単価が上がっていない。流入上位の記事から2万円以上のギア記事へ送り、BF本セール（〜12/7）と楽天スーパーSALE（12月上旬）の期間に1件あたりの報酬を上げる。
+- **送り元の選定**: `data-campkit-gsc-page-28d-20261130.tsv` のクリック上位で ProductCardMdx を含む20本（送り先6記事と camp-gear-sale-timing を除く）。C07 の BF 案内行の直後に「セール期間に買うと差が大きい高単価ギア：[…](…)／[…](…)」を1行追加。既に同じ送り先へリンクがある記事はその送り先を外した。
+- **送り先**: portable-power-large／jackery-power-station／winter-camp-tent／nanga-sleeping-bag／family-camp-tent／air-frame-tent。指定の camp-table-set（5商品が4,480〜11,000円）と family-camp-cot（1位 8,479円）は「2万円以上」に当たらないため外し、価格帯の高い family-camp-tent（中央値約6.6万円）と air-frame-tent（2.9〜8.0万円）に差し替えた。
+- **導線を入れた17本（28日クリック → 送り先）**: camp-backpack-capacity-guide 80 → nanga-sleeping-bag・winter-camp-tent／nanga-down-jacket 67 → winter-camp-tent／backcountry-backpack 65 → nanga-sleeping-bag／sleeping-bag-temperature-guide 60 → winter-camp-tent／deuter-backpack 54 → nanga-sleeping-bag／camp-hot-carpet 45 → jackery-power-station・winter-camp-tent／karrimor-backpack 43 → nanga-sleeping-bag／camp-rice-cooker 41 → portable-power-large・jackery-power-station／osprey-backpack 40 → nanga-sleeping-bag／gregory-backpack 38 → nanga-sleeping-bag／gregory-size-comparison 35 → nanga-sleeping-bag（BF 行が無いため QuickPick の直後）／car-camp-lighting 29 → portable-power-large・jackery-power-station／ogawa-tent 29 → winter-camp-tent・family-camp-tent／mysteryranch-backpack 27 → nanga-sleeping-bag／portable-electric-kettle 27 → portable-power-large・jackery-power-station／cassette-gas-heater 25 → winter-camp-tent・nanga-sleeping-bag／mountain-camp-lantern 25 → nanga-sleeping-bag。
+- **スキップ3本（テーマが合う送り先なし）**: osprey-daily-backpack 99（通勤・タウン用）／arcteryx-backpack 54（通勤〜日帰り登山の10〜30L）／torch-burner 28（数千円の着火用トーチ）。
+- **camp-gear-sale-timing**: 「## セールで狙いたい2万円以上のギア」節を比較表の後に追加。送り先6記事へのリンクと各記事の1位商品。portable-power-large と winter-camp-tent の1位は既に同記事にカードがあるためアンカーリンク、nanga-sleeping-bag は同じ450DX別注の既存カードへのアンカー。新規に置いたカードは jackery-1000-new／tent-f-rank-1／coleman-touring-air の3枚（送り先記事の既存カードを rank だけ 10〜12 に振り直して写した。新規 ASIN なし）。
+- **変えていないもの**: 既存の文章・カード・updatedAt。割引率・セール価格は書いていない。
+- **後始末**: 12/17 以降に見直す（BF・スーパーSALE 後は「セール期間に買うと」の文言が時期外れになるため、行の削除または文言の差し替え）。効果は 12/18 時点で Amazon・楽天の1件あたり報酬と送り先6記事のセッションで確認する。
+
 ## 2026-11-30 順位押し上げ：sleeping-bag-recommend（campkit-20261130-P08）
 
 - **改修前（効果測定の基準）**: GSC 28日 表示 292・クリック 10・平均 15.5位（タスク指定値）。
