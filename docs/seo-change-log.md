@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-02 logos-backpack 新規（campkit-20261202-N107）
+
+- **2026-12-02 logos-backpack 新規／狙いKW ロゴス リュック／基準: coleman-backpack の28日 クリック0・表示32・平均6.4位、chums-backpack の28日 クリック1・表示4・平均2.8位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: coleman-backpack・daycamp-backpack・camp-backpack-beginner）。参考: daycamp-backpack 1・7・3.9位、camp-backpack-beginner 18・350・11.1位、logos-sleeping-bag 10・252・8.0位。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`／`qp-90d-20261130.tsv`）: 「ロゴス」「logos」を含むクエリはあるが、すべて焚き火台（logos-bonfire・例: ロゴス 焚き火台 表示200・8.8位）と寝袋（logos-sleeping-bag）で、リュック・バックパック・パック・ザック・防災を含むクエリは28日・90日とも0件。
+- 狙い: 購入直前のブランド名検索（ロゴス リュック／ロゴス バックパック／ロゴス 防災 リュック）。検索上位は hinata・BE-PAL（キャンプツールリュックの紹介）・トラベルWatch（スタンダード デイバッグの発売ニュース）・ウォーカープラス（ロゴスパークの紹介）・楽天の販売ページで、ロゴスのリュックを型番ごとに数値で並べた比較記事は見当たらない（WebSearch・12/2）。容量・重量・税込価格の数値比較と、両モールで買えるかの整理で差別化する。
+- 変更内容: ロゴス10モデル（ロゴス本体5＝DryCore GRID・VEX・ARC・ボックスリュック・キャンプツールリュック 73188210／ロゴスパーク5＝78-03・LOG-0691・LOG-0692・LOG-0581・LOG-0771）を、向く用途・容量・重量・サイズ・PC収納・楽天/Amazon税込（12/2）・buy列で比較。結論3行（10モデル／比較枠0を明記）・QuickPick（78-03・ARC・キャンプツールリュック）・「ロゴス」と「ロゴスパーク」の2系統の説明・容量帯の早見表・両モールで買えるかの整理（在庫が少ないVEX、ARCブラックの取り寄せ表示、載せなかったスタンダード デイバッグL-BE・27034・07835・27033・27035・27063 の理由）・見出し形式FAQ5問・選定基準と情報源。title・description に容量（12〜35L）と重量（520g〜4.2kg）を入れ、description に価格は入れていない（F01 方針）。
+- 役割分担: coleman-backpack／chums-backpack／captainstag-backpack＝他のキャンプブランドのリュック、daycamp-backpack／camp-backpack-beginner＝ブランド横断の用途別、waterproof-backpack＝ブランド横断の防水。本記事＝ロゴス（＋ロゴスパーク）の型番別早見。
+- 内部リンク（本文→既存）: daycamp-backpack・camp-backpack-beginner・coleman-backpack・chums-backpack・captainstag-backpack・outdoor-commute-backpack・waterproof-backpack・backpack-20l・backpack-25l・backpack-35l・camp-backpack-capacity-guide・backpack-rain-cover・disaster-camp-gear・logos-tent・logos-sleeping-bag・logos-bonfire。
+- 被リンク: coleman-backpack・chums-backpack（ブランド別・用途別のガイドに1行）、daycamp-backpack（他の記事で比べるに1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「ロゴス リュック」系クエリの発生、coleman-backpack（6.4位）・chums-backpack（2.8位）の順位が落ちていないかを確認する。
+
+---
+
 ## 2026-12-02 captainstag-backpack 新規（campkit-20261202-N106）
 
 - **2026-12-02 captainstag-backpack 新規／狙いKW キャプテンスタッグ リュック／基準: coleman-backpack の28日 クリック0・表示32・平均6.4位、chums-backpack の28日 クリック1・表示4・平均2.8位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: coleman-backpack・daycamp-backpack・camp-backpack-beginner）。参考: daycamp-backpack 1・7・3.9位、camp-backpack-beginner 18・350・11.1位。
