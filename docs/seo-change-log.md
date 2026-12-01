@@ -98,6 +98,16 @@
 - **変えていないもの**: 既存の文章・カード・比較表・updatedAt。価格・在庫は本文で断定していない。
 - **効果測定**: 2〜3週間後に、対象15記事の1セッションあたりアフィリクリック数と、Amazon の1注文あたり点数（同時購入）を追加前と比べる。
 
+## 2026-12-01 patagonia-model-guide 新規（campkit-20261201-N105）
+
+- **2026-12-01 patagonia-model-guide 新規／狙いKW パタゴニア リュック モデル別／基準: patagonia-backpack の28日 クリック3・表示24・平均5.1位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: patagonia-backpack・outdoor-commute-backpack・packable-backpack）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`／`qp-90d-20261130.tsv`）: 「パタゴニア／patagonia／ブラックホール／レフュジオ／リフュージオ／アセンショニスト」を含むクエリは28日・90日とも0件。需要は未計測。
+- 狙い: 購入直前の「ブランド＋モデル名」検索（パタゴニア ブラックホール／パタゴニア リュック 通勤／パタゴニア リフュージオ／パタゴニア アセンジョニスト）。検索上位（BE-PAL・CAMP HACK・オリコン・ねとらぼ・sakidori・yamahack・hinata 等）は「おすすめN選」型で、モデル別の容量・重量・PC収納の数値早見と、両モールで国内正規品を買えるかの整理は無い。
+- 変更内容: パタゴニア10モデルのモデル別早見表（用途・型番・容量・重量・サイズ・PC収納・楽天の販売状況12/1）。Amazon のパタゴニアは10モデルすべて [並行輸入品] 表記（2026-12-01 dp 確認）でタスクの採用条件（国内正規品のみ）を満たさないため、パタゴニアのカードは0とし、同用途で国内正規品を両モールで買える比較枠10モデル（グレゴリー デイパック26L・コンパス30／ミレー クーラ30・マルシェNX20／スーリー アクセント23L・クロスオーバー32L／カリマー マースパネルロード18・マーストップロード27／マムート セオン トランスポーター25／ドイター フューチュラ32）を容量・重量・サイズ・PC収納・楽天/Amazon税込（12/1）・buy列で比較。結論3行・QuickPick（クーラ30・アクセント23L・マルシェNX20）・見出し形式FAQ5問・選定基準と情報源。title・description に容量（20〜36L）と重量（420〜1,290g）を入れ、description に価格は入れていない（F01 方針）。
+- 役割分担: patagonia-backpack＝パタゴニア10モデルの個別解説と販売ページ（並行輸入品含む）、本記事＝モデル名の早見（通勤／旅行・出張／日帰りの使い分け）と国内正規品で買える近いモデル。
+- 被リンク: patagonia-backpack（はじめにの末尾に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と、patagonia-backpack の順位（5.1位）が落ちていないかを確認する。
+
 ## 2026-12-01 gregory-womens-backpack 新規（campkit-20261201-N104C）
 
 - **2026-12-01 gregory-womens-backpack 新規／狙いKW グレゴリー リュック レディース／基準: gregory-backpack の28日 クリック38・表示1,153・平均9.2位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: gregory-backpack・gregory-daypack・gregory-30l・gregory-business-backpack）。参考: gregory-daypack 24・539・7.4位、gregory-30l 2・79・9.4位、gregory-types-guide 2・25・7.3位、gregory-business-backpack は同ファイルに行なし。
