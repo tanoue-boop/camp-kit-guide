@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-01 gregory-womens-backpack 新規（campkit-20261201-N104C）
+
+- **2026-12-01 gregory-womens-backpack 新規／狙いKW グレゴリー リュック レディース／基準: gregory-backpack の28日 クリック38・表示1,153・平均9.2位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: gregory-backpack・gregory-daypack・gregory-30l・gregory-business-backpack）。参考: gregory-daypack 24・539・7.4位、gregory-30l 2・79・9.4位、gregory-types-guide 2・25・7.3位、gregory-business-backpack は同ファイルに行なし。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`）: 「グレゴリー」×「レディース／女性／ウィメンズ／女子／小さめ」は1件のみ＝「グレゴリー リュック レディース 人気」（gregory-backpack・クリック0・表示1・25.0位）。需要は小さく未計測に近い。
+- 狙い: 購入直前の「ブランド＋女性向け」検索（グレゴリー リュック レディース／グレゴリー レディース リュック 通勤／グレゴリー 女性 リュック）。検索上位（ねとらぼ・マイナビ・CAMP HACK・BE-PAL・オリコン等）は女性向けとして定番デイパックやレディバードを挙げる型で、背面長・高さ・幅の数値比較や両モールでの購入可否の整理は無い。
+- 変更内容: 女性専用4（ジェイド20 LT・ジェイド24 LT・ジェイド28 LT・ジュノー24）＋ユニセックス6（ハーフデイミニ・ナノ18・ルーヌ18・カジュアルデイ V2・キャンパスデイM・デイパック）の10モデルを、容量・重量・背面長・外寸・PC収納・楽天/Amazon税込（12/1）・buy列で比較。結論3行・QuickPick（ジェイド24 LT・キャンパスデイM・ハーフデイミニ）・見出し形式FAQ5問・選定基準と情報源。title・description に容量（16〜28L）と重量（370〜1,070g）を入れ、description に価格は入れていない（F01 方針）。
+- 役割分担: gregory-backpack＝ブランド全体の定番、gregory-daypack＝街向けクラシック、gregory-30l＝30L前後、gregory-business-backpack＝PC収納のビジネス、gregory-types-guide＝シリーズの入口。本記事は「女性向けサイズ（背面長・高さ・幅）×16〜28L」。
+- 被リンク: gregory-backpack（ジェイド33の解説に1文）・northface-womens-backpack（他の記事で比べるに1行）。いずれも updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と、gregory-backpack の順位（9.2位）が落ちていないかを確認する。
+
 ## 2026-12-01 description の価格帯を削除（campkit-20261201-F01）
 
 - camp-hot-carpet／camp-backpack-beginner／sleeping-bag-recommend の description から「実勢◯〜◯円」を削除（価格変動で検索結果に古い金額が残るのを防ぐ）。代わりに記事内で確かめられる「1畳・2畳」「夏用から厳冬期用まで」で補い、128〜139字に調整。本文・title・カード・updatedAt は不変。
