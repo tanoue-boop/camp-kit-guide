@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-02 captainstag-backpack 新規（campkit-20261202-N106）
+
+- **2026-12-02 captainstag-backpack 新規／狙いKW キャプテンスタッグ リュック／基準: coleman-backpack の28日 クリック0・表示32・平均6.4位、chums-backpack の28日 クリック1・表示4・平均2.8位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: coleman-backpack・daycamp-backpack・camp-backpack-beginner）。参考: daycamp-backpack 1・7・3.9位、camp-backpack-beginner 18・350・11.1位。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`／`qp-90d-20261130.tsv`）: 「キャプテンスタッグ」を含むクエリは28日で11件あるが、すべてテーブル・チェア・マット（captain-stag-table／captain-stag-chair／closed-cell-mat）で、リュック・バックパック・防災リュックは28日・90日とも0件。ブランド名の検索自体は表示がある（例: キャプテンスタッグ テーブル 表示174・9.5位）。
+- 狙い: 購入直前のブランド名検索（キャプテンスタッグ リュック／キャプテンスタッグ バックパック／キャプテンスタッグ 防災 リュック）。検索上位はほぼ販売ページ（楽天の店舗ページ・ヨドバシ・Wowma 等）で、キャプテンスタッグのリュックに絞った比較記事は見当たらない（WebSearch・12/2）。型番ごとの容量・重量・税込価格の数値比較と、両モールで買えるかの整理で差別化する。
+- 変更内容: キャプテンスタッグ10モデル（UP-2570・UM-2326・1311・1267・1339・1340・1312・UM-2320・1314・1242）を、向く用途・容量・重量・サイズ・PC収納・楽天/Amazon税込（12/2）・buy列で比較。結論3行（10モデル／比較枠0を明記）・QuickPick（1311・1314・UM-2320）・容量帯の早見表・両モールで買えるかの整理（載せなかった UM-2321・スクエアスタイル21L・1254 の理由、1314 の並行輸入品出品の注意）・見出し形式FAQ5問・選定基準と情報源。title・description に容量（15〜58L）と重量（290g〜1.7kg）を入れ、description に価格は入れていない（F01 方針）。
+- 役割分担: coleman-backpack／chums-backpack＝同価格帯〜上の他ブランドのリュック、daycamp-backpack／camp-backpack-beginner＝ブランド横断の用途別。本記事＝キャプテンスタッグの型番別早見（数千円台・防災兼用）。
+- 内部リンク（本文→既存）: daycamp-backpack・camp-backpack-beginner・coleman-backpack・chums-backpack・outdoor-commute-backpack・backpack-20l・backpack-25l・backpack-35l・camp-backpack-capacity-guide・backpack-rain-cover・disaster-camp-gear・captain-stag-table・captain-stag-chair・captain-stag-bonfire。
+- 被リンク: coleman-backpack・chums-backpack（ブランド別・用途別のガイドに1行）、daycamp-backpack（他の記事で比べるに1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「キャプテンスタッグ リュック」系クエリの発生、coleman-backpack（6.4位）・chums-backpack（2.8位）の順位が落ちていないかを確認する。
+
+---
+
 ## 2026-12-02 S06 楽天スーパーSALE確定日程の置換（6記事）（campkit-20261202-S06）
 
 - **対象**: stove-fan／dutch-oven／co-checker／camp-hot-carpet／winter-camp-guide／electric-blanket-camp（S05 で対象外として残していた6記事）
