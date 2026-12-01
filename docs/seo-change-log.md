@@ -4,6 +4,30 @@
 
 ---
 
+## 2026-12-01 流入上位記事に「一緒にそろえたい小物」の節を追加（campkit-20261201-A01）
+
+- **狙い**: 購入点数の積み上げ。Amazon はクリック後24時間の買い物すべてが対象なので、本題の商品と一緒に使う小物・消耗品へのボタンを増やし、1回の訪問あたりの購入点数とアフィリクリックを増やす（高単価導線 C08 と並行）。
+- **対象の選定**: `data-campkit-gsc-page-28d-20261130.tsv` のクリック上位で ProductCardMdx を含む記事の上から15本。既存の小物の節（「一緒に」「あわせて」「必要な小物」等）がある記事は無かった（gregory-size-comparison の「ポイント4：最大積載重量を容量と一緒に見る」は選び方の見出しで小物の節ではない）。
+- **変更内容**: 各記事の比較表・ランキングの後（お手入れ／FAQ の前）に「## ◯◯と一緒にそろえたい小物」を追加し、2〜3点の ProductCardMdx と「なぜ一緒に要るか」の1〜2文、小物を扱う既存記事への文脈内リンクを置いた。カードは既存記事のカードを属性ごとコピー（affiliateUrl・amazonAsin・name・image・price・評価・officialUrl はそのまま／rank は外して順位バッジを出さない／description と badge だけ節に合わせて書き直し）。`_file/card-name-check.tsv` で soldout のカードは使っていない。
+- **記事ごとに足したカード（id ← コピー元記事）**:
+  - osprey-daily-backpack: rc-osprey-hivis-s ← backpack-rain-cover／osprey-daylite-sling ← sling-bag-outdoor／furumiya-23600 ← mobile-battery-camp
+  - camp-backpack-capacity-guide: rc-captainstag-35・rc-deuter-3 ← backpack-rain-cover／tnf-mayfly-hip-pouch ← hiking-hip-bag
+  - nanga-down-jacket: lad-weather-main ← winter-camp-gloves／blanket-rank-4 ← camp-blanket
+  - backcountry-backpack: temres-01winter ← winter-camp-gloves／gentos-hw-g433hd ← camp-headlight-beginner
+  - camp-table-set: multitool-stand ← lantern-stand／lantern-rank-9 ← camp-lantern-led／cooler-rank-1 ← day-camp-cooler-box
+  - sleeping-bag-temperature-guide: liner-rank-4 ← sleeping-bag-liner／pykespeak-r893 ← inflatable-mat／co-checker-jsm-rank1 ← co-checker
+  - arcteryx-backpack: isk-ul-day20 ← isuka-backpack／mammut-seon-waistpack ← hiking-hip-bag
+  - deuter-backpack: rc-deuter-1・rc-deuter-3 ← backpack-rain-cover
+  - camp-hot-carpet: goglamping-groundsheet ← ground-sheet／ground8-long-set ← closed-cell-mat／blanket-rank-2 ← camp-blanket
+  - karrimor-backpack: isk-basic35 ← isuka-backpack／karrimor-vt-hip-bag-r ← hiking-hip-bag
+  - camp-rice-cooker: bluetti-aora30-v2・jackery-500-new ← camp-portable-power-beginner
+  - osprey-backpack: rc-osprey-hivis-s・rc-osprey-ul-l ← backpack-rain-cover／osprey-daylite-sling ← sling-bag-outdoor
+  - gregory-backpack: rc-gregory-3050 ← backpack-rain-cover／gregory-nano-sling ← sling-bag-outdoor
+  - gregory-size-comparison: rc-gregory-3050 ← backpack-rain-cover／isk-basic60 ← isuka-backpack／gregory-tailrunner-v2 ← hiking-hip-bag
+  - car-camp-lighting: hariti-magnet-curtain ← car-shade／furumiya-23600 ← mobile-battery-camp
+- **変えていないもの**: 既存の文章・カード・比較表・updatedAt。価格・在庫は本文で断定していない。
+- **効果測定**: 2〜3週間後に、対象15記事の1セッションあたりアフィリクリック数と、Amazon の1注文あたり点数（同時購入）を追加前と比べる。
+
 ## 2026-12-01 gregory-womens-backpack 新規（campkit-20261201-N104C）
 
 - **2026-12-01 gregory-womens-backpack 新規／狙いKW グレゴリー リュック レディース／基準: gregory-backpack の28日 クリック38・表示1,153・平均9.2位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: gregory-backpack・gregory-daypack・gregory-30l・gregory-business-backpack）。参考: gregory-daypack 24・539・7.4位、gregory-30l 2・79・9.4位、gregory-types-guide 2・25・7.3位、gregory-business-backpack は同ファイルに行なし。
