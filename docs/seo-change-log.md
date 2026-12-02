@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-03 kavu-backpack 新規（campkit-20261203-N108）
+
+- **2026-12-03 kavu-backpack 新規／狙いKW カブー リュック／基準: herschel-backpack の28日 クリック4・表示36・平均6.5位、outdoor-commute-backpack の28日 クリック9・表示170・平均6.8位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: herschel-backpack・outdoor-commute-backpack・jansport-backpack）。参考: jansport-backpack は同ファイルに行なし（28日の表示0）、sling-bag-outdoor 0・1・2.0位、outdoorproducts-backpack 1・6・5.5位。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`／`qp-90d-20261130.tsv`）: 「カブー」「kavu」を含むクエリは28日・90日とも0件（「スリング」「ロープバッグ」「ワンショルダー」も28日0件）。
+- 狙い: 購入直前のブランド＋モデル名検索（カブー リュック／カブー ロープバッグ／カブー バックパック）。検索上位（WebSearch・12/3）は BE-PAL のブランド横断リュック特集と海外の販売ページ（REI・bike24・Wild Bounds 等＝ロープバッグ 10L・ミニ 4L の表記）が中心で、カブーの型番を国内の両モールで買えるかと数値で整理した記事は見当たらない。容量・重量・税込価格の数値比較と、両モールで買えるかの整理で差別化する。
+- 変更内容: 両モールで国内正規品の新品が買えたカブーはミニロープスリング（4L・ブルー）の1モデルのみ。比較枠7モデル（グレゴリー スウィッチスリング・ナノスリング、コールマン ウォーカースリングバッグ、アウトドアプロダクツ 452U、コロンビア キャッスルロック20L II、ハーシェルサプライ セトルメント クラシックス、ジャンスポーツ クロスタウン）を、背負い方・向く用途・容量・重量・サイズ・PC収納・楽天/Amazon税込（12/3）・buy列で比較。結論3行（カブー1／比較枠7を明記）・QuickPick（ミニロープスリング・スウィッチスリング・クロスタウン）・ロープバッグ系の説明・容量帯の早見表・両モールで買えるかの整理（ロープスリング 11863944・ロープバッグ 11863416 は楽天の正規取扱店のみで Amazon は海外輸入品の出品のみ、スリングバック 19811606／ミニスリングバック 19811605 は楽天が薄在庫で Amazon の dp を特定できず、ロームスリングはボディバッグのため対象外）・見出し形式FAQ5問・選定基準と情報源。title・description に容量（4〜26L）と重量（265〜650g）を入れ、description に価格は入れていない（F01 方針）。
+- 役割分担: sling-bag-outdoor＝ボディバッグ・スリングのブランド横断、herschel-backpack／jansport-backpack／outdoorproducts-backpack＝各ブランドの両肩デイパック、outdoor-commute-backpack＝通勤の横断。本記事＝カブー（ロープバッグ系）の両モール購入可否と近い用途の比較。
+- 内部リンク（本文→既存）: daycamp-backpack・camp-backpack-beginner・sling-bag-outdoor・backpack-20l・backpack-25l・backpack-rain-cover・camp-backpack-capacity-guide・outdoorproducts-backpack・herschel-backpack・jansport-backpack・outdoor-commute-backpack・gregory-backpack・coleman-backpack・columbia-backpack・logos-backpack・captainstag-backpack。
+- 被リンク: herschel-backpack（他のブランドの一覧に1行）・jansport-backpack（他の記事で比べるに1行）・sling-bag-outdoor（はじめにの段落末に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「カブー」「kavu」系クエリの発生、herschel-backpack（6.5位）・outdoor-commute-backpack（6.8位）の順位が落ちていないかを確認する。
+
+---
+
 ## 2026-12-02 順位押し上げ：tc-tarp-takibi（campkit-20261202-P08）
 
 - **改修前（効果測定の基準）**: GSC 28日 表示 320・クリック 11・平均 10.1位（タスク指定値）。
