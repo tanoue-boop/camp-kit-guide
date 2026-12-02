@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-03 backpack-back-length-guide 新規（campkit-20261203-N110）
+
+- **2026-12-03 backpack-back-length-guide 新規／狙いKW 登山 リュック 背面長・サイズ 選び方／基準: gregory-size-comparison の28日 クリック35・表示595・平均6.6位、ladies-hiking-backpack の28日 クリック4・表示63・平均9.8位、osprey-aether-ariel は同ファイルに行なし（28日の表示0・11/28 公開）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: gregory-size-comparison・osprey-aether-ariel・ladies-hiking-backpack・tent-camping-backpack。tent-camping-backpack も同ファイルに行なし）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`）: 背面長系は4行のみで、すべてブランド指定（「グレゴリー 背面長」gregory-size-comparison 表示10・9.8位／gregory-backpack 表示1・37.0位／gregory-zulu-baltoro 表示1・10.0位、「ズール28 lt 背面長」gregory-size-comparison クリック1・表示2・3.5位）。「リュック サイズ 選び方 身長」「S M L 違い」などブランドなしの汎用クエリは28日0件。
+- 狙い: 購入直前の条件絞り検索（登山 リュック 背面長／リュック サイズ 選び方 身長／登山 リュック S M L 違い）。検索上位（WebSearch・12/3）はマイナビおすすめナビ・YAMA HACK（測り方・選び方の解説）・CAMP HACK・BE-PAL・ヨドバシの特集など「測り方の手順＋容量→フィットの順で選ぶ」型が中心で、モデル名の背面長は1〜2モデルの例示にとどまり、複数ブランドのサイズ別背面長を数値で並べて、両モールでそのサイズが買えるかまで整理した記事は見当たらない。
+- 変更内容: 背面長の測り方（第7頸椎〜腰骨最上部。ミステリーランチの「トルソー」表記との違いも明記）、ミレー公表の身長目安表、背面長帯（〜42／43〜47／48〜51／52cm〜）ごとの候補サイズ早見、サイズ展開があり両モールで同じサイズ・色が買えた9モデル（オスプレー ケストレル 38 S/M・グレゴリー ジェイド33 SM/MD・ズール30 SM/MD・ミステリーランチ ウィメンズ レイディックス31 S・サロモン エアロトレック 20 M-L・ブラックダイヤモンド ミッション55 M/L・カリマー リッジ30プラス M・ミレー サースフェー NX 40+5 M・ドイター フューチュラ 32）の比較表（採用サイズの背面長・サイズ展開と背面長・容量・重量・外寸・楽天/Amazon税込・buy列）、背面長の合わせ方3タイプ（調整式／サイズ別範囲／固定）の表、両モールでサイズ別に買えるかの整理、見出し形式FAQ5問、選定基準と情報源。title に背面長33〜58cm・容量20〜55L、description は価格なし（F01 方針）。
+- 役割分担: gregory-size-comparison＝グレゴリー内のシリーズ別サイズ、osprey-aether-ariel＝オスプレー大型の背面長、ladies-hiking-backpack＝女性用の容量・重量比較。本記事＝ブランド横断の背面長・S/M/Lの選び方（汎用クエリ）。
+- 内部リンク（本文→既存）: camp-backpack-capacity-guide・osprey-backpack-capacity・osprey-kestrel-stratos・ladies-hiking-backpack・backpack-30l-35l-womens・mysteryranch-backpack・gregory-size-comparison・gregory-baltoro-size・salomon-backpack・tent-camping-backpack・backpack-50l-60l・backpack-70l-80l・osprey-aether-ariel・karrimor-ridge-sector・millet-backpack・deuter-futura-aircontact・gregory-30l・mountain-backpack-30l・camp-backpack-beginner（19本）。
+- 被リンク: gregory-size-comparison（FAQ「一番大きいリュック」の末尾に1文）・osprey-aether-ariel（末尾の関連記事一覧に1行）・tent-camping-backpack（他の記事で比べるに1行）・ladies-hiking-backpack（ポイント2の末尾に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「背面長」「サイズ 選び方」系の汎用クエリの発生、gregory-size-comparison（6.6位）・ladies-hiking-backpack（9.8位）の順位が落ちていないかを確認する。
+
+---
+
 ## 2026-12-03 hiking-backpack-cospa 新規（campkit-20261203-N109）
 
 - **2026-12-03 hiking-backpack-cospa 新規／狙いKW 登山 リュック 安い・コスパ／基準: camp-backpack-beginner の28日 クリック18・表示350・平均11.1位、mountain-backpack-30l の28日 クリック15・表示301・平均11.7位、day-hike-backpack の28日 クリック0・表示1・平均3.0位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: camp-backpack-beginner・mountain-backpack-30l・day-hike-backpack）。参考: 11/23 時点は camp-backpack-beginner 17・334・12.5位、mountain-backpack-30l 13・237・12.9位。
