@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-03 hiking-backpack-cospa 新規（campkit-20261203-N109）
+
+- **2026-12-03 hiking-backpack-cospa 新規／狙いKW 登山 リュック 安い・コスパ／基準: camp-backpack-beginner の28日 クリック18・表示350・平均11.1位、mountain-backpack-30l の28日 クリック15・表示301・平均11.7位、day-hike-backpack の28日 クリック0・表示1・平均3.0位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: camp-backpack-beginner・mountain-backpack-30l・day-hike-backpack）。参考: 11/23 時点は camp-backpack-beginner 17・334・12.5位、mountain-backpack-30l 13・237・12.9位。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`／`qp-90d-20261130.tsv`）: 「登山 リュック 安い」「コスパ」「1万円以下」系は28日0件。90日では「ザック 登山 おすすめ コスパ」1件（waterproof-backpack・表示1・2.0位）のみ。
+- 狙い: 購入直前の条件絞り検索（登山 リュック 安い／登山 リュック コスパ／登山 リュック 1万円以下／登山 リュック 安い おすすめ）。検索上位（WebSearch・12/3）は CAMP HACK・タックルノート等の「安い登山リュックの選び方と注意点」型、楽天ショップの日帰り特集、Gizmodo の単品紹介、マイナビの日帰り向け選び方が中心で、両モールの税込価格で1万円以下を確かめて並べた比較や、安価モデルで省かれがちな機能の有無を一覧にした記事は見当たらない。
+- 変更内容: 楽天・Amazonとも税込1万円以下・新品・在庫ありを 12/3 に確認した9モデル（コロンビア キャッスルロック20L II・ドイター スピードライト 17・ミレー マルシェ NX 20・ミレー デフィ 20・コールマン ウォーカー25／33・キャプテンスタッグ FEEL BOSCO UM-2320・ラドウェザー 登山リュック 60L・ホークギア バックパック 55L）。税込価格順の比較表（向く山行・容量・重量・サイズ・PC収納・楽天/Amazon税込・buy列）、「安くても外せない4条件（背面の通気・ウエストベルト・チェストストラップ・レインカバー）」の販売ページ記載有無のチェック表、両モールで買えるかの整理（1万円超・在庫切れで外したモデルを明記）、見出し形式FAQ5問、選定基準と情報源。title に「1万円以下」と容量17〜60L・重量220g〜2.1kg、description は価格なし（F01 方針）。
+- 役割分担: camp-backpack-beginner＝キャンプ用の容量帯ハブ、mountain-backpack-30l＝登山ブランドの30L帯（税込17,600円〜）、day-hike-backpack＝日帰り20〜30Lの装備量別（7,900円〜）。本記事＝予算1万円以下の条件絞りと、安価モデルで省かれる機能の確認。
+- 内部リンク（本文→既存）: mountain-backpack-30l・backpack-rain-cover・day-hike-backpack・backpack-25l・backpack-35l・columbia-backpack・deuter-backpack・packable-backpack・captainstag-backpack・backpack-50l-60l・camp-backpack-beginner・ladies-hiking-backpack・naturehike-backpack・camp-backpack-capacity-guide・mountain-tent-cheap（15本）。
+- 被リンク: day-hike-backpack（他の記事で比べるに1行）・mountain-backpack-30l（他の記事で比べるに1行）・camp-backpack-beginner（容量別の関連記事一覧に1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「安い」「コスパ」「1万円」系クエリの発生、camp-backpack-beginner（11.1位）・mountain-backpack-30l（11.7位）の順位が落ちていないかを確認する。
+
+---
+
 ## 2026-12-03 kavu-backpack 新規（campkit-20261203-N108）
 
 - **2026-12-03 kavu-backpack 新規／狙いKW カブー リュック／基準: herschel-backpack の28日 クリック4・表示36・平均6.5位、outdoor-commute-backpack の28日 クリック9・表示170・平均6.8位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: herschel-backpack・outdoor-commute-backpack・jansport-backpack）。参考: jansport-backpack は同ファイルに行なし（28日の表示0）、sling-bag-outdoor 0・1・2.0位、outdoorproducts-backpack 1・6・5.5位。
