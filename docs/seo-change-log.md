@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-04 osprey-daylite-guide 新規（campkit-20261204-N111）
+
+- **2026-12-04 osprey-daylite-guide 新規／狙いKW オスプレー デイライト・デイライトプラス／基準: osprey-daily-backpack の28日 クリック99・表示682・平均6.0位、osprey-backpack-capacity の28日 クリック2・表示25・平均6.6位、osprey-series-guide の28日 クリック2・表示31・平均7.5位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: osprey-daily-backpack・osprey-backpack-capacity・osprey-series-guide・osprey-business-backpack。osprey-business-backpack は同ファイルに行なし）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`）: 「デイライト」系は4行・すべて表示1・クリック0（「オスプレイ デイライト」osprey-backpack 6.0位／「オスプレー デイライト」osprey-daily-backpack 7.0位／「オスプレー デイライトプラス レビュー」osprey-daily-backpack 9.0位／「デイライトは？」osprey-backpack 1.0位）。需要は小さいが、受け皿が普段使いランキング（osprey-daily-backpack）の FAQ 1問だけだった。
+- 狙い: 購入直前のモデル名検索（オスプレー デイライト／デイライトプラス／オスプレー デイライト 違い）。検索上位（WebSearch・12/4。米国リージョン）は海外のデイライト vs デイライトプラス比較（backpackies・expertworldtravel）と BE-PAL のオスプレー用途別10選で、日本語でデイライト系の派生モデル（シンチ・スリング・トラベルパック・ジュニア）まで容量・重量・PC収納インチを数値でそろえ、国内の両モールで買えるかまで整理した記事は見当たらない。
+- 変更内容: 結論3行（9モデル・容量・重量・インチ入り）、QuickPick（デイライトプラス・デイライト・アーケイン ラージデイ）、デイライトとデイライトプラスの違いの一覧表（容量・重量・サイズ・PC収納・前面ポケット・推奨レインカバー・楽天/Amazon税込）、9モデルの比較表（容量・重量・サイズ・PC収納・向く用途・楽天/Amazon税込12/4・buy列）、両モールで買えるかの整理（デイライトウエスト＝Amazon が海外発送の出品、トートパック・キャリーオン44＝楽天が海外取り寄せのみで不採用）、通勤／街使い／日帰り／旅行の選び分け表、見出し形式FAQ5問、選定基準と情報源。description は価格なし（F01 方針）。
+- 役割分担: osprey-daily-backpack＝オスプレーの普段使いランキング（5選）、osprey-backpack-capacity＝容量（L）帯からの選び方、osprey-series-guide＝シリーズの全体像、osprey-business-backpack＝PC収納13〜16インチのビジネス向け。本記事＝デイライト系のモデル名検索とデイライト／デイライトプラスの違い。
+- 内部リンク（本文→既存）: osprey-backpack・osprey-daily-backpack・osprey-business-backpack・sling-bag-outdoor・day-hike-backpack・osprey-travel-backpack・kids-hiking-backpack・osprey-backpack-capacity・osprey-series-guide・outdoor-commute-backpack・osprey-reputation・backpack-20l（12本）。
+- 被リンク: osprey-daily-backpack（FAQ「デイライトとデイライトプラスの違い」の答えの末尾に1文）・osprey-backpack-capacity（デイライト 13L の解説末に1文）・osprey-series-guide（デイライトプラスの解説末に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「デイライト」系クエリの受け先が本記事に移るか、osprey-daily-backpack（6.0位・クリック99）の順位とクリックが落ちていないかを確認する。
+
+---
+
 ## 2026-12-03 順位押し上げ：logos-sleeping-bag（campkit-20261203-P07）
 
 - **改修前（効果測定の基準）**: GSC 28日 表示 252・クリック 10・平均 8.0位（タスク指定値）。
