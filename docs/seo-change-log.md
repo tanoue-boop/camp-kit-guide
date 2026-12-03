@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-04 fjallraven-model-guide 新規（campkit-20261204-N112）
+
+- **2026-12-04 fjallraven-model-guide 新規／狙いKW フェールラーベン リュック カンケン以外／基準: fjallraven-kanken の28日 クリック2・表示30・平均5.6位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: fjallraven-kanken・outdoor-commute-backpack（28日 クリック9・表示170・6.8位）・herschel-backpack（28日 クリック4・表示36・6.5位））。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「フェールラーベン／fjallraven／ラーベン／スクーレ／ハイコースト／カイカ／カンケン」系は1行のみ（「カンケンリュック 2026」fjallraven-kanken 6.0位・表示1・クリック0）。カンケン以外のモデル名クエリは0件で、需要は小さい（タスク定義どおり作成は続行）。
+- 狙い: 購入直前のブランド＋モデル名検索（フェールラーベン リュック／フェールラーベン ラーヴェン／フェールラーベン ハイコースト／フェールラーベン カンケン 以外）。検索上位（WebSearch・12/4。米国リージョン）は BE-PAL の「カンケンリュックはダサい?」・hinata・CAMP HACK のフェールラーベン紹介で、ラーヴェン 20（15インチ）・ハイコースト 18・ハイコースト トートパック・ULVO 30 などを数行ずつ紹介する型。容量・重量・PC収納インチ・税込価格を数値でそろえ、カンケンとの違いと国内の両モールで買えるかまで整理した記事は見当たらない。
+- 変更内容: 結論3行（5モデル・容量・重量・インチ入り）、QuickPick（ラーヴェン 20・スクーレ 28・ハイコースト トートパック）、8モデルの比較表（容量・重量・サイズ・PC収納・素材・楽天/Amazon税込12/4・buy列）、両モールで買えるかの整理（カイカ 35・ハイコースト フォールドサック 24・ウルボ 23・スクーレ 20・アビスコ ハイク フォールドサック＝Amazon で購入不可、ヴァーダグ トートパック＝楽天に国内正規品なし、グリーンランド トップ＝Amazon 出品が国内正規品か確認できず）、カンケンとの違いの一覧表（カンケン・ラップトップ 15・ラーヴェン 20・スクーレ 28・ハイコースト トートパック）と使い分け表、見出し形式FAQ5問、選定基準と情報源。description は価格なし（F01 方針）。
+- 役割分担: fjallraven-kanken＝カンケン系11モデル。本記事＝カンケン以外のフェールラーベンとカンケンとの違い。outdoor-commute-backpack＝ブランド横断の通勤リュック、herschel-backpack＝ハーシェルのモデル別。
+- 内部リンク（本文→既存）: fjallraven-kanken・outdoor-commute-backpack・backpack-20l・backpack-25l・herschel-backpack・kelty-backpack・bergans-backpack（7本）。
+- 被リンク: fjallraven-kanken（選び方ポイント1の末尾に1文）・outdoor-commute-backpack（カンケン案内の段落末に1文）・herschel-backpack（「他の記事で比べる」に1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示とフェールラーベン系クエリの受け先、fjallraven-kanken（5.6位・クリック2）の順位とクリックが落ちていないかを確認する。
+
+---
+
 ## 2026-12-04 osprey-daylite-guide 新規（campkit-20261204-N111）
 
 - **2026-12-04 osprey-daylite-guide 新規／狙いKW オスプレー デイライト・デイライトプラス／基準: osprey-daily-backpack の28日 クリック99・表示682・平均6.0位、osprey-backpack-capacity の28日 クリック2・表示25・平均6.6位、osprey-series-guide の28日 クリック2・表示31・平均7.5位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: osprey-daily-backpack・osprey-backpack-capacity・osprey-series-guide・osprey-business-backpack。osprey-business-backpack は同ファイルに行なし）。
