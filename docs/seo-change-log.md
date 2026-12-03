@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-04 mens-hiking-backpack 新規（campkit-20261204-N113）
+
+- **2026-12-04 mens-hiking-backpack 新規／狙いKW 登山 リュック メンズ／基準: ladies-hiking-backpack 28日 クリック4・表示63・平均9.8位、camp-backpack-beginner クリック18・表示350・11.1位、day-hike-backpack クリック0・表示1・3.0位、mountain-backpack-30l クリック15・表示301・11.7位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: camp-backpack-beginner・day-hike-backpack・mountain-backpack-30l・backpack-35l（28日 クリック8・表示76・7.2位））。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「メンズ／男性」を含む登山リュック系クエリは**0件**（作成は続行）。性別指定なしの登山リュック系は28行（「登山 リュック 30l」mountain-backpack-30l 23.8位・表示15 など。女性側は「登山 リュック レディース」ladies-hiking-backpack 2.3位・表示3 など）。
+- 狙い: 購入直前の条件絞り検索（登山 リュック メンズ／登山 リュック メンズ 30l／メンズ ハイキング リュック）。検索上位（WebSearch・12/4。米国リージョン）は マイナビおすすめナビ・hinata（メンズ・レディース別12選）・CAMP HACK・YAMA HACK・BE-PAL（9選）・my-best・ランク王で、容量の目安とブランド紹介が中心。背面長の数値を男性向けモデルで横並びにし、日帰り／小屋泊で選び分け、両モールで買えるかまで整理した記事は見当たらない。
+- 変更内容: 結論3行（タロン 22／サースフェー NX 30+5 M／リチウム 30・数値入り・両モールで10モデル）、QuickPick（3モデル）、用途別早見（buy列）、10モデルの比較表（容量L・重量g・サイズcm・背面長cm・楽天/Amazon税込12/4・buy列）、背面長の合わせ方3分類（調整式／サイズ／固定）、日帰り／小屋泊の選び分け表、両モールで買えるかの整理、見出し形式FAQ5問、選定基準と情報源。description は価格なし（F01 方針）。
+- 役割分担: ladies-hiking-backpack＝女性向け10モデル（対の記事）。本記事＝男性向け・男女兼用22〜35Lの背面長と日帰り／小屋泊の選び分け。camp-backpack-beginner＝初心者向けハブ、day-hike-backpack＝日帰り専用、mountain-backpack-30l・backpack-35l＝容量軸、backpack-back-length-guide＝背面長の測り方とサイズ早見。
+- 内部リンク（本文→既存）: ladies-hiking-backpack・camp-backpack-beginner・day-hike-backpack・mountain-backpack-30l・backpack-35l・backpack-40l・backpack-back-length-guide・gregory-size-comparison・osprey-talon-tempest・millet-backpack・deuter-futura-aircontact・karrimor-backpack・mammut-backpack・lowealpine-backpack・backpack-rain-cover。
+- 被リンク: ladies-hiking-backpack（ポイント1の末尾に1文）・day-hike-backpack（背面長の段落末に1文）・backpack-back-length-guide（関連記事一覧に1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「登山 リュック メンズ」系クエリの受け先、mountain-backpack-30l（11.7位）・camp-backpack-beginner（11.1位）の順位とクリックが落ちていないかを確認する。
+
+---
+
 ## 2026-12-04 fjallraven-model-guide 新規（campkit-20261204-N112）
 
 - **2026-12-04 fjallraven-model-guide 新規／狙いKW フェールラーベン リュック カンケン以外／基準: fjallraven-kanken の28日 クリック2・表示30・平均5.6位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: fjallraven-kanken・outdoor-commute-backpack（28日 クリック9・表示170・6.8位）・herschel-backpack（28日 クリック4・表示36・6.5位））。
