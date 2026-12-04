@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-05 backpack-stuff-sack-liner 新規（campkit-20261205-N115）
+
+- **2026-12-05 backpack-stuff-sack-liner 新規／狙いKW ザック インナーバッグ・スタッフサック／基準: waterproof-backpack・backpack-rain-cover・ortlieb-backpack・seatosummit-backpack の28日 クリック・表示・平均順位 ＝ waterproof-backpack クリック8・表示262・CTR 3.05%・平均8.6位、backpack-rain-cover クリック1・表示22・CTR 4.55%・5.8位、ortlieb-backpack クリック6・表示157・CTR 3.82%・8.4位、seatosummit-backpack クリック0・表示5・6.6位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: waterproof-backpack・backpack-rain-cover・ortlieb-backpack・seatosummit-backpack・packable-backpack（28日 クリック4・表示142・8.7位））。参考: タスク定義の waterproof-backpack（11/23 クリック13・表示239・8.9位）・backpack-rain-cover（11/30 14日後暫定 クリック1・表示22・5.8位）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「インナーバッグ／スタッフサック／スタッフバッグ／パックライナー／ライナー／ドライバッグ／ドライサック／防水袋」を含むクエリは**0件**（作成は続行）。近いクエリは防水リュック・オルトリーブ系の27行で、受け先は waterproof-backpack（「リュック 40l 防水 おすすめ」9.6位・表示10 など）と ortlieb-backpack（「オルトリーブ リュック」9.5位・表示37 など）。
+- 狙い: 購入直前の条件絞り検索（ザック インナーバッグ／スタッフサック 防水 登山／パックライナー おすすめ／シートゥサミット スタッフサック）。検索上位（WebSearch・12/5。米国リージョン）は my-best・マイナビおすすめナビ（バッグインバッグ・登山用スタッフバッグ）、YAMA HACK、BE-PAL（ULスクエアサック紹介）が中心で、防水タイプ／完全防水タイプの区別とブランド紹介が主。容量別の重量・税込価格を数値で横並びにし、ザックごと防水（インナーバッグ）と仕分け（スタッフサック）の使い分け、両モールで買えるかまで整理した記事は見当たらない。
+- 変更内容: 結論3行（イスカ インナーバッグ 30／ウルトラシル ドライバッグ 8L・数値入り・両モールで8モデル）、QuickPick（3モデル）、容量別早見（buy列）、8モデルの比較表（種類・容量L・重量g・サイズcm・防水の方式・楽天/Amazon税込12/5・buy列）、防水と仕分けの使い分け表、選び方4ポイント（容量・重量・防水の方式・中身が見えるか）、両モールで買えるかの整理、Tips5、見出し形式FAQ5問、選定基準と情報源。description は価格なし（F01 方針）。
+- 役割分担: waterproof-backpack＝本体が防水のリュック。backpack-rain-cover＝外側から覆うカバー。ortlieb-backpack・seatosummit-backpack＝ブランド軸のバッグ。packable-backpack＝折りたためるサブバッグ。本記事＝ザックの内側で使うインナーバッグとスタッフサック4〜45Lの容量・重量・防水の方式と使い分け。
+- 内部リンク（本文→既存）: waterproof-backpack・backpack-rain-cover・camp-backpack-capacity-guide・ultralight-backpack・seatosummit-backpack・ortlieb-backpack・packable-backpack・duffel-bag-camp。
+- 被リンク: waterproof-backpack（基準4の段落末に1文）・backpack-rain-cover（Tips「背中側は覆えない前提で中身を守る」の末尾に1文）・seatosummit-backpack（Tips「撥水のみのモデルは中身を小分けに」の末尾に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「インナーバッグ／スタッフサック／パックライナー」系クエリの発生、waterproof-backpack（8.6位・クリック8）と backpack-rain-cover（5.8位）の順位・クリックが落ちていないかを確認する。
+
+---
+
 ## 2026-12-05 duffel-bag-camp 新規（campkit-20261205-N114）
 
 - **2026-12-05 duffel-bag-camp 新規／狙いKW キャンプ ダッフルバッグ／基準: patagonia-model-guide・osprey-travel-backpack・travel-backpack-40l・backpack-70l-80l の28日 クリック・表示・平均順位 ＝ osprey-travel-backpack クリック8・表示58・CTR 13.79%・平均7.0位、patagonia-model-guide・travel-backpack-40l・backpack-70l-80l はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: osprey-travel-backpack・travel-backpack-40l・backpack-70l-80l・packable-backpack（28日 クリック4・表示142・8.7位））。
