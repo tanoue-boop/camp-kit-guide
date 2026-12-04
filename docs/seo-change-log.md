@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-05 osprey-atmos-aura 新規（campkit-20261205-N116）
+
+- **2026-12-05 osprey-atmos-aura 新規／狙いKW オスプレー アトモス・オーラ／基準: osprey-backpack・osprey-series-guide・osprey-aether-ariel・tent-camping-backpack の28日 クリック・表示・平均順位 ＝ osprey-backpack クリック40・表示1,881・CTR 2.13%・平均9.9位、osprey-series-guide クリック2・表示31・CTR 6.45%・7.5位、osprey-aether-ariel・tent-camping-backpack はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: osprey-aether-ariel・osprey-series-guide・tent-camping-backpack・backpack-50l-60l（同ファイルに行なし））。参考: タスク定義の osprey-backpack（11/23 取得時点 クリック58・表示2,479・9.8位）→ 11/30 取得ではクリック40・表示1,881・9.9位。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「アトモス／オーラ／atmos／aura」を含むクエリは**0件**（作成は続行）。「オスプレ＋50/55/60/65/70/テント泊/縦走/大型」のクエリも0件で、オスプレー系の近いクエリは「オスプレー リュック 普段使い」（osprey-daily-backpack 1.2位）など日常・旅行系のみ。
+- 狙い: 購入直前のモデル名検索（オスプレー アトモス／オスプレー オーラ／アトモス AG 65／アトモス 50 サイズ／オーラ AG サイズ）。検索上位（WebSearch・12/5。米国リージョン）は マイナビおすすめナビ（11407）・hinata（オスプレー用途別）・REI・オスプレー公式（英語のサイズ表）・海外レビューが中心で、アトモス／オーラ全8サイズの容量・重量・背面長・推奨荷重の数値早見、イーサー／エーリエルとの違い、国内の両モールで国内正規品が買えるサイズの整理はない。
+- 変更内容: 結論3行（オーラAG 65 M/L・オーラAG 50 M/L・男性はイーサー55 S/M・両モールで買えたアトモス／オーラは2モデル）、QuickPick（3モデル）、アトモスAG／オーラAG全8サイズの公表値早見（容量L・重量g・背面長cm・外寸cm・推奨荷重kg・12/5の購入可否）、背面長サイズ表、9モデルの比較表（区分・容量・背面長・重量・外寸・推奨荷重・楽天/Amazon税込12/5・buy列）、アトモス／オーラとイーサー／エーリエルの違い（表＋本文）、Tips5、見出し形式FAQ5問、選定基準と情報源。description は価格なし（F01 方針）。
+- 役割分担: osprey-aether-ariel＝イーサー／エーリエル（55〜85L）。osprey-series-guide＝シリーズ一覧（アトモス／オーラは対象外と明記）。tent-camping-backpack・backpack-50l-60l＝複数ブランドの容量帯記事。本記事＝アトモスAG／オーラAG（50L・65L）のサイズ別数値と、イーサー／エーリエルとの違い、両モールで買えるサイズ。
+- 内部リンク（本文→既存）: osprey-aether-ariel・osprey-series-guide・osprey-backpack・tent-camping-backpack・backpack-50l-60l・backpack-back-length-guide・osprey-exos-eja・osprey-womens-backpack・camp-backpack-capacity-guide。
+- 被リンク: osprey-aether-ariel（他の記事で比べるに1行）・osprey-series-guide（他の記事で比べるに1行）・tent-camping-backpack（他の記事で比べるの既存行に1リンク）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「アトモス／オーラ」系クエリの発生、osprey-backpack（9.9位・クリック40）の順位・クリックが落ちていないかを確認する。アトモスAGの国内正規品が入荷したら、カード追加（S/M・L/XL）を検討する。
+
+---
+
 ## 2026-12-05 backpack-stuff-sack-liner 新規（campkit-20261205-N115）
 
 - **2026-12-05 backpack-stuff-sack-liner 新規／狙いKW ザック インナーバッグ・スタッフサック／基準: waterproof-backpack・backpack-rain-cover・ortlieb-backpack・seatosummit-backpack の28日 クリック・表示・平均順位 ＝ waterproof-backpack クリック8・表示262・CTR 3.05%・平均8.6位、backpack-rain-cover クリック1・表示22・CTR 4.55%・5.8位、ortlieb-backpack クリック6・表示157・CTR 3.82%・8.4位、seatosummit-backpack クリック0・表示5・6.6位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: waterproof-backpack・backpack-rain-cover・ortlieb-backpack・seatosummit-backpack・packable-backpack（28日 クリック4・表示142・8.7位））。参考: タスク定義の waterproof-backpack（11/23 クリック13・表示239・8.9位）・backpack-rain-cover（11/30 14日後暫定 クリック1・表示22・5.8位）。
