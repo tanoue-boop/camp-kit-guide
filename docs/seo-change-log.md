@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-05 duffel-bag-camp 新規（campkit-20261205-N114）
+
+- **2026-12-05 duffel-bag-camp 新規／狙いKW キャンプ ダッフルバッグ／基準: patagonia-model-guide・osprey-travel-backpack・travel-backpack-40l・backpack-70l-80l の28日 クリック・表示・平均順位 ＝ osprey-travel-backpack クリック8・表示58・CTR 13.79%・平均7.0位、patagonia-model-guide・travel-backpack-40l・backpack-70l-80l はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: osprey-travel-backpack・travel-backpack-40l・backpack-70l-80l・packable-backpack（28日 クリック4・表示142・8.7位））。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「ダッフル／ボストン／ブラックホール／ベースキャンプ」を含むクエリは**0件**（作成は続行）。近いクエリは大容量・容量系の59行で、受け先はすべて camp-backpack-capacity-guide（「キャンプ リュック 大容量」3.3位・表示3、「リュック 80リットル どのくらい」7.6位・表示14 など）。
+- 狙い: 購入直前のモデル名・条件絞り検索（キャンプ ダッフルバッグ／ダッフルバッグ 大容量 キャンプ／ベースキャンプ ダッフル／BCダッフル）。検索上位（WebSearch・12/5。米国リージョン）は BE-PAL（ダッフルバッグおすすめ8選・容量別・防水15選・キャンプ向けバッグ20選）、hinata、マイナビおすすめナビが中心で、ブランド紹介と容量の目安が主。容量・重量・3辺合計・税込価格を数値で横並びにし、車載／電車・飛行機移動で選び分け、両モールで買えるかまで整理した記事は見当たらない。
+- 変更内容: 結論3行（BCダッフル M／デイライトダッフル60／BCダッフル L・数値入り・両モールで7モデル）、QuickPick（3モデル）、用途別早見（buy列）、7モデルの比較表（容量L・重量g・サイズcm・3辺合計cm・楽天/Amazon税込12/5・buy列）、選び方4ポイント（容量・重量・生地と耐水性・背負えるか）、車載／電車・飛行機移動の選び分け表、両モールで買えるかの整理、見出し形式FAQ5問、選定基準と情報源。description は価格なし（F01 方針）。
+- 役割分担: osprey-travel-backpack＝オスプレーの旅行用リュック・ダッフル（ブランド軸）。travel-backpack-40l＝機内持ち込みのリュック型。backpack-70l-80l＝大型ザック（背負う前提）。packable-backpack＝折りたためるサブバッグ。本記事＝キャンプ道具を運ぶダッフル40〜90Lの容量・重量・3辺合計と移動手段別の選び分け。
+- 内部リンク（本文→既存）: camp-backpack-capacity-guide・osprey-travel-backpack・gear-storage-box・northface-backpack・gregory-backpack・backpack-70l-80l・seatosummit-backpack・travel-backpack-40l・packable-backpack・patagonia-model-guide・patagonia-backpack。
+- 被リンク: osprey-travel-backpack（デイライトダッフル45の段落末に1文）・travel-backpack-40l（ポイント1の末尾に1文）・backpack-70l-80l（機内持ち込みの段落末に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「ダッフルバッグ」系クエリの発生、osprey-travel-backpack（7.0位・クリック8）の順位とクリックが落ちていないかを確認する。
+
+---
+
 ## 2026-12-04 mens-hiking-backpack 新規（campkit-20261204-N113）
 
 - **2026-12-04 mens-hiking-backpack 新規／狙いKW 登山 リュック メンズ／基準: ladies-hiking-backpack 28日 クリック4・表示63・平均9.8位、camp-backpack-beginner クリック18・表示350・11.1位、day-hike-backpack クリック0・表示1・3.0位、mountain-backpack-30l クリック15・表示301・11.7位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: camp-backpack-beginner・day-hike-backpack・mountain-backpack-30l・backpack-35l（28日 クリック8・表示76・7.2位））。
