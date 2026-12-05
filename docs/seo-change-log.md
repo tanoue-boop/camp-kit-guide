@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-06 millet-model-guide 新規（campkit-20261206-N117）
+
+- **2026-12-06 millet-model-guide 新規／狙いKW ミレー（Millet）リュック モデル別・容量別／基準: millet-backpack・day-hike-backpack・tent-camping-backpack・mountain-backpack-30l の28日 クリック・表示・平均順位 ＝ millet-backpack クリック2・表示19・CTR 10.53%・平均6.1位、day-hike-backpack クリック0・表示1・3.0位、mountain-backpack-30l クリック15・表示301・CTR 4.98%・11.7位、tent-camping-backpack はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: millet-backpack・day-hike-backpack・tent-camping-backpack・mountain-backpack-30l）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「ミレー／millet／サースフェー／デフィ／ウェルキン」を含むクエリは**「ミレー ブラックフライデー」1件のみ**（/ranking・表示4・クリック0・6.8位）。モデル名・容量のクエリは0件（作成は続行）。
+- 狙い: 購入直前のブランド＋モデル名検索（ミレー サースフェー／サースフェー 30+5 40+5 違い／ミレー デフィ／ミレー ウェルキン／ミレー リュック 容量）。検索上位（WebSearch・12/6。米国リージョン）は YAMA HACK・山と溪谷オンライン（サースフェー NX の解説）・CAMP HACK（シーン別14選）・BE-PAL（10選）など。どれもシリーズ紹介か用途別のおすすめ一覧で、サースフェー NX 全5容量とウェルキン・デフィを容量・重量・背面長・税込価格の数値で1表に並べた早見と、日帰り／小屋泊／テント泊の容量の選び分けはない（2019年時点の情報が残る記事もある）。
+- 変更内容: 結論3行（日帰り＝ウェルキン 25／30、小屋泊＝サースフェー NX 30+5、テント泊＝50+・両モールで買えたのは11モデル）、QuickPick（3モデル）、11モデルの比較表（用途・容量L・重量g・外寸cm・背面長cm・レインカバー・楽天/Amazon税込12/6・buy列）、価格帯の区切り表（約7.6倍のため4帯）、日帰り／小屋泊／テント泊の選び分け、背面長の早見表、各モデル11、Tips5、見出し形式FAQ5問、選定基準と情報源、他の記事で比べる、まとめ表。description は価格なし（F01 方針）。
+- 役割分担: millet-backpack＝通勤・通学・ビジネス用まで含めたミレー全体の入口（12モデル・用途別）。本記事＝山で使うデフィ・ウェルキン・サースフェー NX に絞り、モデル別・容量別の数値と泊数別の選び分け。重複カードはウェルキン 30・サースフェー NX 30+5（millet-backpack は L、本記事は M）・40+5・50+。
+- 内部リンク（本文→既存）: millet-backpack・day-hike-backpack・mountain-backpack-30l・tent-camping-backpack・backpack-50l-60l・backpack-70l-80l・backpack-back-length-guide・camp-backpack-capacity-guide・backpack-rain-cover・ladies-hiking-backpack・climbing-backpack。
+- 被リンク: millet-backpack（まとめの末尾に1文）・day-hike-backpack（他の記事で比べるに1行）・tent-camping-backpack（他の記事で比べるに1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「サースフェー／ウェルキン／デフィ」系クエリの発生、millet-backpack（6.1位・表示19）の順位が落ちていないかを確認する。
+
+---
+
 ## 2026-12-05 osprey-atmos-aura 新規（campkit-20261205-N116）
 
 - **2026-12-05 osprey-atmos-aura 新規／狙いKW オスプレー アトモス・オーラ／基準: osprey-backpack・osprey-series-guide・osprey-aether-ariel・tent-camping-backpack の28日 クリック・表示・平均順位 ＝ osprey-backpack クリック40・表示1,881・CTR 2.13%・平均9.9位、osprey-series-guide クリック2・表示31・CTR 6.45%・7.5位、osprey-aether-ariel・tent-camping-backpack はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: osprey-aether-ariel・osprey-series-guide・tent-camping-backpack・backpack-50l-60l（同ファイルに行なし））。参考: タスク定義の osprey-backpack（11/23 取得時点 クリック58・表示2,479・9.8位）→ 11/30 取得ではクリック40・表示1,881・9.9位。
