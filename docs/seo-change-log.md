@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-06 backpack-hut-stay 新規（campkit-20261206-N118）
+
+- **2026-12-06 backpack-hut-stay 新規／狙いKW 小屋泊 リュック 30〜40L おすすめ（小屋泊 リュック／山小屋 リュック 何リットル／縦走 リュック 35L）／基準: day-hike-backpack・tent-camping-backpack・backpack-1night-trip・backpack-35l・backpack-40l の28日 クリック・表示・平均順位 ＝ backpack-35l クリック8・表示76・CTR 10.53%・平均7.2位、backpack-40l クリック5・表示42・CTR 11.90%・6.0位、day-hike-backpack クリック0・表示1・3.0位、tent-camping-backpack・backpack-1night-trip はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: day-hike-backpack・tent-camping-backpack・backpack-1night-trip・backpack-35l・backpack-40l）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「小屋泊／山小屋／縦走」を含むクエリは**「テント泊・縦走に適した超軽量バックパックのおすすめは？」1件のみ**（/camp-backpack-beginner・表示1・クリック0・11.0位）。「小屋泊」「山小屋」は0件（作成は続行）。
+- 狙い: 購入直前の条件絞り検索（小屋泊 リュック／山小屋泊 リュック 容量／縦走 リュック 35L）。検索上位（WebSearch・12/6。米国リージョン）は CAMP HACK・BE-PAL（30L前後の軽量特集・40L以上特集）・YAMA HACK（容量の目安表）・タックルノート（50L特集）・ヨドバシの特集。容量の目安（小屋泊30〜40L台）を文章で示すか、容量帯ごとの製品紹介が中心で、山行パターン（泊数・季節・自炊）別の必要容量の早見と、30〜40L帯を容量・重量・背面長・税込価格の数値で1表に並べた比較はない。
+- 変更内容: 結論3行（夏1泊＝30〜35L・テルス35、2泊以上・春秋・自炊＝38〜45L・リッジ40プラス／軽さならエクソス 38・両モールで買えたのは10モデル）、QuickPick（3モデル）、荷物量別の必要容量早見表（6パターン）、10モデルの比較表（向く山行・容量L・重量g・サイズcm・背面長cm・レインカバー・楽天/Amazon税込12/6・buy列）、30〜35L／38〜45Lの選び分け、背面長の早見表、各モデル10、Tips5、見出し形式FAQ5問、選定基準と情報源、他の記事で比べる、まとめ表。description は価格なし（F01 方針）。
+- 役割分担: backpack-1night-trip＝旅行・出張を含む1泊2日全般の容量目安。backpack-35l・backpack-40l＝登山・旅行・通勤を含む容量別の総合比較。day-hike-backpack＝日帰り20〜30L。tent-camping-backpack＝テント泊50〜65L。本記事＝山小屋泊・縦走に用途を絞った30〜40L（+5込みで最大45L）。重複カードはテルス35・ズール35・リッジ30プラス・サースフェー NX 30+5（backpack-35l は L、本記事は M）・40+5・ケストレル 38・リチウム 40・リッジ40プラス・エクソス 38・フューチュラ Pro 40（いずれも backpack-35l／40l／1night-trip と同じ楽天リンク・ASIN）。
+- 内部リンク（本文→既存）: backpack-1night-trip・backpack-35l・backpack-40l・backpack-45l・tent-camping-backpack・day-hike-backpack・camp-backpack-capacity-guide・backpack-back-length-guide・millet-model-guide・backpack-rain-cover。
+- 被リンク: day-hike-backpack（他の記事で比べるに1行）・backpack-1night-trip（他の記事で比べるの表に1行）・backpack-35l（まとめの末尾に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事の表示と「小屋泊／山小屋／縦走」系クエリの発生、backpack-35l（7.2位・表示76）・backpack-40l（6.0位・表示42）の順位が落ちていないかを確認する。
+
+---
+
 ## 2026-12-06 millet-model-guide 新規（campkit-20261206-N117）
 
 - **2026-12-06 millet-model-guide 新規／狙いKW ミレー（Millet）リュック モデル別・容量別／基準: millet-backpack・day-hike-backpack・tent-camping-backpack・mountain-backpack-30l の28日 クリック・表示・平均順位 ＝ millet-backpack クリック2・表示19・CTR 10.53%・平均6.1位、day-hike-backpack クリック0・表示1・3.0位、mountain-backpack-30l クリック15・表示301・CTR 4.98%・11.7位、tent-camping-backpack はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: millet-backpack・day-hike-backpack・tent-camping-backpack・mountain-backpack-30l）。
