@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-06 fuji-climbing-backpack 新規（campkit-20261206-N119）
+
+- **2026-12-06 fuji-climbing-backpack 新規／狙いKW 富士山 登山 リュック おすすめ（20〜30L）（富士山 リュック／富士登山 リュック 容量／富士山 登山 バックパック）／基準: day-hike-backpack・mountain-backpack-30l・backpack-rain-cover の28日 クリック・表示・平均順位 ＝ mountain-backpack-30l クリック15・表示301・CTR 4.98%・平均11.7位、backpack-rain-cover クリック1・表示22・CTR 4.55%・5.8位、day-hike-backpack クリック0・表示1・3.0位（参考: waterproof-backpack クリック8・表示262・CTR 3.05%・8.6位）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: day-hike-backpack・mountain-backpack-30l・backpack-rain-cover・waterproof-backpack。既存の fuji-climb-rental-vs-buy は「レンタルか購入か」の判断記事で商品比較ではないため別主題）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「富士山」「富士登山」を含むクエリは**0件**（「富士」を含むのは「新富士バーナー」系＝/soto-burner のみ。fuji-climb-rental-vs-buy もページ別ファイルに行なし）。季節性（夏の山開き前）が強いため、冬の28日データで0件なのは想定どおり（作成は続行）。
+- 狙い: 夏の富士登山シーズン前の購入直前検索を先に仕込む。検索上位（WebSearch・12/6。米国リージョン）は CAMP HACK・YAMA HACK・マイナビおすすめナビ・BE-PAL・楽天アコンカグアの準備ページ・ヨドバシの特集・タックルノート（25L特集）・rank-king（20L特集）。容量の目安（日帰り25〜30L／山小屋泊30〜45L）を文章で示すか、登山リュック全般の製品紹介が中心で、富士登山の荷物量別の必要容量の早見表と、20〜30L帯をレインカバーの有無・容量・重量・背面長・税込価格の数値で1表に並べた比較はない。
+- 変更内容: 結論3行（日帰り25〜30L・山小屋1泊30L前後・リチウム 30／荷物多めはサースフェー NX 30+5・価格と軽さならトレイルブレイザー 30・両モールで買えたのは10モデル）、QuickPick（3モデル）、荷物量別の必要容量早見表（4パターン）、10モデルの比較表（向く富士登山・容量L・重量g・サイズcm・背面長cm・レインカバー・楽天/Amazon税込12/6・buy列）、22〜25L／28〜30L／30+5〜32Lの選び分け、背面長の早見表、富士登山の雨対策（レインカバー＋防水の袋）、各モデル10、Tips5、見出し形式FAQ5問、選定基準と情報源、他の記事で比べる、まとめ表。description は価格なし（F01 方針）。
+- 役割分担: day-hike-backpack＝低山を含む日帰り登山全般の20〜30L。mountain-backpack-30l＝30L前後の総合比較。backpack-rain-cover＝レインカバー単体。waterproof-backpack＝本体防水のリュック。backpack-hut-stay＝山小屋泊・縦走の30〜40L。fuji-climb-rental-vs-buy＝買うか借りるかの判断。本記事＝富士登山に用途を絞った20〜32L（+5込みで最大35L）。重複カードはタロン 22・リチウム 25・トレイルブレイザー 30・サースフェー NX 30+5 M（day-hike-backpack）、ウェルキン 30・ランクス28・フューチュラ 32（mountain-backpack-30l）、リチウム 30 ダークマーシュ・フューチュラ 27（mens-hiking-backpack）、リッジ30プラス S（backpack-35l・backpack-hut-stay）。いずれも既存記事と同じ楽天リンク・ASIN。
+- 内部リンク（本文→既存）: day-hike-backpack・mountain-backpack-30l・backpack-rain-cover・waterproof-backpack・backpack-hut-stay・backpack-1night-trip・camp-backpack-capacity-guide・backpack-back-length-guide・backpack-25l・millet-model-guide・fuji-climb-rental-vs-buy。
+- 被リンク: day-hike-backpack（他の記事で比べるに1行）・mountain-backpack-30l（他の記事で比べるに1行）・backpack-rain-cover（まとめの末尾に1文）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事のインデックスと表示を確認し、本番の需要は2027年5〜7月（山開き前）に「富士山／富士登山 リュック」系クエリの発生と、mountain-backpack-30l（11.7位・表示301）・day-hike-backpack の順位が落ちていないかで確認する。
+
+---
+
 ## 2026-12-06 backpack-hut-stay 新規（campkit-20261206-N118）
 
 - **2026-12-06 backpack-hut-stay 新規／狙いKW 小屋泊 リュック 30〜40L おすすめ（小屋泊 リュック／山小屋 リュック 何リットル／縦走 リュック 35L）／基準: day-hike-backpack・tent-camping-backpack・backpack-1night-trip・backpack-35l・backpack-40l の28日 クリック・表示・平均順位 ＝ backpack-35l クリック8・表示76・CTR 10.53%・平均7.2位、backpack-40l クリック5・表示42・CTR 11.90%・6.0位、day-hike-backpack クリック0・表示1・3.0位、tent-camping-backpack・backpack-1night-trip はページ別ファイルに行なし（28日の表示0）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: day-hike-backpack・tent-camping-backpack・backpack-1night-trip・backpack-35l・backpack-40l）。
