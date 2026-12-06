@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-07 camera-hiking-backpack 新規（campkit-20261207-N120）
+
+- **2026-12-07 camera-hiking-backpack 新規／狙いKW カメラ 登山 リュック おすすめ（山岳 カメラバッグ／カメラ ハイキング バックパック）／基準: camera-backpack・peakdesign-backpack・day-hike-backpack の28日 クリック・表示・平均順位 ＝ camera-backpack クリック1・表示14・CTR 7.14%・平均7.9位、peakdesign-backpack クリック1・表示8・CTR 12.50%・11.1位、day-hike-backpack クリック0・表示1・3.0位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: camera-backpack・peakdesign-backpack・day-hike-backpack）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「カメラ」「一眼」「ミラーレス」「撮影」を含むクエリは**0件**（作成は続行）。
+- 狙い: 高単価・購入直前の条件絞り検索（カメラ 登山 リュック／山岳 カメラバッグ）。検索上位（WebSearch・12/7。米国リージョン）は BE-PAL（登山へのカメラの持ち運び8選・カメラを持ち運びやすいリュック4選）・CAMP HACK・マイナビおすすめナビ・smartlog・hinata・YAMA HACK・DIME・デジカメWatch（登山カメラザックの試用記事）。ホルスター・ショルダー・リュックを混ぜた運び方の紹介や、容量の目安（20〜40L）・2気室・防水を文章で示す記事が中心で、登山向けのカメラリュックを容量・重量・カメラ収納の目安・三脚固定・レインカバー・税込価格の数値で1表に並べた比較はない。
+- 変更内容: 結論3行（日帰り＝フリップサイド 300 AW III 17L・1.4kg／望遠＝トレック 04 バックパック 18／本格山岳＝エクスプロール V2 30 30L・両モールで買えたのは8モデル）、QuickPick（3モデル）、8モデルの比較表（向く撮影登山・容量L・重量kg・サイズcm・背面長cm・カメラ収納の目安・三脚固定・レインカバー・楽天/Amazon税込12/7・buy列）、価格帯の区切り（1万円台／2万円台／5万円台）、各モデル8、撮影スタイル別の選び分け（ハイキング／日帰り登山／山岳撮影・カメラリュックか登山ザック＋インナーか）、Tips5、見出し形式FAQ5問、選定基準と情報源、他の記事で比べる、まとめ表。description は価格なし（F01 方針）。
+- 役割分担: camera-backpack＝街歩き・旅行・通勤を含むカメラリュック総合。peakdesign-backpack＝ピークデザインのモデル選び。day-hike-backpack＝カメラ専用でない日帰り登山リュック。本記事＝登山・ハイキング用途に絞ったカメラリュック13〜30L。重複カードはアクティブ III・フリップサイド 300／400 AW III・トレック 04 バックパック 18・エクスプロール V2 30（camera-backpack と同じ楽天リンク・ASIN）。Befree バックパック III・リッジ バックパック 27・エクスプロール V2 25 は本記事が初出。
+- 内部リンク（本文→既存）: camera-backpack・peakdesign-backpack・day-hike-backpack・mountain-backpack-30l・backpack-rain-cover・waterproof-backpack・backpack-1night-trip・backpack-back-length-guide・camp-backpack-capacity-guide。
+- 被リンク: camera-backpack（他のリュック記事から選ぶに1行）・peakdesign-backpack（他の記事で比べるに1行）・day-hike-backpack（他の記事で比べるに1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事のインデックスと「カメラ 登山 リュック」系クエリの表示を確認し、camera-backpack（7.9位・表示14）・peakdesign-backpack（11.1位・表示8）の順位が落ちていないかでカニバリを確認する。
+
+---
+
 ## 2026-12-06 fuji-climbing-backpack 新規（campkit-20261206-N119）
 
 - **2026-12-06 fuji-climbing-backpack 新規／狙いKW 富士山 登山 リュック おすすめ（20〜30L）（富士山 リュック／富士登山 リュック 容量／富士山 登山 バックパック）／基準: day-hike-backpack・mountain-backpack-30l・backpack-rain-cover の28日 クリック・表示・平均順位 ＝ mountain-backpack-30l クリック15・表示301・CTR 4.98%・平均11.7位、backpack-rain-cover クリック1・表示22・CTR 4.55%・5.8位、day-hike-backpack クリック0・表示1・3.0位（参考: waterproof-backpack クリック8・表示262・CTR 3.05%・8.6位）**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: day-hike-backpack・mountain-backpack-30l・backpack-rain-cover・waterproof-backpack。既存の fuji-climb-rental-vs-buy は「レンタルか購入か」の判断記事で商品比較ではないため別主題）。
