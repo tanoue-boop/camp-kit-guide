@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-07 deuter-act-trail 新規（campkit-20261207-N121）
+
+- **2026-12-07 deuter-act-trail 新規／狙いKW ドイター ACT トレイル・ACT ライト（ドイター 登山 リュック）／基準: deuter-backpack・deuter-futura-aircontact・deuter-capacity-guide の28日 クリック・表示・平均順位 ＝ deuter-backpack クリック54・表示595・CTR 9.08%・平均7.6位、deuter-futura-aircontact クリック0・表示6・2.3位、deuter-capacity-guide クリック2・表示5・CTR 40.00%・3.8位**（`data-campkit-gsc-page-28d-20261130.tsv`。アンカー付きURLの行は除く）（カニバリ確認: deuter-backpack・deuter-futura-aircontact・deuter-capacity-guide・deuter-speedlite-trailrunning）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「ドイター／deuter」を含むクエリ29行のうち「ACT」「トレイル」「ライト」「登山」を含むものは**0件**（作成は続行）。近いのは「ドイター ザック」表示5・11.8位、「ドイター リュック」表示12・18.3位、「ドイター バックパック」表示8・15.4位。
+- 狙い: 旧シリーズ名（ACT トレイル／ACT ライト）で探す購入直前の検索を、現行の後継モデル（トレイル／エアコンタクト ライト）と名前の近いACライトへつなぐ。検索上位（WebSearch・12/7。米国リージョン）は BE-PAL（ドイタータグ・トレイル30の紹介）・YAMA HACK・CAMP HACK（ドイターの人気リュック30選 等）・rank-king（ドイターのザック10選）・hinata・海外の Backpacker／OutdoorGearLab（ACT Trail 22・28 SL）・backpackinglight（ACT Lite 40）。旧ACT名と現行名の対応、ACT系の後継を容量・重量・背面長調整の有無・税込価格の数値で1表に並べた比較、フューチュラ／エアコンタクト コアとの選び分けを示した記事はない。
+- 変更内容: 結論3行（日帰り＝トレイル 25 25L・1,020g／軽さ＝ACライト 23 890g／小屋泊＝エアコンタクト ライト 40+10 1,590g・旧名と現行名の対応・両モールで買えたACT系の後継は8モデル）、QuickPick（3モデル）、8モデルの比較表（ライン・向く山行・容量L・重量g・サイズcm・背面長（固定／調整式）・レインカバー・楽天/Amazon税込12/7・buy列）、価格帯の区切り（1万円台／3万円前後）、各モデル8（日帰り4／泊まり4）、フューチュラ／エアコンタクトとの違いの表（5ライン）、山行別の選び分け、Tips5、見出し形式FAQ5問、選定基準と情報源、他の記事で比べる、まとめ表。description は価格なし（F01 方針）。
+- 役割分担: deuter-backpack＝通勤・自転車を含むブランド全体。deuter-futura-aircontact＝フューチュラ（通気メッシュ）とエアコンタクト コアを中心にした背面通気モデル12選。deuter-capacity-guide＝容量順の早見。deuter-speedlite-trailrunning＝スピードライト系の軽量モデル。本記事＝旧ACT系の後継（トレイル・エアコンタクト ライト）＋ACライト。重複カードはACライト 23（deuter-futura-aircontact・deuter-capacity-guide・deuter-speedlite-trailrunning）・トレイル 22 SL（ladies-hiking-backpack）・エアコンタクト ライト 45+10 SL（deuter-futura-aircontact）で、いずれも既存記事と同じ楽天リンク・ASIN。トレイル 23 SL・トレイル 25・エアコンタクト ライト 35+10 SL・40+10・50+10（アンバー×メープル）は本記事が初出。
+- 内部リンク（本文→既存）: deuter-futura-aircontact・deuter-capacity-guide・deuter-backpack・deuter-speedlite-trailrunning・day-hike-backpack・backpack-hut-stay・backpack-back-length-guide・backpack-1night-trip・backpack-45l・backpack-50l-60l・backpack-rain-cover・ladies-hiking-backpack・mountain-backpack-30l・camp-backpack-capacity-guide。
+- 被リンク: deuter-backpack（ラインガイドの段落に1文）・deuter-futura-aircontact（ドイターの他ラインと比べるに1行）・deuter-capacity-guide（他の記事で比べるに1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事のインデックスと「ドイター ACT／トレイル／エアコンタクト ライト」系クエリの表示を確認し、deuter-backpack（7.6位・表示595）の順位が落ちていないかでカニバリを確認する。
+
+---
+
 ## 2026-12-07 camera-hiking-backpack 新規（campkit-20261207-N120）
 
 - **2026-12-07 camera-hiking-backpack 新規／狙いKW カメラ 登山 リュック おすすめ（山岳 カメラバッグ／カメラ ハイキング バックパック）／基準: camera-backpack・peakdesign-backpack・day-hike-backpack の28日 クリック・表示・平均順位 ＝ camera-backpack クリック1・表示14・CTR 7.14%・平均7.9位、peakdesign-backpack クリック1・表示8・CTR 12.50%・11.1位、day-hike-backpack クリック0・表示1・3.0位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: camera-backpack・peakdesign-backpack・day-hike-backpack）。
