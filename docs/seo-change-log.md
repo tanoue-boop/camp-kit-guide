@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-07 baby-carrier-hiking-pack 新規（campkit-20261207-N122）
+
+- **2026-12-07 baby-carrier-hiking-pack 新規／狙いKW ベビーキャリア 登山 おすすめ（キッドキャリア ハイキング／子供 背負う リュック 登山）／基準: kids-hiking-backpack・day-hike-backpack の28日 クリック・表示・平均順位 ＝ kids-hiking-backpack クリック0・表示26・平均9.0位、day-hike-backpack クリック0・表示1・3.0位**（`data-campkit-gsc-page-28d-20261130.tsv`）（カニバリ確認: kids-hiking-backpack・day-hike-backpack）。
+- **GSC 該当クエリ**（`data-campkit-gsc-qp-28d-20261130.tsv`。リポジトリに data/ の GSC ファイルは無し）: 「ベビーキャリア」「キッドキャリア」「チャイルドキャリア」「背負子」「抱っこ」「おんぶ」「子供／子連れ＋登山」を含むクエリは**0件**（作成は続行）。子ども系で表示があるのは kids-sleeping-bag の寝袋クエリと、kids-hiking-backpack の「保育園児」表示1のみ。
+- 狙い: 子どもを背負って山を歩く購入直前の検索に、対象月齢・体重上限・おんぶ開始月齢・本体重量・税込価格の数値早見で答える。検索上位（WebSearch・12/7。米国リージョン）は マイナビおすすめナビ（512）・BE-PAL（334245＝登山用ベビーキャリア5選、425390＝軽量ベビーキャリーのテスト）・my-best（3602）・モンベル公式・海外の GearJunkie／Babylist／Tales of a Mountain Mama。比較されるのはドイター キッドコンフォート（アクティブ）・オスプレー ポコプラス・マックパック ポッサム・モンベル ポケッタブルベビーキャリア等のフレーム型・登山専用品で5〜10製品。国内の両モールで国内正規品が買えるかどうか、ソフトキャリアのおんぶ開始月齢・体重上限を数値で横並びにした記事はない。
+- 変更内容: 結論3行（長く使う＝OMNI Classic 20.4kg・おんぶ6〜48カ月／予算と軽さ＝コランハグ ライト 537g／乗せ降ろし＝Alta・両モールで国内正規品が買えたフレーム型は0モデル）、QuickPick（3モデル）、7モデルの比較表（対象月齢・体重kg・おんぶ開始・最大積載量・本体重量g・抱き方・楽天/Amazon税込12/7・buy列）、価格帯の区切り（1万円台／2万〜3万円台）、各モデル7（エルゴベビー2／アップリカ2／サイベックス1／ベビービョルン2）、フレーム型キッドキャリアの公表値の参考表（オスプレー ポコ LT・ポコ・ポコプレミアム・ポコソフト、ドイター キッドコンフォート。購入リンクなし）、使い方別の選び分け、Tips5、見出し形式FAQ5問、選定基準と情報源（不採用モデルと理由）、他の記事で比べる、まとめ表。安全に関わる値はメーカー公表値として出典を明記し「使用の可否・調整方法は取扱説明書で確認」と記載。description は価格なし（F01 方針）。
+- 役割分担: kids-hiking-backpack＝自分で歩ける子どもが背負うキッズリュック8〜18L。day-hike-backpack＝大人の日帰り登山リュック。本記事＝大人が子どもを背負うベビーキャリア（おんぶ対応）。商品の重複なし（7モデルとも本サイト初出）。
+- 内部リンク（本文→既存）: kids-hiking-backpack・day-hike-backpack・ladies-hiking-backpack・mens-hiking-backpack・backpack-rain-cover・backpack-back-length-guide・kids-sleeping-bag。
+- 被リンク: kids-hiking-backpack（はじめにの段落に1文）・day-hike-backpack（他の記事で比べるに1行）。updatedAt 不変。
+- 効果測定: 2〜3週間後に本記事のインデックスと「ベビーキャリア 登山」「キッドキャリア」「子連れ 登山」系クエリの表示を確認し、kids-hiking-backpack（9.0位・表示26）の順位が落ちていないかでカニバリを確認する。
+
+---
 ## 2026-12-07 deuter-act-trail 新規（campkit-20261207-N121）
 
 - **2026-12-07 deuter-act-trail 新規／狙いKW ドイター ACT トレイル・ACT ライト（ドイター 登山 リュック）／基準: deuter-backpack・deuter-futura-aircontact・deuter-capacity-guide の28日 クリック・表示・平均順位 ＝ deuter-backpack クリック54・表示595・CTR 9.08%・平均7.6位、deuter-futura-aircontact クリック0・表示6・2.3位、deuter-capacity-guide クリック2・表示5・CTR 40.00%・3.8位**（`data-campkit-gsc-page-28d-20261130.tsv`。アンカー付きURLの行は除く）（カニバリ確認: deuter-backpack・deuter-futura-aircontact・deuter-capacity-guide・deuter-speedlite-trailrunning）。
