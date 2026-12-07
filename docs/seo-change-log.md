@@ -4,6 +4,32 @@
 
 ---
 
+## 2026-12-07 流入上位記事に「一緒にそろえたい小物」の節を追加・第3弾（campkit-20261207-A03）
+
+- **狙い**: 購入点数の積み上げ（A01・A02 の続き）。Amazon はクリック後24時間の買い物すべてが対象なので、本題の商品と一緒に使う小物・消耗品へのボタンを増やす。
+- **対象の選定**: `data-campkit-gsc-page-28d-20261207.tsv` のクリック上位で ProductCardMdx を含む記事から、A01・A02 の30本を除いて上から15本。既存の小物の節がある stove-fan（「ストーブファンと一緒にそろえたい安全装備」）・cassette-gas-heater（「あわせて用意したい一酸化炭素チェッカー」）・vastland-tent（「あると便利な関連アイテム：VASTLAND グランドシート」）と、本題の商品が無いセール時期ガイドの camp-gear-sale-timing は飛ばした。
+- **変更内容**: 比較表・ランキングの後、お手入れ／Tips の節の前に「## ◯◯と一緒にそろえたい小物」を追加し、2〜3点の ProductCardMdx と「なぜ一緒に要るか」の1〜2文、小物を扱う既存記事への文脈内リンクを置いた。カードは既存記事のカードを属性ごとコピー（affiliateUrl・amazonAsin・name・image・price・評価はそのまま／rank は外す／description と badge だけ節に合わせて書き直し、価格・在庫の表現は入れない）。`_file/card-name-check.tsv` で soldout のカード（同じ affiliateUrl の別記事カードを含む）は使っていない。
+- **記事ごとに足したカード（id ← コピー元記事）**:
+  - family-camp-cot: cs-eva-foam-m3318 ← closed-cell-mat／liner-rank-5 ← sleeping-bag-liner／komkom-air-pillow ← camp-pillow
+  - inflatable-mat: cs-eva-foam-m3318 ← closed-cell-mat／flextail-tiny-pump-x ← camp-air-pump／zencamps-air-pillow ← camp-pillow
+  - nanga-sleeping-bag: r893-inflater-mat ← camp-sleeping-mat／liner-rank-4 ← sleeping-bag-liner／origintree-air-pillow ← camp-pillow
+  - closed-cell-mat: pykespeak-r893 ← inflatable-mat／origintree-air-pillow ← camp-pillow
+  - duo-tent: peg-hammer-set ← forged-peg／muranokajiya-tgr-4jset ← guy-rope-recommend／logos-power-waterproof-spray ← tent-waterproof-spray
+  - gregory-30l: rc-gregory-3050 ← backpack-rain-cover／sl-isuka-inner30 ← backpack-stuff-sack-liner
+  - guy-rope-recommend: iwano-30-8 ← forged-peg／freell-peg-hammer ← peg-hammer
+  - logos-bonfire: zen-camps-sheet ← bonfire-sheet／field-to-summit-tong ← fire-tongs／fg-longleather ← fireproof-gloves
+  - logos-sleeping-bag: vastland-inflatable-8cm ← inflatable-mat／komkom-air-pillow ← camp-pillow
+  - salomon-backpack: rc-deuter-1 ← backpack-rain-cover／sl-sts-ultrasil8 ← backpack-stuff-sack-liner
+  - camp-electric-heater: maruka-ace-25 ← hot-water-bottle／cordless-blanket-large ← electric-blanket-camp
+  - coleman-sleeping-bag: thick-inflater-mat-75cm ← camp-sleeping-mat／liner-rank-1 ← sleeping-bag-liner
+  - montane-rab-backpack: sl-isuka-inner30 ← backpack-stuff-sack-liner／dabada-carbon-pole ← trekking-pole
+  - mountain-backpack-30l: rc-deuter-1 ← backpack-rain-cover／hikinglife-carbon-pole ← trekking-pole／millet-mini-packable-waist-pouch ← hiking-hip-bag
+  - outdoor-commute-backpack: rc-osprey-hivis-s ← backpack-rain-cover／breakthrough-22000 ← mobile-battery-camp
+- **変えていないもの**: 既存の文章・カード・比較表・updatedAt（差分は15ファイルとも追加行のみ）。
+- **効果測定**: 2〜3週間後に、対象15記事の1セッションあたりアフィリクリック数と、Amazon の1注文あたり点数（同時購入）を追加前と比べる（A01・A02 の30本とまとめて見る）。
+
+---
+
 ## 2026-12-07 流入上位記事に「一緒にそろえたい小物」の節を追加・第2弾（campkit-20261207-A02）
 
 - **狙い**: 購入点数の積み上げ（A01 の続き）。Amazon はクリック後24時間の買い物すべてが対象なので、本題の商品と一緒に使う小物・消耗品へのボタンを増やす。
