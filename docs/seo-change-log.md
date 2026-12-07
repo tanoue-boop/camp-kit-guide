@@ -4,6 +4,32 @@
 
 ---
 
+## 2026-12-07 流入上位記事に「一緒にそろえたい小物」の節を追加・第2弾（campkit-20261207-A02）
+
+- **狙い**: 購入点数の積み上げ（A01 の続き）。Amazon はクリック後24時間の買い物すべてが対象なので、本題の商品と一緒に使う小物・消耗品へのボタンを増やす。
+- **対象の選定**: `data-campkit-gsc-page-28d-20261207.tsv` のクリック上位で ProductCardMdx を含む記事から、A01 の15本を除いて上から15本。既存の小物の節がある stove-fan（「ストーブファンと一緒にそろえたい安全装備」）・cassette-gas-heater（「あわせて用意したい一酸化炭素チェッカー」）と、本題の商品が無いセール時期ガイドの camp-gear-sale-timing は飛ばした。
+- **変更内容**: 比較表・ランキングの後（お手入れ／Tips、無い記事は FAQ の前）に「## ◯◯と一緒にそろえたい小物」を追加し、2〜3点の ProductCardMdx と「なぜ一緒に要るか」の1〜2文、小物を扱う既存記事への文脈内リンクを置いた。カードは既存記事のカードを属性ごとコピー（affiliateUrl・amazonAsin・name・image・price・評価はそのまま／rank は外す／description と badge だけ節に合わせて書き直し、価格・在庫の表現は入れない）。`_file/card-name-check.tsv` で soldout のカード（同じ affiliateUrl の別記事カードを含む）は使っていない。
+- **記事ごとに足したカード（id ← コピー元記事）**:
+  - backpack-45l: rc-deuter-3 ← backpack-rain-cover／tnf-mayfly-hip-pouch ← hiking-hip-bag／gentos-hw-g433hd ← camp-headlight-beginner
+  - gregory-daypack: rc-captainstag-35 ← backpack-rain-cover／gregory-nano-sling ← sling-bag-outdoor
+  - ogawa-tent: iwano-30-8 ← forged-peg／reiden-peg-hammer ← peg-hammer／logos-power-waterproof-spray ← tent-waterproof-spray
+  - camp-air-pump: furumiya-23600 ← mobile-battery-camp／bears-rock-inflatable-5cm ← camp-sleeping-mat
+  - mysteryranch-backpack: rc-millet-m ← backpack-rain-cover／tnf-mayfly-hip-pouch ← hiking-hip-bag
+  - llbean-backpack: rc-osprey-hivis-s ← backpack-rain-cover／chums-wearable-sling ← sling-bag-outdoor
+  - portable-electric-kettle: tm-snowpeak-450 ← titanium-mug／campingmoon-dripper ← camp-coffee-dripper／tb-zojirushi-seamless ← thermal-bottle
+  - kids-sleeping-bag: bears-rock-inflatable-5cm ← camp-sleeping-mat／zencamps-air-pillow ← camp-pillow／liner-rank-1 ← sleeping-bag-liner
+  - naturehike-tent: peg-hammer-set ← forged-peg／geertop-groundsheet ← ground-sheet／logos-power-waterproof-spray ← tent-waterproof-spray
+  - torch-burner: captainstag-firepot-set ← charcoal-starter／sanroku-fire-blow ← fire-blower／silvabond-leather ← winter-camp-gloves
+  - iwatani-stove: co-checker-jsm-rank1 ← co-checker／vastland-kettle-13l ← camp-kettle-recommend
+  - camp-kettle-recommend: soto-st310 ← soto-burner／tm-waq-450 ← titanium-mug
+  - pup-tent: zencamps-groundsheet ← ground-sheet／iwano-30-8 ← forged-peg／reiden-peg-hammer ← peg-hammer
+  - arcteryx-arro22: nfb-boulder-mini ← northface-boulder-backpack／breakthrough-22000 ← mobile-battery-camp
+  - mountain-camp-lantern: ladweather-headlight-42g ← camp-headlight-beginner／breakthrough-22000 ← mobile-battery-camp
+- **変えていないもの**: 既存の文章・カード・比較表・updatedAt（差分は15ファイルとも追加行のみ）。
+- **効果測定**: 2〜3週間後に、対象15記事の1セッションあたりアフィリクリック数と、Amazon の1注文あたり点数（同時購入）を追加前と比べる（A01 の15本とまとめて見る）。
+
+---
+
 ## 2026-12-07 売れる記事の底上げ：nanga-down-jacket（campkit-20261201-K12）
 
 - **狙った検索語**（GSC 28日・2026-12-07版・表示順・購入意図）: ナンガ ダウン 暖かい 順（100表示・5.5位）／ナンガ ダウン おすすめ（60・7.5位）／ナンガ オーロラ ダウンジャケット 寒い（43・7.2位）／ナンガ ダウン 比較（37・7.6位＋見出しアンカー付きURLで計18）／ナンガ ダウンジャケット おすすめ（27・5.7位）／ナンガ ダウン メンズ おすすめ（22・8.4位）／ナンガ おすすめダウン（8・7.5位）／ナンガ ダウン 暖かい（8・10.3位）／ナンガ ダウンジャケット 種類（6・10.3位）／ナンガ ダウンジャケット（5・7.8位）。上位2語の WebSearch では BE-PAL・楽天ショップの特集ページ・mybest・hinata が上位。フィルパワー・ダウン量・素材（オーロラテックス）・用途（登山／タウン／キャンプ）で分ける構成で、ナンガのジャケットだけを暖かい順に並べた表は見当たらなかった。
