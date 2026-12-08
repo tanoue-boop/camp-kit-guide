@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-08 S07 ブラックフライデー案内の撤去（campkit-20261208-S07）
+
+- **狙い**: Amazon ブラックフライデー（本セール 12/7 23:59 まで）終了後に期間限定の案内が残ると、読者の誤解と信頼低下につながるため撤去・過去形化。割引率・セール価格は書いていない。
+- **撤去した記事（29本）**:
+  - C07形式「Amazonブラックフライデー（先行セール 11/27〜11/29、本セール 11/30〜12/7）の期間中は…」段落を削除（25本）: arcteryx-backpack／backcountry-backpack／camp-air-pump／camp-backpack-beginner／camp-backpack-capacity-guide／camp-rice-cooker／car-camp-lighting／car-side-tarp／deuter-backpack／family-camp-cot／guy-rope-recommend／helinox-chair／inflatable-mat／karrimor-backpack／mountain-camp-lantern／mysteryranch-backpack／nanga-down-jacket／nanga-sleeping-bag／naturehike-tent／ogawa-tent／osprey-daily-backpack／pup-tent／sleeping-bag-temperature-guide／soto-burner／torch-burner
+  - S04b形式「ブラックフライデー期間（Amazon 11/27〜12/7、楽天 11/19〜11/25）は…」を削除（4本）: camp-table-set／jackery-power-station／portable-power-large／winter-camp-tent
+- **Amazon BF の文だけ削除し、楽天スーパーSALEの文と sale-timing へのリンクを残した記事（5本）**: cassette-gas-heater（終了済みの楽天ブラックフライデーの文も削除し「楽天スーパーSALE（…）の期間中は…」に言い換え）／co-checker／dutch-oven／electric-blanket-camp／winter-camp-guide
+- **残した楽天行**: 上の29本すべてで、直後の「楽天スーパーSALE（2026年12月4日(金)20:00～12月11日(金)01:59）もセール対象になることがあります。」の段落は残置（29本）。＋「セール時期の目安：」形式の5本。
+- **書き換えた記事**:
+  - camp-gear-sale-timing: Amazon BF（先行・本セール）・ポイントアップ・楽天BF を「2026年は終了」の過去形に（リード・結論・日程表・「今開催中」の節・FAQ 2問・まとめ表・description・情報源欄）。「今開催中のアウトドア用品セールと、次の大型セール」の表に楽天スーパーSALE（開催中・終了後は2027年の次回を公式発表後に更新）、Amazon 初売り・新生活セール（2027年はいずれも未発表と明記・2026年の実績日程を併記）。年間表に2026年の Amazon 新生活セール（3/3〜3/9）を追加。title・カード・QuickPick・比較表は不変。updatedAt 2026-12-08。
+  - peakdesign-backpack: 「11/20 の価格はブラックフライデーのセール価格（20%OFF/40%OFF 表示）」の注記を、12/8 に楽天・Amazon の販売ページで再確認した現在価格の一覧に置換（割引率の記述は削除）。価格の注記・まとめ文も同様に更新。カード・比較表・affiliateUrl・amazonAsin・description は不変。updatedAt 2026-12-08。
+- **残したもの（期間限定ではない一般論のため）**: 「ブラックフライデーや楽天スーパーSALEの日程は sale-timing に」等の年中行事としての言及（camp-backpack-capacity-guide／camp-gear-where-to-buy／chums-backpack／coleman-backpack／gregory-backpack／iwatani-stove／karrimor-backpack／patagonia-backpack／portable-power-guide／sleeping-bag-temperature-guide）。
+- **12/11 02:00 以降の S08 の対象**: 上記29本＋5本（計34本）の楽天スーパーSALE行の撤去、および camp-gear-sale-timing の楽天スーパーSALE（開催中→終了）・まとめ表・FAQ の書き換え。あわせて baby-carrier-hiking-pack／camera-hiking-backpack／deuter-act-trail の「12月11日まで楽天スーパーSALEの期間中のため…」の価格注記も S08 の確認対象。
+
+---
+
 ## 2026-12-08 順位押し上げ：mobile-battery-camp（campkit-20261208-P08）
 
 - **改修前（効果測定の基準）**: GSC 28日 表示 277・クリック 5・平均 9.6位。
