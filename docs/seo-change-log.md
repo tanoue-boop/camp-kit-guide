@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-11 arcteryx-alpha-fl 新規（campkit-20261211-N132）
+
+- **狙いKW**: アークテリクス アルファ FL 20 レビュー・アルファ FL 容量（副: アルファ FL 30／アルファ FL 45／アークテリクス アルファ FL 重さ）。
+- **基準（`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日・本体URL行）**: arcteryx-backpack クリック59・表示1,694・平均8.0位（タスク記載の参考値と一致）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「アルファ」「alpha」×「アークテリクス」「arcteryx」は2クエリ・全行 arcteryx-backpack が受けている。「アークテリクス アルファ fl20 レビュー」本体URL 4クリック・17表示・5.8位（アンカー付きURL行11行を足すと69表示・4クリック。アンカー行の順位は5.0〜8.2位＝タスク記載の「69表示・4クリック・8.2位」と整合）／「アルファ fl 20 バックパック」0・2・7.0位。「アルファ fl 30」「fl 45」「容量」「重さ」を含むクエリは0件。
+- **カニバリ確認**: arcteryx-backpack（9モデル・FL 20／30 をカード2枚で紹介）・arcteryx-backpack-capacity（N84・10モデルの容量早見・FL 20／30 を含む）・arcteryx-mantis-daypack（N77）・arcteryx-arro22（N12）。content/posts に arcteryx-alpha-fl は無く、アルファ FL を主題にした記事も無い（アルファ FL を含む9記事はいずれも一覧の1枚または言及）→ 新規作成（リライトではない）。本記事は**FL 20／30／40／45 の公表容量×重さ×外寸×背面長×両モールの在庫の早見、アロー／マンティスとの数値比較、日帰り／冬の日帰り／小屋泊の選び分け**で差別化。FL 30 は既存5記事と同じ SKU・ASIN（canpanera/a31033・B0FX6B3RH6）、FL 20 は既存記事（Black・B0FX6G7LFC＝Amazon 在庫切れ）と別の Dynasty（basecamp-saga・B0FLJVG5JM）。
+- **上位サイト（12/11 検索「アークテリクス アルファ FL 20 おすすめ レビュー」「アルファ FL 30 容量 重さ アークテリクス」・WebSearch は米国リージョン）**: 結果はほぼアークテリクス公式サイトの各国版製品ページ（alpha-fl-20-backpack-0348／alpha-fl-30-backpack-0349）のみで、比較記事・レビュー記事は上位に出なかった。公式ページは用途（ミニマリストのクライミング・登頂）、素材（Hadron AC² LCP）、外寸（FL 30＝57×28×18cm）、RECCO 内蔵、各国価格を載せるが、**20と30の公表容量の差（24L／30L）・重さの販売店差・背面長・国内の両モールでの在庫を1表にまとめたページは見当たらない**。
+- **変更内容**: 新規記事（10製品＝アルファ FL 2＋比較枠8・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 10枚 OK）。構成＝結論（3行・容量/重量/背面長/価格・「アルファ FL 本体は2モデル」明記）→QuickPick（3枠）→はじめに→FL 20／30／40／45 の早見（4行）→比較表（型番・容量・重量・1Lあたり・サイズ・背面長・開閉・楽天/Amazon税込12/11・buy列・10行）＋価格帯区切り→選び方4ポイント→各製品10→日帰り・冬の日帰り・小屋泊の選び分け表→アロー／マンティスとの違い（4モデルの数値表）→Tips5→FAQ5（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。title「アークテリクス アルファ FL 20・30 レビュー【2026年】容量24L/30L・重さ600g/648gを比較｜FL 45・FL 40は買える？」、description（約140字）は容量・重さを入れ価格は入れていない。thumbnail は fallback `/images/outdoor-03.png`。「レビュー」は販売ページの表記とレビュー件数の説明にとどめ、使用感の体験・星の数の創作はしていない。
+- **製品数10・アルファ FL 本体2の理由**: FL 40（楽天は輸入品を扱う店のみ・Amazon 購入ボックス無し）・FL 45（両モールで国内向けの出品なし）・アルファ SL 23（楽天 blueearth q1 のみ確認。Amazon `/s` 2本目がボット確認でブロック＝回避せず未確認）は不採用。ブラックダイヤモンド2・ペツル・マムート・ミレー2・グレゴリー・ドイターの軽量アルパイン系8モデルで補った。
+- **価格注記**: 12/11 01:20 前後（楽天スーパーSALE 終了前）の取得。Amazon が安い＝ペツル バグ（約8%）・マムート トリオン 28（約8%）・ミレー プロライター 30+10（約9%）、ほか7モデルは同額。12/12 以降の巡回で再確認。
+- **内部リンク**: 本文→既存 15記事（arcteryx-backpack・arcteryx-backpack-capacity・arcteryx-mantis-daypack・arcteryx-arro22・climbing-backpack・ultralight-backpack・day-hike-backpack・mountain-backpack-30l・winter-mountain-backpack・backpack-hut-stay・backpack-back-length-guide・blackdiamond-backpack・mammut-backpack・millet-backpack・gregory-backpack）。既存→本記事 2本（arcteryx-backpack の選び方 ポイント5の段落末に1文／arcteryx-backpack-capacity の第10位 アルファ FL 30 解説の末に1文。いずれも updatedAt 不変）。
+- **起票**: article-fix-backlog に out_of_stock 2行（arcteryx-backpack-capacity 第7位 FL 20＝楽天 canpanera/a31559 q0・Amazon B0FX6G7LFC 在庫切れで両モール停止〔priority A〕／arcteryx-backpack 第8位 FL 20＝Amazon B0FX6G7LFC 在庫切れ〔priority B〕）。
+- **効果測定**: 2〜3週間後に「アークテリクス アルファ fl20 レビュー」「アルファ fl 30」「アークテリクス アルファ fl 容量」の表示・順位がどちらのURLに付くかを確認し、arcteryx-backpack（59・1,694・8.0位）・arcteryx-backpack-capacity の28日が落ちていないかを併せて確認する。
+
+---
+
 ## 2026-12-11 backcountry-airbag-pack 新規（campkit-20261211-N131）
 
 - **狙いKW**: バックカントリー エアバッグ ザック・雪崩 エアバッグ バックパック（副: エアバッグ ザック スキー／エアバッグ バックパック スノーボード）。
