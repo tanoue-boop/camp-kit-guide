@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-10 nanga-backpack 新規（campkit-20261210-N129）
+
+- **狙いKW**: ナンガ リュック・NANGA バックパック（副: ナンガ ザック／ナンガ リュック 容量）。
+- **基準（`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日・本体URL行）**: nanga-down-jacket クリック109・表示1,918・平均8.1位／nanga-sleeping-bag クリック17・表示656・平均9.8位。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「ナンガ」「NANGA」×「リュック」「バックパック」「ザック」のクエリは **0件**（ナンガ関連 99行のうちバッグ系は「ナンガ ダウンバッグ オーロラ 違い」＝寝袋の意味で nanga-down-jacket 1表示・19.0位／nanga-sleeping-bag 2表示・35.5位のみ）。需要は既存2記事のブランド名流入からの横展開として作成。
+- **カニバリ確認**: 該当なし。content/posts に nanga-backpack は無く、ナンガのリュックを主題にした記事も無い（「ナンガ」を含む記事は寝袋・ダウン・セール時期などで主題が別）。他ブランド記事との重なりは、比較枠のパーゴワークス バディ22・アルク24（paagoworks-backpack と同じ SKU・ASIN）とミレー クーラ 30・20（millet-backpack・outdoor-commute-backpack・isuka-backpack と同じ SKU・ASIN）。本記事の主題はブランド名「ナンガ」なので検索意図は重ならない想定。
+- **上位サイト（12/10 検索「ナンガ リュック おすすめ エコパック」「NANGA バックパック Fibermax TUL」）**: BE-PAL（エコパック UR バックパック単品紹介・ECOPAK 新作6アイテム紹介・Fibermax TUL シリーズ紹介）、楽天のカンパネラ（ナンガのバッグ特集）、CAMP HACK。単品・新作紹介が中心で、**ナンガのリュック全モデルを容量・重量・価格で並べた比較記事や、両モールで買えるモデル数を示した記事は上位に無い**。
+- **変更内容**: 新規記事（9製品＝ナンガ5＋比較枠4・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 9枚 OK）。構成＝結論（3行・容量/重量・「ナンガ本体は5モデル」明記）→QuickPick（3枠）→はじめに→ナンガ5モデルの容量×重量×価格の早見→比較表（容量・重量・サイズ・背面長・素材の公表表記・PC収納・楽天/Amazon税込12/10・buy列・9行）→選び方4ポイント→ナンガ5選→比較枠4選→通勤／日帰り／キャンプの選び分け表→Tips5→FAQ5（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。title「ナンガ（NANGA）リュック・バックパックおすすめ【2026年】買える全5モデルを容量16〜30L・重量114〜920gで比較」、description（150字）は容量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-05.png`。
+- **価格注記**: 12/10（楽天スーパーSALE 期間中）の取得。Amazon が安い＝UR デイバッグ（約15%）・クーラ 20（約17%）・クーラ 30（約20%）・ナップサック（約10%）、高い＝UR バックパック（約4%）。Fibermax TUL バックパックは楽天で 18,800円（SNB-SHOP）と 24,200円（ムー）の表示差あり。12/11 以降の巡回で再確認。
+- **内部リンク**: 本文→既存 13記事（nanga-sleeping-bag・nanga-down-jacket・camp-backpack-capacity-guide・backpack-back-length-guide・kids-hiking-backpack・paagoworks-backpack・millet-backpack・camp-backpack-beginner・solo-camp-backpack・outdoor-commute-backpack・day-hike-backpack・backpack-rain-cover・backpack-20l）。既存→本記事 2本（nanga-sleeping-bag の末尾「寝袋おすすめ10選」の段落の後に1文／nanga-down-jacket の「一緒にそろえたい小物」節の末尾に1文。いずれも既存の本文・カード・updatedAt は不変）。
+- **効果測定**: 2〜3週間後に「ナンガ リュック」「NANGA バックパック」「ナンガ ザック」の表示・順位を確認し、nanga-down-jacket（109・1,918・8.1位）・nanga-sleeping-bag（17・656・9.8位）の28日が落ちていないかを併せて確認する。
+
+---
+
 ## 2026-12-10 snowboard-backcountry-pack 新規（campkit-20261210-N128）
 
 - **狙いKW**: バックカントリー ザック スノーボード おすすめ（副: スノーボード バックカントリー バックパック／スノーボード ザック ボード 固定／バックカントリー スノーボード リュック）。
