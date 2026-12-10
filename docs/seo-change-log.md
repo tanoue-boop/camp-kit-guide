@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-10 snowboard-backcountry-pack 新規（campkit-20261210-N128）
+
+- **狙いKW**: バックカントリー ザック スノーボード おすすめ（副: スノーボード バックカントリー バックパック／スノーボード ザック ボード 固定／バックカントリー スノーボード リュック）。
+- **基準（`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日）**: backcountry-backpack クリック110・表示849・平均7.6位／winter-mountain-backpack **ページ行なし**（12/9 公開のため 0・0）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「バックカントリー ザック スノーボード おすすめ」は backcountry-backpack が受けており、本体URL 50表示・14クリック・5.1位＋アンカー付きURL 各20〜22表示・5.9位（タスク記載の 198表示・14クリック・5.9位はアンカー行込みの合算）。ほかに「スノーボード ザック 固定」1表示・9.0位、「スノーボード」1表示・1.0位（いずれも backcountry-backpack）、「スノーボード バック パック 10l」1表示・6.0位（camp-backpack-capacity-guide）。
+- **カニバリ確認**: backcountry-backpack（スキー・ボード兼用のBCザック9選）・winter-mountain-backpack（ピッケル・アイゼン軸の雪山ザック）。本記事は**スノーボードの固定方式（縦・横・斜め・スプリットボードのA型）×容量×重量×税込価格の早見**と日帰り／小屋泊の選び分けで差別化。採用8モデル中7モデルは backcountry-backpack と同じ SKU・ASIN（ホグロフス ラティニャ 18 は haglofs-backpack と同じ）なので、2〜3週間後に「バックカントリー ザック スノーボード おすすめ」で2記事の表示・順位が食い合っていないかを確認する。食い合う場合は backcountry-backpack 側のスノーボード節を本記事への誘導に寄せる案を検討（統合・リダイレクトはしない）。
+- **上位サイト（12/10 検索）**: tacklenote（アークテリクス ラッシュSK32・ダカイン ヘリパック12L）、マイナビおすすめナビ（10選）、my-best（スキー・スノボー用バッグ）、モンベル公式（フォールラインパック）、evo（選び方ガイド）。比較の軸は防水・ベルト・雪崩装備の収納で、**ボードの固定方式を表で並べた記事は上位に無い**。
+- **変更内容**: 新規記事（8製品・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 8枚 OK）。構成＝結論（3行・数値・「8モデル」明記）→QuickPick（3枠）→はじめに→ボード固定方式×容量×重量の早見（8行）→比較表（容量・重量・サイズ・背面長・ボード／スキー／ヘルメット固定・ショベル／プローブ収納・アクセス・楽天/Amazon税込12/10・buy列）→選び方4ポイント→各製品8→日帰り／小屋泊の選び分け表→Tips5→FAQ5（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。title「スノーボード バックカントリー ザックおすすめ8選【2026年】18〜35L・730〜1,555gをボード固定方式（縦・横・斜め・A型）で比較」、description は容量・重量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-03.png`。
+- **製品数8の理由**: ドーンパトロール 32（Amazon は並行輸入のみ）・ディスパッチャー 35L・ミッションプロ 25L・ポーチャー 32L・ヘリプロ 24L は Amazon で国内向けの出品を確認できず（`/s` 2本を使い切り）、ターギー FT 35・ニルヴァーナ 22 は販売ページにボード固定の記載なし。
+- **価格注記**: 12/10（楽天スーパーSALE 期間中）の取得。デイハイカー 30L は Amazon 14,290円（楽天より約13%安い・出品者 セカンドブランド）、チュガッチ35 は Amazon 33,000円（約9%高い）。12/11 以降の巡回で再確認。
+- **内部リンク**: 本文→既存 12記事（backcountry-backpack・winter-mountain-backpack・backpack-hut-stay・backpack-35l・mammut-backpack・northface-backpack・osprey-backpack・blackdiamond-backpack・haglofs-backpack・backpack-back-length-guide・winter-camp-gloves・winter-camp-guide）。既存→本記事 2本（backcountry-backpack の FAQ「バックカントリー ザックでスノーボードにおすすめはどれですか？」の回答末に1文／winter-mountain-backpack の「他の記事で比べる」に1行。いずれも updatedAt 不変）。
+- **起票**: article-fix-backlog に backcountry-backpack の price_unconfirmed 2行（デイハイカー 30L の Amazon 販売元・価格の変化／ニルヴァーナ 35 の Amazon・チュガッチ35 の楽天の価格変化）。
+- **効果測定**: 2〜3週間後に「バックカントリー ザック スノーボード おすすめ」「スノーボード バックカントリー バックパック」「スノーボード ザック 固定」の表示・順位を本記事と backcountry-backpack で比べ、backcountry-backpack の28日（110・849・7.6位）が落ちていないかを確認する。
+
+---
+
 ## 2026-12-09 順位押し上げ：family-camp-cot（campkit-20261209-P07）
 
 - **改修前（効果測定の基準）**: GSC 28日 表示 203・クリック 17・平均 7.5位。
