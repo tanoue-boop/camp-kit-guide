@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-11 backcountry-airbag-pack 新規（campkit-20261211-N131）
+
+- **狙いKW**: バックカントリー エアバッグ ザック・雪崩 エアバッグ バックパック（副: エアバッグ ザック スキー／エアバッグ バックパック スノーボード）。
+- **基準（`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日・本体URL行）**: backcountry-backpack クリック110・表示849・平均7.6位／snowboard-backcountry-pack **ページ行なし**（12/10 公開のため 0・0）／winter-mountain-backpack **ページ行なし**（12/9 公開のため 0・0）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「エアバッグ」×「ザック」「バックパック」「リュック」、および「雪崩」を含むクエリは **0件**。「バックカントリー ザック」系は全行 backcountry-backpack が受けている（本体URL: 「バックカントリー ザック スノーボード おすすめ」14クリック・50表示・5.1位／「バックカントリー ザック」13・108・8.1位／「バックカントリー バックパック」11・79・10.2位／「バックカントリー ザック 30l」3・14・8.6位／「バックカントリースキー バックパック」3・10・9.4位 ほか）。需要は backcountry-backpack のBCザック流入からの横展開（高単価・購入直前）として作成。
+- **カニバリ確認**: backcountry-backpack（エアバッグ無しのBCザック9選。ポイント4でエアバッグ付きは「両モールでそろわず」としてカード無し）・snowboard-backcountry-pack（ボード固定方式軸の8選）・winter-mountain-backpack（ピッケル・アイゼン軸）。content/posts に backcountry-airbag-pack は無く、雪崩エアバッグを主題にした記事も無い（「エアバッグ」を含む記事はエアマット系＝別意味と、上記BC系の言及のみ）。本記事は**エアバッグ方式（ガス式／電動）×容量×重量（本体／エアバッグ込み／カートリッジ込み）×カートリッジ別売の表記の早見**で差別化。比較枠4モデル（ソールデン32・ディスパッチャー 25L・ヘリプロ 20L・チュガッチ35）は backcountry-backpack・snowboard-backcountry-pack と同じ SKU・ASIN。
+- **上位サイト（12/11 検索「バックカントリー エアバッグ ザック おすすめ」「雪崩 エアバッグ バックパック おすすめ ジェットフォース マムート 比較」）**: tacklenote（BCザック10機種・エアバッグ専用ではない）、evo（Best Avalanche Airbags・How to Choose）、Switchback Travel、OutdoorGearLab、WildSnow、freeskier。海外記事はガス式／電動式の違い・重量・価格を8〜10製品で比べる型で、**国内の両モールで買えるモデル数を示した記事や、重量を「本体／エアバッグ込み／カートリッジ込み」でそろえた表は見当たらない**。
+- **変更内容**: 新規記事（8製品＝エアバッグ内蔵4＋比較枠4・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 8枚 OK）。構成＝結論（3行・容量/重量/価格・「エアバッグ内蔵は4モデル」明記）→QuickPick（3枠）→はじめに→エアバッグ方式×容量×重量の早見（8行）→比較表（方式・ボンベ/バッテリー・容量・重量・サイズ・背面長・板の固定・雪崩装備の収納・アクセス・楽天/Amazon税込12/11・buy列）＋価格帯区切り→選び方4ポイント→各製品8→日帰り・小屋泊、スキー・スノーボード別の選び分け→安全と装備の注意（短く）→Tips5→FAQ5（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。title「バックカントリー エアバッグ ザックおすすめ8選【2026年】雪崩エアバッグ内蔵30〜45L・2,420〜2,635gを方式とカートリッジで比較」、description（140字）は容量・重量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-05.png`。安全性・救助成功率は書かず、カートリッジの航空機・配送は「可否を判断していない・メーカーと航空会社の案内を確認」にとどめた。
+- **製品数8の理由**: 両モールで国内向け新品がそろったエアバッグ内蔵はマムート リムーバブル エアバッグ 3.0 の4モデルのみ。ジェットフォース（楽天は中古輸入のみ）・BCA フロート E2 25／スコット パトロール E2 38／マムート ハルディグラット E2／POC ディメンション（楽天のみ）・オスプレー ソールデンプロ E2 32（Amazon 購入ボックス無し）・ドイター アルプルーフ（楽天は並行輸入のみ）は不採用。エアバッグ無しの雪崩装備対応ザック4モデルを比較枠で補った。
+- **価格注記**: 12/11 01:00 前後（楽天スーパーSALE 終了前）の取得。Amazon が安い＝ツアー 30（約13%）、高い＝プロ 45（約3%）・ツアー 40（約5%）・チュガッチ35（約9%）。ツアー 40 の楽天掲載店（KAJEWEL）は「お取り寄せ商品」表記。12/12 以降の巡回で再確認。
+- **内部リンク**: 本文→既存 11記事（backcountry-backpack・snowboard-backcountry-pack・winter-mountain-backpack・backpack-hut-stay・backpack-back-length-guide・mammut-backpack・blackdiamond-backpack・blackdiamond-model-guide・osprey-backpack・northface-backpack・winter-camp-guide）。既存→本記事 3本（backcountry-backpack の選び方 ポイント4の段落末に1文／snowboard-backcountry-pack・winter-mountain-backpack の「他の記事で比べる」に各1行。いずれも updatedAt 不変）。
+- **起票**: article-fix-backlog に backcountry-backpack の price_unconfirmed 2行（ミレー M-ホワイト 32 の Amazon 価格差の変化／ポイント4の「エアバッグ付きは10万円以上・両モールでそろわない」記述が実態と食い違い）。
+- **効果測定**: 2〜3週間後に「バックカントリー エアバッグ ザック」「雪崩 エアバッグ バックパック」「エアバッグ ザック スキー」の表示・順位を確認し、backcountry-backpack（110・849・7.6位）・snowboard-backcountry-pack・winter-mountain-backpack の28日が落ちていないかを併せて確認する。
+
+---
+
 ## 2026-12-10 wheeled-travel-pack 新規（campkit-20261210-N130）
 
 - **狙いKW**: キャスター付き バックパック・ローリングダッフル（副: キャスター付き リュック／キャスター付き ダッフルバッグ／キャスター付き バックパック 機内持ち込み）。
