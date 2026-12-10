@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-11 backcountry-backpack-capacity 新規（campkit-20261211-N133）
+
+- **狙いKW**: バックカントリー ザック 30l・バックカントリー ザック 20l・バックカントリー ザック 容量（副: バックカントリー ザック 40l）。
+- **基準（`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日・本体URL行）**: backcountry-backpack クリック110・表示849・平均7.6位（タスク記載の参考値と一致）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「バックカントリー」×容量（20l／30l／40l／容量／リットル）は3クエリ・全行 backcountry-backpack が受けている — 「バックカントリー ザック 30l」3クリック・14表示・8.6位／「バックカントリー ザック 20l」0・9・7.1位／「バックカントリー ザック 15l」0・1・21.0位。「40l」「容量」「何リットル」を含むクエリは0件。
+- **カニバリ確認**: backcountry-backpack（N55・20〜35Lの9選。本文に「30Lと20Lどっちがいい？」の節あり）・snowboard-backcountry-pack（N128・ボード固定方式軸）・backcountry-airbag-pack（N131・エアバッグ方式軸）・winter-mountain-backpack（N127・ピッケル・アイゼン軸）。content/posts に backcountry-backpack-capacity は無く、BCザックの容量別を主題にした記事も無い → 新規作成（リライトではない）。本記事は**20L台／30L台／40L台の容量×重量×背面長×サイズ×税込価格の早見、容量帯ごとの「入る荷物の目安」（ショベル・プローブ・ヘルメット・ウェア）、日帰り／小屋泊×スキー／スノーボードの選び分け**で差別化。8モデルは backcountry-backpack・snowboard-backcountry-pack と**同一SKU・同一ASIN**（ヘリプロ 20L・M-ホワイト 22／32・ディスパッチャー 25L・ソールデン25／32・チュガッチ35・ニルヴァーナ 35）。新しい比較枠として**40L台2モデル**（ドイター フリースケープ ツアー 40・ザ・ノース・フェイス チュガッチガイド45）を加えた。backcountry-backpack の本文は書き換えず、被リンク1文のみ追加。
+- **上位サイト（12/11 検索「バックカントリー ザック 30l おすすめ」「バックカントリー ザック 容量 何リットル」・WebSearch は米国リージョン）**: tacklenote（BCザック10機種）、マイナビおすすめナビ、my-best（登山リュック30L）、YAMA HACK（登山ザックの容量目安：日帰り20〜30L／小屋泊30〜49L）、BE-PAL（30L台リュック15選）、ヨドバシ特集、deuter 公式（backpack sizes）。上位はBC専用ではない登山・汎用リュックの容量論が中心で、**BC用ザックを20／30／40Lの容量帯で並べ、重量・背面長・税込価格と雪崩装備の収納量を1表にまとめたページは見当たらない**。
+- **変更内容**: 新規記事（10製品＝20L台4・30L台4・40L台2・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 10枚 OK）。構成＝結論（3行・容量/重量/背面長/価格・「計10モデル」明記）→QuickPick（3枠）→はじめに→容量×重量×背面長×税込価格の早見（10行）→比較表（容量帯・容量・重量・サイズ・背面長・板の固定・ショベル/プローブ収納・ヘルメット・アクセス・楽天/Amazon税込12/11・buy列）→容量の選び方4ポイント（入る荷物の目安表を含む）→20L台4／30L台4／40L台2の各製品→日帰り・小屋泊×スキー・スノーボードの選び分け表→装備と安全の注意→Tips5→FAQ5（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。title「バックカントリー ザック 20L・30L・40L 容量別おすすめ10選【2026年】スキー・スノーボードの日帰り〜小屋泊を重量・背面長で比較」、description は容量・重量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-07.png`。
+- **価格注記**: 12/11 02:00 前後（楽天スーパーSALE 終了後）の取得。楽天とAmazonで差＝M-ホワイト 22（Amazon 約9%安い）・M-ホワイト 32（約26%安い・本文で断定せず）・チュガッチ35（約9%高い）、他7モデルは同額。
+- **内部リンク**: 本文→既存 15記事（backcountry-backpack・snowboard-backcountry-pack・backcountry-airbag-pack・winter-mountain-backpack・backpack-hut-stay・backpack-40l・backpack-back-length-guide・backpack-30l-35l-womens・camp-backpack-capacity-guide・mountain-backpack-30l・osprey-backpack・millet-backpack・northface-backpack・mammut-backpack・deuter-backpack）。既存→本記事 3本（backcountry-backpack の「30Lと20Lどっちがいい？」節の末尾に1文／snowboard-backcountry-pack・backcountry-airbag-pack の「他の記事で比べる」に各1行。いずれも updatedAt 不変）。
+- **起票**: article-fix-backlog に backcountry-backpack の price_unconfirmed 2行（M-ホワイト 22 の Amazon 価格 22,500→25,000円／ニルヴァーナ 35 の Amazon 34,100→31,000円・チュガッチ35 の楽天 30,950→30,225円）。
+- **効果測定**: 2〜3週間後に「バックカントリー ザック 30l」「バックカントリー ザック 20l」「バックカントリー ザック 容量」「バックカントリー ザック 40l」の表示・順位がどちらのURLに付くかを確認し、backcountry-backpack（110・849・7.6位、30l クエリ 3・14・8.6位）が落ちていないかを併せて確認する。カニバリが出た場合は backcountry-backpack の「30Lと20Lどっちがいい？」節との役割分担を rewrite-backlog で検討する。
+
+---
+
 ## 2026-12-11 arcteryx-alpha-fl 新規（campkit-20261211-N132）
 
 - **狙いKW**: アークテリクス アルファ FL 20 レビュー・アルファ FL 容量（副: アルファ FL 30／アルファ FL 45／アークテリクス アルファ FL 重さ）。
