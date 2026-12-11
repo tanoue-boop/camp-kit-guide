@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-12 deuter-guide-alpine 新規（campkit-20261212-N134）
+
+- **slug**: deuter-backpack-guide-alpine ではなく **deuter-guide-alpine** で新規。content/posts に同 slug・ドイターのガイド系を主題にした記事は無い（ガイド 34+6 は winter-mountain-backpack・climbing-backpack・arcteryx-alpha-fl の一覧の1枚のみ）→ 新規作成（リライトではない）。
+- **狙いKW**: ドイター ガイド・ドイター ガイド ライト・ドイター ガイド 44+6・ドイター 雪山 ザック・ドイター アルパイン。
+- **基準（`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日・本体URL行）**: deuter-backpack クリック59・表示650・平均7.9位（参考: 11/30 取得 54クリック・595表示・7.6位）。deuter-capacity-guide 2・9・4.8位、deuter-futura-aircontact 0・7・3.0位。deuter-act-trail・winter-mountain-backpack は同ファイルに行なし。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「ドイター／deuter」×「ガイド」「雪山」「アルパイン」「44」「フリーライダー」「フリースケープ」は**0件**（ドイター系クエリは全て deuter-backpack・deuter-capacity-guide が受けている汎用・普段使い系）。需要は未観測のまま作成（タスク指示どおり）。
+- **カニバリ確認**: deuter-backpack（汎用10選）・deuter-capacity-guide（N92・容量順）・deuter-futura-aircontact（N17・通気背面）・deuter-act-trail（N121・ACT後継）・winter-mountain-backpack（N127・他ブランド込みの雪山8選）・backcountry-backpack（N55）。本記事は**ガイド／フリーライダー／フリースケープの3系統に絞った容量×重量×背面長×税込価格の早見、ピッケル・スキー・ヘルメットの固定方法（公表値）、フューチュラ／エアコンタクト／ACTとの用途・背面の違い、ガイド ライトの国内流通状況**で差別化。同一SKU＝ガイド 34+6（move/d3361126-7000・B0FWCDMFQM：winter-mountain-backpack・climbing-backpack・arcteryx-alpha-fl と同じ）、フリースケープ ツアー 40（move/d3301327・B0GGJ2CFT7：backcountry-backpack-capacity と同じ）。新しい比較枠＝ガイド 44+6（N127 申し送り）・32+6 SL、フリーライダー 30・プロ 32+10（N133 申し送り）・プロ 30+10 SL、フリースケープ ライト 26・ツアー 32・ツアー 38 SL。既存記事の本文は書き換えず、被リンクの1文／1行のみ。
+- **上位サイト（12/12 検索「ドイター ガイド 44+6 レビュー」「ドイター ガイド ライト おすすめ 雪山 ザック」・WebSearch は米国リージョン）**: 前者は deuter.com 各国版の製品ページ（Guide 44+6）のみ、後者は YAMA HACK（雪山ザック・ザックの選び方）、ランク王（ザック8選）、山と溪谷オンライン（スピードライト プロ 30）、deuter.com（mountaineering backpacks）。比較記事は上位に無く、**ドイターの雪山・アルパイン向けを国内で買えるモデルに絞って容量・重量・価格を1表にまとめたページは見当たらない**。
+- **変更内容**: 新規記事（ドイター本体10製品・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 10枚 OK）。構成＝結論（3行・容量/重量/価格・「計10モデル」「ガイド ライトは国内正規品の新品を確認できず」明記）→QuickPick（3枠）→はじめに→早見（10行）→比較表（系統・容量・重量・サイズ・背面長・背面の作り・ピッケル・スキー/ボード・ヘルメット・アクセス・楽天/Amazon税込12/12・buy列）→選び方4ポイント→ガイド3／フリーライダー3／フリースケープ4の各製品→雪山日帰り・小屋泊・アルパインの選び分け表→フューチュラ・エアコンタクト・ACTとの違い（表）→装備と安全の注意→Tips5→FAQ6（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。title「ドイター ガイド／ガイド ライト系 雪山・アルパインザック10選【2026年】ガイド 44+6・34+6とフリーライダー・フリースケープを容量・重量で比較」、description は容量・重量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-05.png`。
+- **価格注記**: 12/12 の取得（楽天スーパーSALE 終了後）。楽天とAmazonで差＝フリーライダー 30（Amazon 約2%安い）・プロ 32+10（1%未満）・プロ 30+10 SL（約3%安い）、他7モデルは同額。
+- **内部リンク**: 本文→既存 13記事（deuter-backpack・deuter-capacity-guide・deuter-futura-aircontact・deuter-act-trail・winter-mountain-backpack・climbing-backpack・backcountry-backpack・backcountry-backpack-capacity・snowboard-backcountry-pack・backpack-hut-stay・backpack-40l・backpack-back-length-guide・backpack-30l-35l-womens）。既存→本記事 3本（deuter-backpack の容量ガイド案内段落の後に1文／deuter-act-trail の「他の記事で比べる」に1行／winter-mountain-backpack の第2位 ガイド 34+6 の解説末に1文。いずれも updatedAt 不変）。
+- **起票**: rewrite-backlog に freshness 2行（winter-mountain-backpack の「ガイド 44+6 は Amazon 未確認」の記述／backcountry-backpack-capacity・backcountry-backpack の「フリーライダー プロ 32+10・フリーライダー 30 は Amazon 未確認」の記述が現状と食い違う）。
+- **効果測定**: 2〜3週間後に「ドイター ガイド」「ドイター ガイド 44+6」「ドイター 雪山 ザック」「ドイター アルパイン」の表示・順位が付くか、付く場合どのURLか（本記事／deuter-backpack／winter-mountain-backpack）を確認し、deuter-backpack（59・650・7.9位）が落ちていないかを併せて確認する。
+
+---
+
 ## 2026-12-11 S08 楽天スーパーSALE案内の撤去（campkit-20261211-S08）
 
 - **狙い**：楽天スーパーSALE（2026年12月4日(金)20:00～12月11日(金)01:59）の終了に伴い、期限切れの案内・「セール期間中」の価格注記を撤去し、読者の誤解と信頼低下を防ぐ（S07 campkit-20261208-S07 の続き）。割引率・セール価格は書いていない。カード・QuickPick・比較表の商品行・アフィリリンクは不変更。
