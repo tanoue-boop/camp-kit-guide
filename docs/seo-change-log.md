@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-12 hiking-backpack-stylish 新規（campkit-20261212-N135）
+
+- **slug**: **hiking-backpack-stylish** で新規。content/posts に同 slug・「登山 リュック おしゃれ」を主題にした記事は無い（title に「おしゃれ」「街」を含むバックパック記事は jansport-backpack・sling-bag-outdoor のみで主題が別）→ 新規作成（リライトではない）。
+- **狙いKW**: 登山 リュック おしゃれ・アウトドア リュック おしゃれ・登山 リュック 街使い・バックパック 45l おしゃれ。
+- **基準（受け皿になっている既存記事・`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日・本体URL行）**: backpack-45l クリック41・表示1,093・平均9.2位／outdoor-commute-backpack 12・266・8.2位／camp-backpack-beginner 9・396・10.9位／ladies-hiking-backpack 4・66・9.7位／herschel-backpack 4・58・6.1位／fjallraven-kanken 2・23・5.4位。mens-hiking-backpack は同ファイルに行なし。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「おしゃれ／街／デザイン」×リュック系は**4件**＝「バック パック 45l おしゃれ」（backpack-45l・0クリック・9表示・11.7位）／「リュック 10リットル おしゃれ」（camp-backpack-capacity-guide・0・2・7.5位）／「おしゃれでアウトドアにも使えるおすすめのバックパックはどれですか？」（camp-backpack-beginner・0・1・8.0位）／「ピークデザイン トラベル バック パック 30l レビュー」（peakdesign-backpack・0・1・22.0位・ブランド名の「デザイン」で意図外）。「登山 リュック おしゃれ」「街使い」の直接のクエリは0件で、需要は弱いまま作成（タスク指示どおり）。
+- **カニバリ確認**: mens-hiking-backpack（N113）・ladies-hiking-backpack（N47）・outdoor-commute-backpack（N04）・fjallraven-kanken・herschel-backpack・backpack-45l。本記事は**見た目のテイスト（ミニマル／ヴィンテージ／テック）別の分類と、容量×重量×背面長×税込価格の数値早見**で差別化（テイストは商品名・色・素材・販売ページの表記〔「ヴィンテージ」「クラシック」「アーカイブをモチーフ」〕を根拠にし、好みは断定していない）。**同一SKU**＝ケルティ デイパック（newbag/kelty-1918・B0105JHPHG：kelty-backpack・daycamp-backpack・fjallraven-model-guide・jackwolfskin-backpack と同じ）、グレゴリー デイパック（newbag/gregory-11310002・B08TH8FNN9：gregory-daypack ほか7記事と同じ）、ボルダーデイパック（alpen/7200164103・B0BNDCMZ7Q：northface-boulder-backpack・northface-womens-backpack と同じ）、テルス45（himaraya/0000001141600・B0BNDBTKHB：backpack-45l と同じ）、レリック28（galleria/kar00251・B0G4VX553T：karrimor-eclipse-vt と同じ）、レイディックス47（Amazon B0CQJ42BKL は mysteryranch-backpack・mysteryranch-model-guide と同じ／楽天は vic2rak/mysteryranch_1535 に変更）、ラーベン 28（go-on/23345-550550-6008・B0DXQHB6C4：fjallraven-model-guide と同じ）、クリーブ30（Amazon B0DZ6G1RKH は climbing-backpack・karrimor-capacity-guide と同じ／楽天は hikyrm/kar5012080520）、マンティス 26（Amazon B0DP3MTSKY は arcteryx 3記事と同じ／楽天は既存の axas-co が売切のため news-web/10055567）、カンケン（Amazon B0C5CT7NXC は fjallraven-kanken と同じ／楽天は既存の sbc2 が 404 のため galleria/frv00001）。新しい比較枠＝テイスト別の分類そのもの（10モデルを3テイスト×容量帯の1表に）。既存記事の本文は書き換えず、被リンクの1文／1行のみ。
+- **上位サイト（12/12 検索「登山 リュック おしゃれ おすすめ」「アウトドアブランド リュック おしゃれ 通勤 登山」・WebSearch は米国リージョン・結果の要約のみ）**: BE-PAL（登山用リュック9選・大容量リュック21選）、hinata（おしゃれな登山リュック12選・レディース/メンズ別・タウンユース特集）、CAMP HACK、ねとらぼ（グレゴリー デイパック・アークテリクス）、YAMA HACK、ヨドバシ。型は「選び方→ブランド/男女別のおすすめN選（9〜21製品）」で、**テイスト別の分類と、容量×重量×税込価格の数値早見を1表にしたページは見当たらない**。
+- **変更内容**: 新規記事（7ブランド10製品・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 10枚 OK）。構成＝結論（3行・容量/重量/価格・「7ブランド10モデル」明記）→QuickPick（3枠：マンティス 26・ケルティ デイパック・テルス45）→はじめに（3テイストの定義）→早見（10行・テイスト・容量・重量・背面長・楽天/Amazon税込12/12）→比較表（テイスト・容量・重量・サイズ・背面長・素材・PC収納・楽天/Amazon税込・buy列）→選び方4ポイント→ミニマル3／ヴィンテージ4／テック3の各製品→街使い中心／登山兼用の選び分け表→Tips5→FAQ5（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。title「おしゃれな登山リュック10選【2026年】街でも使えるアウトドアブランドを16〜45L・ミニマル／ヴィンテージ／テック別に比較」、description は容量・重量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-03.png`。
+- **価格注記**: 12/12 の取得（楽天スーパーSALE 終了後）。楽天とAmazonで差が大きい＝カンケン（14,300／11,000円）・ケルティ デイパック（13,200／10,780円）・グレゴリー デイパック（29,700／23,760円）。本文では片方の価格で高い・安いを断定していない。割引率は書いていない。
+- **内部リンク**: 本文→既存 16記事（mens-hiking-backpack・ladies-hiking-backpack・outdoor-commute-backpack・day-hike-backpack・backpack-30l-35l-womens・backpack-40l・backpack-45l・backpack-back-length-guide・fjallraven-kanken・arcteryx-mantis-daypack・herschel-backpack・gregory-daypack・kelty-backpack・mysteryranch-backpack ほか）。既存→本記事 3本（mens-hiking-backpack の「他の記事で比べる」に1行／ladies-hiking-backpack の「はじめに」の段落末に1文／outdoor-commute-backpack の「通勤と登山の両方で使えるバックパックは？」の段落末に1文。いずれも updatedAt 不変）。
+- **起票**: article-fix-backlog に12行（マンティス 26 axas-co 売切×3記事・アロー22 Black 売切×4記事・カンケン sbc2 404・attack-pack のグレゴリー デイパック glv が並行輸入品・backpack-45l のズール45 kojitu 404・patagonia-backpack のブラックホール25 culture 404＋Amazon並行輸入／レフュジオ26 の Amazon が並行輸入品）。
+- **効果測定**: 2〜3週間後に「登山 リュック おしゃれ」「アウトドア リュック おしゃれ」「バックパック 45l おしゃれ」の表示・順位が付くか、付く場合どのURLか（本記事／backpack-45l／outdoor-commute-backpack／camp-backpack-beginner）を確認し、backpack-45l（41・1,093・9.2位）・outdoor-commute-backpack（12・266・8.2位）が落ちていないかを併せて確認する。
+
+---
+
 ## 2026-12-12 deuter-guide-alpine 新規（campkit-20261212-N134）
 
 - **slug**: deuter-backpack-guide-alpine ではなく **deuter-guide-alpine** で新規。content/posts に同 slug・ドイターのガイド系を主題にした記事は無い（ガイド 34+6 は winter-mountain-backpack・climbing-backpack・arcteryx-alpha-fl の一覧の1枚のみ）→ 新規作成（リライトではない）。
