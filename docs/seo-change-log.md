@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-12 northface-bc-duffel 新規（campkit-20261212-N136）
+
+- **slug**: **northface-bc-duffel** で新規。content/posts に同 slug・BCダッフルを主題にした記事は無い（BCダッフルに触れるのは duffel-bag-camp〔M・L の2カード〕と wheeled-travel-pack〔BCローリングダッフル〕のみで、どちらも多ブランド比較が主題）→ 新規作成（リライトではない）。
+- **狙いKW**: ノースフェイス BCダッフル・BCダッフル サイズ・ベースキャンプ ダッフル サイズ・BCダッフル 容量 比較。
+- **基準（受け皿になっている既存記事・`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日）**: northface-capacity-guide クリック8・表示91・平均6.6位／northface-backpack 5・111・7.2位／northface-fusebox 0・2・3.0位。duffel-bag-camp（12/5 公開）・wheeled-travel-pack（12/10 公開）は同ファイルに行なし。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「ダッフル」「duffel」「ベースキャンプ」「ヒューズボックス」を含むクエリは**0件**。需要は未観測のまま作成（タスク指示どおり）。
+- **カニバリ確認**: duffel-bag-camp・wheeled-travel-pack・northface-capacity-guide。本記事は**BCダッフル6サイズの容量×重量×本体サイズ×3辺合計×楽天/Amazon税込価格の数値早見**と、**同じBCシリーズ（ローリングダッフル・ローリングサンダー22・ヒューズボックス2）との違い**で差別化。**同一SKU**＝BCダッフル M（himaraya/0000001141714・B0BNDBX22Y：duffel-bag-camp と同じ）、BCローリングダッフル（esports/6000000089249・B0CFR33PDR：wheeled-travel-pack と同じ）、BCヒューズボックス2（alpen/7200162192・B09MY9XS7F：northface-fusebox・northface-capacity-guide ほかと同じ）。BCダッフル L は Amazon B0BNDBR6M1 が duffel-bag-camp と同じ／楽天は在庫の多い himaraya/0000001141709（duffel-bag-camp は alajinsp q2）。ローリングサンダー22 は Amazon B0C6ZTVJZX が wheeled-travel-pack と同じ／楽天は esports/6000000108457。新しい比較枠＝XS・S・XL・XXL の4サイズ（既存記事に無し）。既存記事の本文は書き換えず、被リンクの1行のみ。
+- **上位サイト（12/12 検索「ノースフェイス BCダッフル サイズ 比較」「ベースキャンプ ダッフル 容量 比較 S M L XL」・WebSearch は米国リージョン・結果の要約のみ）**: CAMP HACK・YAMA HACK・ねとらぼ・gori.me（BCダッフル単体のレビュー／シリーズ紹介）、BE-PAL・マイナビおすすめナビ・smartlog（ダッフルバッグ全般の8選など）。旧モデル（NM82170 の L＝95L、S＝42L／50L など）の数値が混在しており、**現行の国内正規品6サイズの容量・重量・本体サイズ・税込価格を1表にしたページは見当たらない**。
+- **変更内容**: 新規記事（9製品・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 9枚 OK）。構成＝結論（3行・容量/重量・「本体6サイズ・計9モデル」明記）→QuickPick（M・S・L）→はじめに→サイズ早見（6行・型番/容量/重量/本体サイズ/3辺合計/楽天・Amazon税込12/12）→9モデル比較表（buy列・背面長は「記載なし」）→選び方4ポイント（泊数・重さ・運び方・国内正規型番）→XS〜XXL の各製品→BCシリーズとの違い（表＋3製品）→用途別の選び分け表→Tips5→FAQ5（見出し形式）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。description は容量・重量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-06.png`。
+- **価格注記**: 12/12 の取得（楽天スーパーSALE 終了後）。楽天とAmazonで差が大きい＝BCダッフル L（24,278／15,726円）。本文で片方の価格で高い・安いを断定していない。割引率は書いていない。
+- **内部リンク**: 本文→既存 8記事（duffel-bag-camp・wheeled-travel-pack・northface-capacity-guide・northface-backpack・northface-fusebox・osprey-farpoint-fairview・osprey-travel-backpack・travel-backpack-40l）。既存→本記事 2本（duffel-bag-camp・wheeled-travel-pack の「他の記事で比べる」に各1行。updatedAt 不変）。
+- **起票**: article-fix-backlog に2行（wheeled-travel-pack のローリングサンダー22 楽天 haya-spo の価格が 39,500→44,754円・duffel-bag-camp の BCダッフル L 楽天 alajinsp が在庫2点）。
+- **効果測定**: 2〜3週間後に「BCダッフル」「ベースキャンプ ダッフル」「ノースフェイス ダッフル」系の表示・順位が付くか、付く場合どのURLか（本記事／duffel-bag-camp／wheeled-travel-pack）を確認し、northface-capacity-guide（8・91・6.6位）が落ちていないかを併せて確認する。
+
+---
+
 ## 2026-12-12 hiking-backpack-stylish 新規（campkit-20261212-N135）
 
 - **slug**: **hiking-backpack-stylish** で新規。content/posts に同 slug・「登山 リュック おしゃれ」を主題にした記事は無い（title に「おしゃれ」「街」を含むバックパック記事は jansport-backpack・sling-bag-outdoor のみで主題が別）→ 新規作成（リライトではない）。
