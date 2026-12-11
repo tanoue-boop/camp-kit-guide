@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-11 S08 楽天スーパーSALE案内の撤去（campkit-20261211-S08）
+
+- **狙い**：楽天スーパーSALE（2026年12月4日(金)20:00～12月11日(金)01:59）の終了に伴い、期限切れの案内・「セール期間中」の価格注記を撤去し、読者の誤解と信頼低下を防ぐ（S07 campkit-20261208-S07 の続き）。割引率・セール価格は書いていない。カード・QuickPick・比較表の商品行・アフィリリンクは不変更。
+- **段落ごと撤去（29記事・updatedAt 不変）**：「楽天スーパーSALE（…）もセール対象になることがあります。」の段落を削除。arcteryx-backpack／backcountry-backpack／camp-air-pump／camp-backpack-beginner／camp-backpack-capacity-guide／camp-rice-cooker／camp-table-set／car-camp-lighting／car-side-tarp／deuter-backpack／family-camp-cot／guy-rope-recommend／helinox-chair／inflatable-mat／jackery-power-station／karrimor-backpack／mountain-camp-lantern／mysteryranch-backpack／nanga-down-jacket／nanga-sleeping-bag／naturehike-tent／ogawa-tent／osprey-daily-backpack／portable-power-large／pup-tent／sleeping-bag-temperature-guide／soto-burner／torch-burner／winter-camp-tent
+- **一般的な案内文へ書き換え（14記事・updatedAt 不変）**：期間限定の日程・「期間中は対象になることがあります」を外し、sale-timing への内部リンクを含む一般文（「大型セールの日程と買い時は…にまとめています」）に置換。cassette-gas-heater／co-checker／dutch-oven／electric-blanket-camp／camp-hot-carpet／winter-camp-guide／stove-fan／gregory-backpack／gregory-daypack／iwatani-stove／kids-sleeping-bag／portable-electric-kettle／sleeping-bag-recommend／osprey-backpack
+- **価格注記を直した記事（13記事・updatedAt 不変・価格は不変更）**：「12月11日まで楽天スーパーSALEの期間中のため…」「終了前に取得したため、セール価格が含まれている可能性」「セール期間中の取得のため」を外し、「価格は確認日（2026年12月X日）時点の税込」に統一。baby-carrier-hiking-pack／camera-hiking-backpack／deuter-act-trail（12/7）、gregory-stout-mystic／senior-hiking-backpack（12/8）、karrimor-eclipse-vt／osprey-hikelite-skarab／winter-mountain-backpack（12/9）、nanga-backpack／snowboard-backcountry-pack／wheeled-travel-pack（12/10）、arcteryx-alpha-fl／backcountry-airbag-pack（12/11）
+- **camp-gear-sale-timing（updatedAt 2026-12-11・title 不変）**：楽天スーパーSALE（12/4〜12/11）を「2026年12月は終了」の過去形に書き換え（description・冒頭リード・結論・日程表・「今開催中と次の大型セール」の節と表・準備リスト・FAQ「楽天スーパーSALEは2026年12月のいつですか？」「今やっているものはありますか？」・まとめ表・情報源欄）。次のセールは Amazon 初売り・新生活セール・2027年の楽天スーパーSALE とも「未発表（2026年12月11日時点）」とし、日程は創作していない。
+- **残した一般的な言及（年中行事として・変更なし）**：camp-backpack-capacity-guide／camp-gear-where-to-buy／gregory-backpack／iwatani-stove／karrimor-backpack／sleeping-bag-temperature-guide（「ブラックフライデーや12月の楽天スーパーSALE…日程は sale-timing に」）。backcountry-backpack-capacity の「楽天スーパーSALE終了後」の価格注記は事実のため残した。peakdesign-backpack・tatonka-backpack・co-checker の「（当時の）セール期間中」は11月の確認時点を示す過去の注記のため残した。
+- **効果測定**：該当なし（信頼性の保守。順位施策ではない）。
+
+---
+
 ## 2026-12-11 backcountry-backpack-capacity 新規（campkit-20261211-N133）
 
 - **狙いKW**: バックカントリー ザック 30l・バックカントリー ザック 20l・バックカントリー ザック 容量（副: バックカントリー ザック 40l）。
