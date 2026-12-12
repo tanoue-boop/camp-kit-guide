@@ -4,6 +4,23 @@
 
 ---
 
+## 2026-12-13 backpack-40l-womens 新規（campkit-20261213-N138）
+
+- **2026-12-13 backpack-40l-womens 新規／狙いKW リュック 40L レディース／女性 テント泊 40リットル／小屋泊 女性 ザック**（あわせて「女性 登山 リュック 40l」「テント泊 ザック 女性」）。
+- **slug**: content/posts に同 slug・同主題（40L前後×女性用）の記事は無く、新規作成（リライトではない）。
+- **基準（受け皿になっている既存記事の28日・`data-campkit-gsc-page-28d-20261207.tsv`）**: ladies-hiking-backpack **4クリック・66表示・9.7位**／backpack-30l-35l-womens 0・1・2.0位／backpack-40l **8・52・6.0位**。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「リュック 40l レディース」「女性 テント泊 ザック」「小屋泊 女性 ザック」は**0件**。近いクエリは「45リットル リュック 女性」（backpack-45l・表示4・9.3位）と「登山ザック 35l レディース」（ladies-hiking-backpack・表示1・11位）だけで、女性用×40L前後の受け皿記事がまだ無い状態。
+- **カニバリ確認**: ladies-hiking-backpack（女性用全般・20〜35L中心）・backpack-30l-35l-womens（28〜35L・小柄な人の背面長）・backpack-40l（男女兼用35〜45L）。本記事は「40L前後×女性用サイズ（XS・S・背面長）×重量×ヒップベルトの公表仕様×税込価格の早見」に絞り、小屋泊／テント泊の選び分けで差別化。2〜3週間後に3記事の「レディース」「女性」「40」系クエリの着地を見て観測する。
+- **上位記事（WebSearch）**: hinata・マイナビおすすめナビ・BE-PAL（大容量12選／女性ザック完全ガイド）・my-best・山と溪谷・CAMP HACK など。40Lは男女兼用の「N選」が中心で、女性用40Lの背面長を数値で並べた表は見当たらなかった。
+- **変更内容**: 結論3行（10モデル・数値入り）→ QuickPick（カイト 48 WXS/S・ジェイド43 SM/MD・サイクロンXP 38ND S）→ 背面長の早見（区分＝XS/S・調整幅の広いサイズ・ワンサイズ・男女兼用S／buy列）→ スペック比較表（容量・重量・外寸・背面長・ヒップベルトの公表仕様・楽天/Amazon税込12/13・buy列）→ 選び方4ポイント → 10選（楽天価格の安い順）→ 小屋泊・テント泊の選び分け表 → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **同一SKU**: カリマー リッジ40プラス S MIDNIGHT（backpack-40l ほか6記事）、グレゴリー ジェイド43 SM/MD ミストグレー（gregory-baltoro-size・gregory-stout-mystic）、ドイター エアコンタクトライト 35+10 SL（deuter-act-trail）、ロウアルパイン エアゾーントレック ND33:40（lowealpine-backpack）、ラブ サイクロンXP 38ND（montane-rab-backpack）、オスプレー シラス 36（osprey-kestrel-stratos）、オスプレー カイト 48 WXS/S（osprey-backpack ほか3記事）、ミステリーランチ ウィメンズ レイディックス47 S（hiking-backpack-stylish）。**新しい比較枠**はマムート リチウム 40 ウィメンズ（B09KRSTDDY）とドイター フューチュラ Pro 38 SL（D3401221・B08JQYXSTP）。
+- **価格注記**: 楽天とAmazonの差が大きい3モデル（リッジ40プラス S 23,485／30,195円・フューチュラ Pro 38 SL 26,500／20,691円・リチウム 40 ウィメンズ 24,057／20,864円）は本文で「差が大きい」とだけ書き、どちらが安いかは断定していない。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 16記事（ladies-hiking-backpack・backpack-30l-35l-womens・backpack-40l・tent-camping-backpack・backpack-hut-stay・gregory-womens-backpack・osprey-womens-backpack・backpack-45l・backpack-back-length-guide ほか）。既存→本記事: ladies-hiking-backpack（背面長の案内段落の末尾に1文）・backpack-40l（容量の案内段落の末尾に1文）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に2行（gregory-stout-mystic#7 の価格・gregory-zulu-baltoro#9 の薄在庫）。
+- **効果測定**: 2027-01-03 前後の `campkit-seo-competitor-scan` で、本記事と上記3記事の「40l」「レディース」「女性」「テント泊」「小屋泊」系クエリの表示・順位を比較する。
+
+---
+
 ## 2026-12-13 salomon-model-guide 新規（campkit-20261213-N137）
 
 - **slug**: **salomon-model-guide** で新規。content/posts に同 slug は無い。サロモンを主題にした既存記事は salomon-backpack（おすすめ順10選）のみで、本記事は別記事として新規作成（リライトではない）。
