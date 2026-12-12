@@ -4,6 +4,23 @@
 
 ---
 
+## 2026-12-13 ultralight-pack-under-1kg 新規（campkit-20261213-N139）
+
+- **2026-12-13 ultralight-pack-under-1kg 新規／狙いKW 登山 リュック 軽量 1kg以下／ウルトラライト ザック 30L 40L／ファストパッキング ザック**。
+- **slug**: content/posts に同 slug・同主題（1kg以下×30〜45Lの重量順早見）の記事は無く、新規作成（リライトではない）。
+- **基準（受け皿になっている既存記事の28日・`data-campkit-gsc-page-28d-20261207.tsv`）**: ultralight-backpack **3クリック・31表示・6.0位**／trailrun-pack **2・76・7.6位**／osprey-talon-tempest 2・5・3.2位（参考: mountain-backpack-30l 12・386・10.8位／backpack-35l 10・99・7.0位）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「登山 リュック 軽量 1kg以下」「ウルトラライト ザック」「ファストパッキング ザック」は**0件**。近いのは「登山ザック 30l 軽量」（mountain-backpack-30l・表示1・29位）、「テント泊・縦走に適した超軽量バックパックのおすすめは？」（camp-backpack-beginner・表示3・9.3位）、「数日間の登山や縦走におすすめの超軽量バックパック」（backpack-50l-60l・表示1・17位）、「オスプレー 軽量ザック」（osprey-backpack・表示4・8位）。0件だがタスク指定どおり作成を続行。
+- **カニバリ確認**: ultralight-backpack（ULザック全般・30〜55L・11モデル）・trailrun-pack（4〜20Lのベスト型）・osprey-talon-tempest（タロン/テンペスト22〜33L）。本記事は「本体重量1kg以下×30〜45Lだけを重量の軽い順に並べ、重量の表記基準（総重量／最小重量／背面パッド込み／サイズ別）と耐荷重を併記した早見」に絞って差別化。2〜3週間後に ultralight-backpack と本記事の「軽量」「ul」「ウルトラライト」「1kg」系クエリの着地を見て観測する。
+- **上位記事（WebSearch）**: ヤマハック・マイナビおすすめナビ（2本）・CAMP HACK（3本）・my-best（ULバックパック）・BE-PAL（30L台15選）。ULザックの「N選」（モンベル バーサライトパック・トレイルバム ステディ・グラナイトギア ヴァーガ・山と道 ONE・アークテリクス アルファ FL など）が中心で、1kg以下に条件を固定して重量の表記基準まで並べた表は見当たらなかった。
+- **変更内容**: 結論3行（11モデル・485g〜1,000g・数値入り）→ QuickPick（ステディ スペクトラ・トレイルブレイザー 30・タロンベロシティ 30 S/M）→ 重量順の早見（重量・容量・背面長・耐荷重・楽天税込12/13・buy列）→ スペック比較表（重量・重量の基準・容量・外寸・背面長・耐荷重・楽天/Amazon税込12/13・buy列）→ 価格帯の区分表（最高/最低が約5.4倍のため）→ 選び方4ポイント → 11選（重量の軽い順）→ 用途別の選び分け表 → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **同一SKU**: ステディ スペクトラ（B07TCFV7PQ）・クモ 36 R GREY S（B0CZSQQ3FN。楽天は heimat-berg に変更）・トレイルブレイザー 30・アルファ FL 30 REG・ベータライト30 S・ベータライト45 M・ウェルキン 30・プロライター 30+10（以上 ultralight-backpack と同一SKU）、スピードライト・プロ 30（deuter-speedlite-trailrunning・mountain-backpack-30l）、リチウム 30 ダークマーシュ×ブラック（fuji-climbing-backpack・mens-hiking-backpack）、タロンベロシティ 30 S/M（osprey-talon-tempest）。ultralight-backpack に対する**新しい比較枠**はスピードライト・プロ 30・リチウム 30・タロンベロシティ 30。
+- **価格注記**: 楽天とAmazonの差が大きい3モデル（ウェルキン 30 17,600／13,939円・トレイルブレイザー 30 12,650／11,248円・プロライター 30+10 25,300／23,000円）は本文で「差が大きい」とだけ書き、どちらが安いかは断定していない。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 16記事（ultralight-backpack・trailrun-pack・osprey-talon-tempest・backpack-35l・backpack-40l・day-hike-backpack・mountain-backpack-30l・deuter-speedlite-trailrunning・salomon-model-guide・arcteryx-backpack・millet-backpack・mammut-backpack・tent-camping-backpack・backpack-back-length-guide・lightweight-mountain-tent・backpack-rain-cover ほか）。既存→本記事: ultralight-backpack（日帰り用デイパックの案内段落の末尾に1文）・trailrun-pack（関連記事リストに1行）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に1行（ultralight-backpack#2 クモ 36 R の楽天リンク先 404、同行の detail に ステディ スペクトラの重量 518g→販売ページ表記 485g の食い違いを併記）。
+- **効果測定**: 2027-01-03 前後の `campkit-seo-competitor-scan` で、本記事と ultralight-backpack・trailrun-pack の「軽量」「ul」「ウルトラライト」「ファストパッキング」「1kg」系クエリの表示・順位を比較する。
+
+---
+
 ## 2026-12-13 backpack-40l-womens 新規（campkit-20261213-N138）
 
 - **2026-12-13 backpack-40l-womens 新規／狙いKW リュック 40L レディース／女性 テント泊 40リットル／小屋泊 女性 ザック**（あわせて「女性 登山 リュック 40l」「テント泊 ザック 女性」）。
