@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-13 salomon-model-guide 新規（campkit-20261213-N137）
+
+- **slug**: **salomon-model-guide** で新規。content/posts に同 slug は無い。サロモンを主題にした既存記事は salomon-backpack（おすすめ順10選）のみで、本記事は別記事として新規作成（リライトではない）。
+- **狙いKW**: サロモン リュック モデル別／サロモン ザック／サロモン ADV SKIN／サロモン トレイルランニング ザック（ADV SKIN・ACTIVE SKIN・X ALP 等）。
+- **基準（受け皿になっている既存記事・`_tasks/data-campkit-gsc-page-28d-20261207.tsv`・28日）**: salomon-backpack クリック13・表示119・平均5.7位／trailrun-pack 2・76・7.6位／deuter-speedlite-trailrunning 0・4・5.3位（参考: hydration-pack 6・131・6.0位／ultralight-backpack 3・31・6.0位／osprey-talon-tempest 2・5・3.2位）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「サロモン」を含むクエリ6件（すべてクリック0・表示1〜2）＝「サロモン リュック」22.0位・「サロモン バックパック」4.0位・「サロモンは」5.0位（以上 salomon-backpack）、「サロモン 10l リュック」5.0位・「サロモン 10リットル」3.0位・「サロモン リュック 10」6.0位（以上 camp-backpack-capacity-guide）。「ADV SKIN」「ACTIVE SKIN」を含むクエリは0件、「トレラン ザック 最強」1件（trailrun-pack・21.0位）。10L の需要が capacity-guide に着地しているため、トレイルブレイザー 10 を新しい比較枠として採用。
+- **カニバリ確認**: salomon-backpack・trailrun-pack・deuter-speedlite-trailrunning。本記事は**モデル別の容量・重量・寸法・背面の長さ・ボトル対応（フラスク付属／ブラダー対応）・楽天/Amazon税込価格の早見**と**ベスト型／ザック型の選び分け**で差別化（おすすめ順位ではなく早見表型）。**同一SKU**＝アクティブスキン 4（himaraya/0000001182166・B0C5LYFTLD：salomon-backpack・trailrun-pack と同じ）、アクティブスキン 12 Women（yanosp-fineplay/lc2178600・B0F2KQHKD8：salomon-backpack と同じ）、トレイルブレイザー 30 BLACK/ALLOY（alpen/7205191904・B0C5M35GLP：day-hike-backpack・fuji-climbing-backpack・senior-hiking-backpack・ultralight-backpack と同じ）、エアロトレック 20 M-L（store-megasports/85587723・B0DYD8YFY1：salomon-backpack・backpack-back-length-guide と同じ）。ADV SKIN 12 M は Amazon B0DXPP6JB3 が salomon-backpack と同じ／楽天は在庫のある spmart/ino-runac00140。エアロトレック 30 は Amazon B0GSZF9RSK が salomon-backpack と同じ／楽天は在庫の多い himaraya/0000001323528。新しい比較枠＝トレイルブレイザー 10・トレイルブレイザー 20 BLACK/ALLOY・XT 25・アクティブスキン 12 SET（ユニセックス）の4モデル（既存記事に無し）。既存記事の本文は書き換えず、被リンクの1行のみ。
+- **上位サイト（12/13 検索「サロモン リュック モデル 比較 トレイルブレイザー ADV SKIN ACTIVE SKIN 違い」「サロモン トレイルランニング ザック おすすめ ADV SKIN ACTIVE SKIN 容量」・WebSearch は米国リージョン・結果の要約のみ）**: ヨドバシ.com「サロモン ランニングバックパックの選び方」（ベスト型のモデル別スペック表）、ランク王「サロモンのトレランザックおすすめ10選」、ねとらぼ（アクティブスキン 8 単体）、YAMA HACK、roomie（トレイルブレイザー単体）。ベスト型だけ・ザック型だけを扱うページが中心で、**ベスト型とザック型を同じ表で容量・重量・ボトル対応・両モール税込価格まで並べたページは見当たらない**。
+- **変更内容**: 新規記事（10製品・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 10枚 OK）。構成＝結論（3行・容量/重量・「サロモン10モデル」明記）→QuickPick（トレイルブレイザー 20・アクティブスキン 12 SET・ADV SKIN 12 SET）→はじめに→早見表（10行・型番/系統/容量/重量/ボトル対応/楽天・Amazon税込12/13）→比較表（寸法・背面の長さ・buy列）→選び方4ポイント→ベスト型4モデル→ザック型6モデル→用途別の選び分け表→Tips5→FAQ5（見出し形式・X ALP の扱いを含む）→選定基準と情報源→他の記事で比べる→まとめ（3列5行）。description は容量・重量を入れ価格は入れていない。thumbnail は fallback `/images/outdoor-08.png`。
+- **価格注記**: 12/13 の取得。楽天とAmazonで差が大きい＝アクティブスキン 12 SET（15,400／9,561円）・エアロトレック 30（19,080／13,157円）。本文で片方の価格で高い・安いを断定していない。割引率は書いていない。
+- **内部リンク**: 本文→既存 8記事（salomon-backpack・trailrun-pack・deuter-speedlite-trailrunning・osprey-talon-tempest・ultralight-backpack・hydration-pack・camp-backpack-capacity-guide・backpack-back-length-guide）。既存→本記事 2本（salomon-backpack の「容量・用途で選ぶ」・trailrun-pack の「他の容量・ブランドから選ぶ」に各1行。updatedAt 不変）。
+- **起票**: article-fix-backlog に9行（salomon-backpack のトレイルブレイザー 20 SEDONA・アクティブスキン 8 SET の Amazon 在庫切れ、ADV SKIN 12 M・X シーズン 15 の楽天在庫切れ、エアロトレック 30・ADV SKIN 5 の薄在庫、アクティブスキン 4 の価格変動、trailrun-pack のアクティブスキン 8 SET・ADV SKIN 12 L）。rewrite-backlog に1行（salomon-backpack のエアロトレック 20 の背面長・寸法の記述が販売ページと食い違い）。
+- **効果測定**: 2〜3週間後に「サロモン リュック」「サロモン ザック」「ADV SKIN」「アクティブスキン」「トレイルブレイザー 10」系の表示・順位がどのURL（本記事／salomon-backpack／trailrun-pack／camp-backpack-capacity-guide）に付くかを確認し、salomon-backpack（13・119・5.7位）が落ちていないかを併せて確認する。
+
+---
+
 ## 2026-12-12 northface-bc-duffel 新規（campkit-20261212-N136）
 
 - **slug**: **northface-bc-duffel** で新規。content/posts に同 slug・BCダッフルを主題にした記事は無い（BCダッフルに触れるのは duffel-bag-camp〔M・L の2カード〕と wheeled-travel-pack〔BCローリングダッフル〕のみで、どちらも多ブランド比較が主題）→ 新規作成（リライトではない）。
