@@ -4,6 +4,23 @@
 
 ---
 
+## 2026-12-14 mammut-model-guide 新規（campkit-20261214-N141）
+
+- **2026-12-14 mammut-model-guide 新規／狙いKW マムート リュック モデル／マムート リチウム／マムート トリオン**（ほか「マムート ザック 容量」）。
+- **slug**: content/posts に同 slug・同主題（マムートのモデル別・容量別の早見）の記事は無く、新規作成（リライトではない）。
+- **基準（受け皿になっている既存記事の28日・`data-campkit-gsc-page-28d-20261207.tsv`）**: mammut-backpack **2クリック・62表示・8.3位**／backcountry-backpack **110クリック・849表示・7.6位**／backpack-hut-stay は**同ファイルに行なし**（実質0）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「マムート」系は2件のみ＝「マムート 価格帯」（mammut-backpack・0クリック・1表示・10.0位）、「マムート アルティメイト8 レビュー」（/ranking・0・2・6.0位）。「マムート リュック モデル」「マムート リチウム」「マムート トリオン」「マムート ザック 容量」は**0件**。0件だがタスク指定どおり作成を続行。
+- **カニバリ確認**: mammut-backpack（12〜32Lの通勤・日帰り11モデルをシリーズの特徴で深掘り）・backcountry-backpack（BC用9モデル・ニルヴァーナ 35 を含む）・backpack-hut-stay（山小屋泊の他ブランド比較）。本記事は「マムートのモデル名（シリーズ＋容量）と容量・重量・背面長・税込価格の対応の早見」と「通勤・日帰り・小屋泊・テント泊・クライミング・BCの選び分け」に絞り、40〜50L（リチウム 40・50、トリオン 38・50、ネオン 45）まで含めて差別化。2〜3週間後に mammut-backpack と本記事の「マムート」系クエリの着地を観測する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: ヤマハック（マムートのザック紹介）・BE-PAL（マムートのザックが選ばれる理由）・rank-king（マムートのザックおすすめ10選）・ねとらぼ調査隊（人気ランキング）・hinata・tacklenote。ブランド紹介＋おすすめN選（リチウム15/20/25・トリオン ライト 等）が中心で、リチウムとトリオンを直接比べた記事や、モデルごとの容量・重量・背面長を1表にした記事は見当たらなかった。
+- **変更内容**: 結論3行（12モデル・20〜50L・740g〜1,560g・楽天13,460円〜31,680円・両モールで12モデル）→ QuickPick（リチウム 20・リチウム 40・セオン トランスポーター 25）→ はじめに → シリーズ×容量の早見表 → 容量順の早見（用途・容量・重量・背面長・楽天税込12/14・buy列）→ スペック比較表（シリーズ・容量・重量・外寸・背面長・背面システム・楽天/Amazon税込12/14・buy列）→ 価格帯の区分表 → 容量の選び分け4ポイント（背面長の区分表を含む）→ 12選（容量の小さい順）→ 用途別の選び分け表 → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **同一SKU**: リチウム 20（e-lodge・B09KZF8D91）・セオン トランスポーター 25（translation-nag・B08KWD544K）・リチウム 25（alpen・B09KZPHC2Q）・デュカン 32（supersportsxebio・B0D8VJF4K9）＝mammut-backpack と**同一SKU**。リチウム 30（lbreath ダークマーシュ・B0D8VFZ23P）＝fuji-climbing-backpack と同一SKU、リチウム 40（e-lodge サファイア・B09KZ76YW4）＝backpack-40l ほかと同一SKU、トリオン 38（B0CCDBKQPK）＝winter-mountain-backpack と同一SKU、トリオン 50（B0CCD97PFH）＝backpack-50l-60l・premium-hiking-backpack と同一SKU、ニルヴァーナ 35（stomp・B0CV3QGWS2）＝backcountry-backpack ほかと同一SKU。リチウム 50 は既存（alpen・在庫切れ）と別店の e-lodge（ASIN は同じ B09KZ9DRRZ）、デュカン 22 は既存のブラック（楽天 q2）ではなく STRATA-BLACK（B0D8VGZHQZ）、ネオン 45 は既存の strata-black（B0F9NZHT7H）ではなくブラック（B08TT5KQLV）。**新しい比較枠**は「シリーズ×容量の早見」と「40〜50Lまで含めたモデル別の用途の選び分け」。
+- **価格注記**: 楽天とAmazonの差が大きいセオン トランスポーター 25（18,980／16,022円）・リチウム 25（15,990／14,040円）は本文で差があるとだけ書き、どちらが安いかは断定していない。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 18記事（mammut-backpack・backcountry-backpack・backcountry-backpack-capacity・backpack-hut-stay・day-hike-backpack・tent-camping-backpack・backpack-back-length-guide・winter-mountain-backpack・climbing-backpack・outdoor-commute-backpack・mountain-backpack-30l・backpack-40l・backpack-40l-womens・backpack-50l-60l・premium-hiking-backpack・backpack-rain-cover・gregory-size-comparison・arcteryx-backpack-capacity）。既存→本記事: mammut-backpack（まとめの段落に1文）・backcountry-backpack（ニルヴァーナ 35 の解説の末尾に1文）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に3行（solo-camp-backpack#1・tent-camping-backpack#4 のリチウム 50 楽天 alpen が soldout／mammut-backpack#8 エクセロン 2.0 JE 25 の楽天 e-lodge が soldout）。
+- **効果測定**: 2027-01-04 前後の `campkit-seo-competitor-scan` で、本記事と mammut-backpack・backcountry-backpack の「マムート」「リチウム」「トリオン」系クエリの表示・順位を比較する。
+
+---
+
 ## 2026-12-14 premium-hiking-backpack 新規（campkit-20261214-N140）
 
 - **2026-12-14 premium-hiking-backpack 新規／狙いKW 登山 リュック 高級／ハイエンド 登山 ザック／登山 リュック 3万円以上**。
