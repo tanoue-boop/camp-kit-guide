@@ -4,6 +4,23 @@
 
 ---
 
+## 2026-12-14 premium-hiking-backpack 新規（campkit-20261214-N140）
+
+- **2026-12-14 premium-hiking-backpack 新規／狙いKW 登山 リュック 高級／ハイエンド 登山 ザック／登山 リュック 3万円以上**。
+- **slug**: content/posts に同 slug・同主題（3万円以上の登山ザックを容量別・価格順に並べた早見）の記事は無く、新規作成（リライトではない）。
+- **基準（受け皿になっている既存記事の28日・`data-campkit-gsc-page-28d-20261207.tsv`）**: arcteryx-backpack **59クリック・1,694表示・8.0位**／mysteryranch-backpack **30・575・7.8位**／osprey-atmos-aura は**同ファイルに行なし**（28日の表示が集計対象外＝実質0）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: 「高級」「ハイエンド」「3万」「万円」「プレミアム」×リュック/ザック/バックパックは**0件**。近いのはブランド軸の「アークテリクス リュック 重さ」（arcteryx-backpack・2クリック・19表示・5.6位）、「アークテリクス リュック 種類」（同・1・35・9.5位）、「登山 ザック おすすめ」（camp-backpack-beginner・表示2・26位）。0件だがタスク指定どおり作成を続行。
+- **カニバリ確認**: arcteryx-backpack（アークテリクス9モデル・10〜30L中心）・mysteryranch-backpack（ミステリーランチ各モデル）・osprey-atmos-aura（アトモス/オーラと50〜65Lの他社比較）。本記事は「税込3万円以上の登山ザックだけを容量帯別・価格順に並べ、価格差の理由（素材・背面システム・重量）を公表値で説明した早見」に絞って差別化。「高いから良い」とは書いていない。2〜3週間後に3記事と本記事の「高級」「ハイエンド」「3万」系と各ブランド名＋ザック系クエリの着地を観測する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: CAMP HACK（2本）・BE-PAL（2本）・ヤマハック（2本）・smartlog（24選）・ねとらぼ調査隊・マイナビおすすめナビ（2本）・my-best（複数）。「登山リュックおすすめN選」や人気ブランド紹介（グレゴリー スタウト/アンバー/バルトロ、ミレー サースフェー、マウンテンハードウェア 等）が中心で、価格を3万円以上に固定して容量別に比べた記事・価格差の理由を説明した記事は見当たらなかった。
+- **変更内容**: 結論3行（11モデル・30〜70L・648g〜2,360g・31,680円〜68,200円）→ QuickPick（ストラトス 34・サースフェー NX 50+ M・エクソスプロ55 S/M）→ 容量別・価格順の早見（容量帯・容量・重量・背面長・楽天税込12/14・buy列）→ スペック比較表（容量・重量・外寸・背面長・背面システム・素材・楽天/Amazon税込12/14・buy列）→ 価格帯の区分表 → 価格差の理由3つ（素材・背面システム・重量）→ 選び方4ポイント → 11選（容量帯別・楽天価格順）→ 用途別の選び分け表 → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **同一SKU**: 11モデルすべて既存記事と同一SKU/ASIN（アルファ FL 30 REG＝arcteryx-backpack ほか、ズール55 SM/MD・エアコンタクト コア 60+10・エクソスプロ55 S/M＝osprey-atmos-aura ほか、レイディックス47 W S＝backpack-40l-womens ほか、ベータライト45 M＝ultralight-pack-under-1kg ほか、ムオン40＝montane-rab-backpack、トリオン 50・サースフェー NX 50+・クーガーエーペックス-G 60+＝backpack-50l-60l ほか）。ただし楽天リンク先は ストラトス 34（canpanera レイブンブラック・ASIN B0G6GGVP7D＝既存はニルヴァーナブルー B0G6GK631Q）・サースフェー NX 50+（millet-online 公式）・エアコンタクト コア 60+10（move）が既存と別店/別色で、**新しい比較枠**は「3万円以上・容量帯別・価格順」の並びと価格差の理由の節。
+- **価格注記**: 楽天とAmazonの差が大きい2モデル（ズール55 41,800／33,980円・サースフェー NX 50+ 39,600／35,200円）とエアコンタクト コア 60+10（38,300／41,140円）・クーガーエーペックス-G 60+（41,998／39,039円）は本文で差があるとだけ書き、どちらが安いかは断定していない。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 19記事（arcteryx-backpack・mysteryranch-backpack・osprey-atmos-aura・blackdiamond-model-guide・tent-camping-backpack・backpack-hut-stay・backpack-back-length-guide・mountain-backpack-30l・montane-rab-backpack・mammut-backpack・millet-backpack・gregory-backpack・ultralight-pack-under-1kg・deuter-backpack・karrimor-backpack・hiking-backpack-cospa・backpack-50l-60l・backpack-40l・backpack-rain-cover）。既存→本記事: arcteryx-backpack（30L以上の案内段落の末尾に1文）・osprey-atmos-aura（他の記事で比べるリストに1行）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に1行（osprey-aether-ariel#1 イーサー55 S/M ブラックが楽天 rakuzanso で qty=0）。
+- **効果測定**: 2027-01-04 前後の `campkit-seo-competitor-scan` で、本記事と arcteryx-backpack・mysteryranch-backpack・osprey-atmos-aura の「高級」「ハイエンド」「3万」「おすすめ」系クエリの表示・順位を比較する。
+
+---
+
 ## 2026-12-13 ultralight-pack-under-1kg 新規（campkit-20261213-N139）
 
 - **2026-12-13 ultralight-pack-under-1kg 新規／狙いKW 登山 リュック 軽量 1kg以下／ウルトラライト ザック 30L 40L／ファストパッキング ザック**。
