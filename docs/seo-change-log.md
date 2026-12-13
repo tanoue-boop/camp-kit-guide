@@ -4,6 +4,23 @@
 
 ---
 
+## 2026-12-14 rab-model-guide 新規（campkit-20261214-N142）
+
+- **2026-12-14 rab-model-guide 新規／狙いKW rab nitron 25 レビュー／rab protium 27／rab リュック 評判**（ほか「rab ザック」）。
+- **slug**: content/posts に同 slug・同主題（ラブのモデル別・容量別の早見）の記事は無く、新規作成（リライトではない）。
+- **基準: montane-rab-backpack 28日 クリック12・表示139（12/7取得）**。実行側で `data-campkit-gsc-page-28d-20261207.tsv`（_tasks の最新）を確認し **12クリック・139表示・平均7.6位**（CTR 8.63%）。12/7 より新しい GSC ファイルは無かった。参考: day-hike-backpack 0・10・6.1位／backpack-hut-stay は同ファイルに行なし。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261207.tsv`）**: すべて montane-rab-backpack に着地・0クリック＝「rab nitron 25 レビュー」1表示・5.0位／「rab protium 27」1表示・8.0位／「rab ザック」1表示・2.0位／「rab リュック 評判」1表示・18.0位／「ラブ リュック」1表示・11.0位／「ラブリュック」1表示・9.0位／「montane どこ の 国」2表示・10.5位。
+- **カニバリ確認: montane-rab-backpack**（ラブ10モデル＋モンテインの国内事情・ブランド軸）。本記事は「モデル名（シリーズ＋容量）ごとの容量・重量・背面長・税込価格の早見」と「日帰り／山小屋泊の選び分け」「ニトロン 25・プロティウム 35を載せていない理由」に絞って差別化。2〜3週間後に上記 rab 系クエリが montane-rab-backpack と本記事のどちらに着地するかを観測する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: 国内の日本語の比較記事・レビューはほぼ見当たらず、上位は楽天の販売店のラブ特集ページ（canpanera）と英国・欧州の販売店（ultralightoutdoorgear・gooutdoors・varuste・galaxus）、英語のレビュー（UKClimbing・Clever Hiker・Road Trail Run・The Great Outdoors・OutdoorsMagic）。単品レビュー型が中心で、ニトロンとプロティウムを日本の価格・在庫で横並びにした記事は無かった。
+- **変更内容**: 結論3行（11モデル・18〜50L・463g〜1,060g・17,600円〜38,500円・両モールで11モデル）→ QuickPick（プロティウム 27・ニトロン 18・サイクロンXP 40）→ はじめに → シリーズ×容量の早見表 → 容量順の早見（日帰り／小屋泊・用途・容量・重量・背面長・楽天税込12/14・buy列）→ スペック比較表（シリーズ・容量・重量・外寸・背面長・背面システム・開口と雨対策・楽天/Amazon税込12/14・buy列）→ 価格帯の区分表 → 選び分け4ポイント（背面長の区分表を含む）→ 11選（容量の小さい順）→ 日帰りと山小屋泊の選び分け表 → ニトロン 25とプロティウム 35を載せていない理由 → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **同一SKU（montane-rab-backpack と）: 9**（ニトロン 18 は楽天同一リンク・ASIN同一で、色はアンスラサイト／ベイルXP 20／プロティウム 20／プロティウム 27／ベイルXP 30／サイクロンXP 30／サイクロンXP 38ND／ムオン 40／ムオン 50）。新規SKUは2（サイクロンXP 28ND＝canpanera/r08218・B0GDS528QH／サイクロンXP 40＝canpanera/r08215・B0GCJJ8J9H）。montane-rab-backpack のニトロン 25 は本記事に不採用（Amazon が購入ボタン無し）。
+- **価格注記**: 11モデルとも楽天・Amazonが同じ価格（12/14）。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 19記事（montane-rab-backpack・day-hike-backpack・backpack-hut-stay・ultralight-backpack・backpack-back-length-guide・backpack-rain-cover・waterproof-backpack・ladies-hiking-backpack・backpack-40l-womens・backpack-40l・backpack-50l-60l・backpack-35l・mountain-backpack-30l・lowealpine-backpack・premium-hiking-backpack・tent-camping-backpack・mammut-model-guide・gregory-size-comparison・arcteryx-backpack-capacity）。既存→本記事: montane-rab-backpack（まとめの段落に1文）。updatedAt 不変。
+- **起票**: article-fix-backlog に1行（montane-rab-backpack#7 ニトロン 25＝Amazon B0DLLNYH51 が購入ボタン無し・楽天 qty=1）。
+- **効果測定**: 2027-01-04 前後の `campkit-seo-competitor-scan` で、本記事と montane-rab-backpack の「rab」「ラブ」「ニトロン」「プロティウム」系クエリの表示・順位を比較する。
+
+---
+
 ## 2026-12-14 mammut-model-guide 新規（campkit-20261214-N141）
 
 - **2026-12-14 mammut-model-guide 新規／狙いKW マムート リュック モデル／マムート リチウム／マムート トリオン**（ほか「マムート ザック 容量」）。
