@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-15 llbean-model-guide 新規（campkit-20261215-N144）
+
+- **2026-12-15 llbean-model-guide 新規／狙いKW l.l.bean リュック／llbean リュック 30l／llbean ブック パック 大人／llbean comfort carry laptop pack**。
+- **基準: llbean-backpack 12/7取得 クリック29・表示618・9.9位、llbean-capacity-guide 12/14取得 クリック4・表示158・9.0位**。実行側で `data-campkit-gsc-page-28d-20261214.tsv`（_tasks の最新）を確認し、llbean-backpack **24クリック・580表示・9.7位**（12/7比 −5クリック・−38表示）、llbean-capacity-guide **4クリック・158表示・9.0位**（タスク記載と一致）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: llbean／l.l.bean／エルエルビーン系は36行。主なもの＝「l.l.bean リュック」llbean-backpack 0クリック・77表示・12.1位（capacity-guide 3表示・12.7位）／「llbean リュック」19表示・6.7位／「llbean リュック 30l」capacity-guide 16表示・10.8位（llbean-backpack 1表示・11.0位）／「エルエル ビーン リュック 30l」capacity-guide 1クリック・18表示・10.3位（llbean-backpack 1・2・14.5位）／「llbean リュック 40l」llbean-backpack 1・28・9.3位、capacity-guide 14表示・7.5位／「llbean ブック パック 大人」llbean-backpack 3表示・8.7位（「ブックパック 大人」1表示）／「コンフォート・キャリー・ラップトップ・パック、32l」4表示・9.0位（「コンフォート・キャリー・ラップトップ・パック」1表示）。「llbean comfort carry laptop pack」の英語表記クエリは28日データに無かった。
+- **重要な前提の変化**: L.L.Bean日本支社が2027年2月で事業終了。公式の閉店スケジュールで楽天市場店 12/8 営業終了・Amazon店 12/9 0時終了。12/15 に既存記事の L.L.Bean 楽天URL（llbean/rtc…）7本はすべて 404、Amazon は7 ASIN が 404／購入ボタンなし、Amazon `/s`「L.L.Bean リュック」でも L.L.Bean の出品0件。そのため本記事の購入導線は**L.L.Bean 本体0モデル＋米国ブランド7社10モデルの比較枠**（タスク指定の「7製品未満なら他の米国カジュアル系ブランドで補う」に従う）。
+- **カニバリ確認: llbean-backpack・llbean-capacity-guide**。本記事は「L.L.Bean 11モデルのモデル名ごとの違い（独自のサイズ区分 S/M/L・用途・容量・重量・サイズ・PC収納・閉店前の参考価格）を1表で見る」と「各モデルの代わり（両モールで買える近いモデル）」に絞って差別化。容量順の早見は capacity-guide、用途別のモデル紹介は llbean-backpack が担当。2〜3週間後に「l.l.bean リュック」「llbean ブック パック 大人」「コンフォート・キャリー」系クエリの着地先を観測する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: hinata・BE-PAL（L.L.Bean BLACK PACKS COLLECTION）・ROOMIE・BAILA・L.L.Bean 米国公式（Student Backpack Collection・Comfortable Carry Backpacks）。ブック・パック／ストアウェイ／コンフォート・キャリーの紹介記事が中心で、11モデルの容量・重量・PC対応インチを1表にそろえたモデル別早見と、閉店後に両モールで買える代わりの対応表は見当たらなかった。
+- **変更内容**: 結論3行（L.L.Bean 11モデル・両モールで買えたL.L.Bean 0モデル・比較枠10モデル 18〜34L・約200g〜約1.1kg・税込5,500〜11,350円）→ QuickPick（ビッグスチューデント・パナシーア30L・チャムス ブックパック）→ はじめに（閉店スケジュール）→ L.L.Bean 11モデルの早見表（サイズ区分・用途・容量・重量・サイズ・PC・閉店前の参考価格・近いモデルへのアンカー）→ 比較枠の早見（近いL.L.Beanモデル・buy列）→ スペック比較表（容量・重量・サイズ・PC・楽天/Amazon税込12/15・buy列）→ 価格帯3区分 → モデル系統別の10カード（ブック・パック系4／コンフォート・キャリー系3／コンチネンタル系1／ストアウェイ系2）→ 用途別の選び分け表 → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **価格注記**: 楽天＝Amazon 同価格はクラシック デイパック・クロスタウン・ビッグスチューデント・パナシーア30L・ウォーカー33・タイガーブルック18L。差があるメイフライパック22（楽天7,999／Amazon8,594）・アーシャー 25（11,350／11,154）・チャムス（10,124／10,244）・アウトビズ（9,470／9,479）は両方を併記し断定していない。L.L.Bean の価格は「閉店前の参考価格」と明記。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 12記事（llbean-backpack・llbean-capacity-guide・backpack-25l・backpack-35l・outdoor-commute-backpack・outdoor-school-backpack・jansport-backpack・outdoorproducts-backpack・chums-backpack・waterproof-backpack・packable-backpack・backpack-rain-cover）。既存→本記事: llbean-backpack（「L.L.Beanの他モデルと買える場所」末尾の段落に1文）・llbean-capacity-guide（「他の記事で比べる」に1行）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に5行（llbean-backpack 記事全体＝needs-human・A／llbean-capacity-guide#1 シンチ・パック 18L＝楽天全色売切・Amazon 404／seatosummit-backpack・waterproof-backpack のウォータープルーフ・ストアウェイ＝両モール 404／eddiebauer-backpack#6 の Amazon 404）。
+- **効果測定**: 2027-01-05 前後の `campkit-seo-competitor-scan` で、本記事と llbean-backpack・llbean-capacity-guide の L.L.Bean 系クエリの表示・順位・着地先を比較する。
+
+---
+
 ## 2026-12-15 outdoor-school-backpack 新規（campkit-20261215-N143）
 
 - **2026-12-15 outdoor-school-backpack 新規／狙いKW アウトドアブランド 通学 リュック／通学 リュック 大学生 アウトドア／ドイター 通学 リュック／オスプレー 通学 リュック**。
