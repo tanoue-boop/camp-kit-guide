@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-15 outdoor-school-backpack 新規（campkit-20261215-N143）
+
+- **2026-12-15 outdoor-school-backpack 新規／狙いKW アウトドアブランド 通学 リュック／通学 リュック 大学生 アウトドア／ドイター 通学 リュック／オスプレー 通学 リュック**。
+- **slug**: content/posts に同 slug・同主題（アウトドアブランドの通学リュックの比較）の記事は無く、新規作成（リライトではない）。タイトルに「通学」を含む既存記事は columbia-backpack・jansport-backpack・outdoorproducts-backpack（いずれもブランド軸）のみ。
+- **基準: osprey-daily-backpack 28日 クリック92・表示755・5.8位（12/14取得）**。実行側で `data-campkit-gsc-page-28d-20261214.tsv`（_tasks の最新）を確認し **92クリック・755表示・平均5.8位**（CTR 12.19%）でタスク記載と一致。参考: outdoor-commute-backpack **29クリック・473表示・8.5位**／deuter-commute-daypack 7・17・4.8位／northface-commute-backpack 3・36・5.2位。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: 「通学」を含むクエリは3件・すべて0クリック＝「エルエル ビーン リュック 通学」llbean-backpack 2表示・11.5位／「グレゴリー リュック 30l 通学」gregory-30l 2表示・10.5位／「通学」karrimor-backpack 1表示・4.0位。「普段使い」系は「オスプレー リュック 普段使い」osprey-daily-backpack 10クリック・29表示・1.1位、「ドイター リュック 普段使い」deuter-backpack 3・41・6.6位、「ブラックダイヤモンド リュック 普段使い」blackdiamond-model-guide 2・5・2.8位／blackdiamond-backpack 1・13・3.4位ほか。通学系クエリそのものの需要は小さいことを確認したうえで作成。
+- **カニバリ確認: outdoor-commute-backpack・osprey-daily-backpack・deuter-commute-daypack**。本記事は「容量20〜30L・PC収納の対応インチ（メーカー公表値）・重量・奥行・税込価格の早見」と「通学の使い方別（教科書・PC中心／部活・着替え込み／電車通学で薄型）の選び分け」に絞って差別化。2〜3週間後に「通学」「普段使い」系クエリの着地先を観測する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: BE-PAL（通勤・通学・日常使いのリュック25選・18〜30Lを目安）、CAMP HACK・hinata・YAMA HACK・マイナビおすすめナビ・my-best・ヨドバシの通勤通学特集など。多ブランド20〜30製品の大型まとめか、ブランド別（ドイター30選など）の構成が中心で、PC対応インチ・奥行を数値でそろえた通学用途の早見は見当たらなかった。
+- **変更内容**: 結論3行（両モールで10モデル・4ブランド・20〜30L・590〜1,065g・楽天7,700〜25,520円）→ QuickPick（ホットショット・シャトルデイパック・クーラ 30）→ はじめに → 早見表（通学での向き・容量・PCインチ・重量・楽天税込12/15・buy列）→ スペック比較表（容量・PCインチ・重量・サイズ・楽天/Amazon税込12/15・buy列）→ 価格帯の区分表 → 選び方4ポイント（PCインチ区分表・容量区分表・奥行・重量）→ 10選（容量の小さい順）→ 使い方別の選び分け表 → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **価格注記**: 楽天＝Amazon 同価格はデイライトプラス・アーケイン ラージデイ・ストラーセ 25。クーラ 20／30 は Amazon が約3,000円安い（12/15）ため本文で両方の価格を併記し断定していない。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 15記事（outdoor-commute-backpack・osprey-daily-backpack・deuter-commute-daypack・backpack-25l・backpack-20l・northface-commute-backpack・millet-backpack・backpack-rain-cover・osprey-business-backpack・deuter-backpack・northface-backpack・northface-hotshot・northface-fusebox・outdoorproducts-backpack・columbia-backpack）。既存→本記事: outdoor-commute-backpack（まとめの末尾に1段落）・deuter-commute-daypack（まとめの段落に1文）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に2行（outdoor-commute-backpack#7・deuter-commute-daypack#1 のドイター ギガ＝楽天 e-lodge が soldout）。アーケイン ラージデイの海外出品 ASIN（N88 起票済み）・デイライトプラスの並行輸入（N101 起票済み）・ギガント 404（L89 起票済み）は既存行があるため追加していない。
+- **効果測定**: 2027-01-05 前後の `campkit-seo-competitor-scan` で、本記事と outdoor-commute-backpack・osprey-daily-backpack・deuter-commute-daypack の「通学」「普段使い」系クエリの表示・順位を比較する。
+
+---
+
 ## 2026-12-14 修正（campkit-20261214-R03F）：FAQを6問以内に是正
 
 - 目的: AI検索対応の記事仕様（よくある質問は3〜6問・1問1答）への違反を是正（R03・R06 の検品不合格分）。商品カード・比較表・結論・title・description は不変更。FAQ の書式（camp-gear-sale-timing＝### 見出し形式／karrimor-backpack＝太字 Q 形式）は維持
