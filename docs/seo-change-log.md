@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-15 gregory-zulu-guide 新規（campkit-20261215-N145）
+
+- **2026-12-15 gregory-zulu-guide 新規／狙いKW ズール28 lt 背面長／グレゴリー ズール サイズ／グレゴリー ズール 容量／グレゴリー ズール 背面長**。
+- **基準: gregory-size-comparison 12/14取得 クリック98・表示1,659・6.3位、gregory-30l クリック16・表示501・8.7位**。実行側で `data-campkit-gsc-page-28d-20261214.tsv`（_tasks の最新）を確認し、gregory-size-comparison **98クリック・1,659表示・6.3位**、gregory-30l **16クリック・501表示・8.7位**（いずれもタスク記載と一致）、gregory-zulu-baltoro **1クリック・38表示・7.3位**、gregory-types-guide 2クリック・37表示・7.3位。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: ズール／zulu 系は16行（アンカー付きURLの重複を含む）。「ズール28 lt 背面長」gregory-size-comparison **3クリック・9表示・2.1位**（gregory-30l 1表示・10.0位）／「グレゴリー シトロ ズール 違い」size-comparison 1クリック・10表示・6.0位（gregory-30l 3表示・8.3位）／「グレゴリー ズール モデルチェンジ」5表示・9.8位／「グレゴリー ズール 背面長 調整」3表示・9.3位（ほかアンカー付きURLで各2表示・9.0位）／「グレゴリー ズール」1表示・3.0位／「ズール28 lt」1表示・3.0位。「グレゴリー ズール サイズ」「グレゴリー ズール 容量」は28日データに無かった。
+- **カニバリ確認: gregory-size-comparison・gregory-zulu-baltoro・gregory-30l**。本記事は「ズールだけに絞った容量×背面長（LT・SM/MD・MD/LG）×重量×税込価格の早見」で差別化（グレゴリー全体の容量比較は size-comparison、ズール／ジェイド／スタウトの用途別おすすめは zulu-baltoro、30L前後のシリーズ横断は gregory-30l）。**N66（gregory-size-comparison）の本文・title・description は変えておらず、被リンクも追加していない**（新記事→N66 の内部リンクのみ）。2〜3週間後に「ズール28 lt 背面長」「グレゴリー ズール 背面長 調整」の着地先と size-comparison の順位を観測し、N66 が落ちていれば新記事側の見出しを調整する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: YAMA HACK（グレゴリーのサイズ選び）、山と溪谷オンライン（好日山荘で聞いたテクニカルパックの選び方／ズール55 フルモデルチェンジ）、BE-PAL（ズール35・ズールLT 新登場・グレゴリー愛用者レビュー）、価格.com、hinata、海外の REI・MEC・sportsshoes。ズール単体の紹介か、グレゴリー全体の容量目安（日帰り30L・小屋泊35L・テント泊55L）が中心で、ズール全サイズの容量・重量・背面長（SM/MD・MD/LG）を1表にそろえた早見と、28 LT の適合背面長の扱いは見当たらなかった。旧世代の「ズール40」を前提にした記事も残っている。
+- **変更内容**: 結論3行（LT＝ワンサイズ24／28L・1.05〜1.12kg、フロート系＝SM/MD 38〜48cm・MD/LG 46〜56cm・30〜55L・1.38〜1.9kg、両モールで買えたズール8モデル）→ QuickPick（28 LT・35 SM/MD・45 MD/LG）→ はじめに → 背面長×サイズの早見表 → ズール全12サイズの公表値表（両モールでそろわなかったモデルを含む）→ 8モデル比較表（容量・重量・背面長・外寸・楽天/Amazon税込12/15・buy列）→ 価格帯3区分 → LT 2／30・35 4／45・55 2 のカード → 用途×背面長の選び分け表 → Tips5 → FAQ5（見出し形式：28 LT の背面長／SM/MD と MD/LG／30 と 35／40・65 の有無／SM/MD の容量表記の違い）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **数値の扱い**: 容量・重量・背面長・外寸は gregory.jp（12/15）。楽天のグレゴリー公式店は SM/MD の容量を 28L（30）・33L（35・1.44kg）・53L（55）と表記しており、本文で併記。28 LT の適合背面長は日本では非公表のため、米国 REI の表記（16〜21インチ＝約41〜53cm）として明記。
+- **価格注記**: 楽天とAmazonの差が大きいズール30・35・55（楽天29,700〜41,800円／Amazon24,057〜33,980円）は両方を併記し、どちらが安いかは断定していない。割引率・セール価格は書いていない（グレゴリー公式店のセール価格の出品は採用していない）。description に価格は入れていない。
+- **内部リンク**: 本文→既存 10記事（gregory-size-comparison・gregory-zulu-baltoro・gregory-30l・gregory-types-guide・gregory-baltoro-size・gregory-womens-backpack・backpack-back-length-guide・backpack-hut-stay・backpack-40l・backpack-rain-cover）。既存→本記事: gregory-zulu-baltoro（ポイント1 背面長の段落の末尾に1文）・gregory-30l（ポイント2 背面長の段落の末尾に1文）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に10行（ズール35 MD/LG の楽天 move/1466710662 が 404＝backpack-1night-trip・backpack-35l・backpack-hut-stay・gregory-types-guide・mens-hiking-backpack／ズール30 MD/LG の move/1452910662 が 404＝mens-hiking-backpack・gregory-30l・gregory-osprey-comparison・montbell-backpack-alternative／gregory-stout-mystic#5 ズール45 の楽天SKUが S/M に着地＝name_fix）。rewrite-backlog に1行（gregory-30l のポイント2 が「ズール28 LT は背面長を調節できる」としている記述の訂正）。
+- **効果測定**: 2027-01-05 前後の `campkit-seo-competitor-scan` で、本記事と gregory-size-comparison・gregory-30l・gregory-zulu-baltoro のズール系クエリの表示・順位・着地先を比較する。
+
+---
+
 ## 2026-12-15 llbean-model-guide 新規（campkit-20261215-N144）
 
 - **2026-12-15 llbean-model-guide 新規／狙いKW l.l.bean リュック／llbean リュック 30l／llbean ブック パック 大人／llbean comfort carry laptop pack**。
