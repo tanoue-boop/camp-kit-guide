@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-16 northface-terra-guide 新規（campkit-20261216-N146）
+
+- **2026-12-16 northface-terra-guide 新規／狙いKW ノースフェイス テラ 65／テラ 55／テラ 35／テラ サイズ／テラ 容量**。
+- **基準: northface-backpack・northface-capacity-guide・northface-boulder-backpack の28日値（`data-campkit-gsc-page-28d-20261214.tsv`＝_tasks の最新）**: northface-capacity-guide **12クリック・120表示・6.3位**／northface-backpack **4クリック・122表示・7.1位**／northface-boulder-backpack **1クリック・20表示・8.0位**。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`・参考に 90日版も確認）**: 「テラ」「terra」を含むクエリは **0件**（28日・90日とも）。サイト内にテラを扱う記事が無かったため、需要は外部（検索上位の型）から判断して作成を続行した。
+- **カニバリ確認: northface-backpack・northface-capacity-guide・northface-boulder-backpack**。3記事はいずれもタウン・通学系または16〜35Lの容量早見で、テラ（53〜65L・背面長 S/M・L/XL のテント泊ザック）を扱っていない。本記事は「テラの容量×サイズ（S/M・L/XL・背面長）×重量×税込価格の早見と、ボルダー／ヒューズボックスとの違い」で差別化。3記事の本文・title・description は変えていない（被リンク1文の追加のみ）。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: hinata（テラ65・55 の商品ページ・ノースフェイスの大容量リュック10選）、YAMA HACK（ノースフェイスの登山リュック・テルスのサイズ表）、マイナビおすすめナビ（テラ55 NM62018 の紹介）、海外の REI・Backcountry・The North Face 公式（Terra 65 NF0A87BX）・Altitude Sports・Bergfreunde（Terra 35 は販売終了表示）。テラ単体の商品紹介か、ノースフェイスの大容量リュックの横断紹介が中心で、**テラ55・65の S/M・L/XL ごとの背面長・容量・重量を年式（NM62401／NM62018／NM61902）別に1表にそろえた早見と、国内で今買えるかの確認**は見当たらなかった。
+- **変更内容**: 結論3行（テラ55 53〜55L・約1.8kg／テラ65 65L・1,842〜1,956g、S/M・L/XL、両モールで国内正規品が買えたテラは0モデル、代わりにテルス35・リチウム 50・エアコンタクト コア 60+10）→ QuickPick（同3モデル）→ はじめに → テラの公表値早見表（年式・サイズ別7行）→ テラ35・40の扱い → 代わりの10モデル比較表（近いテラ・容量・重量・外寸・背面長・楽天/Amazon税込12/16・buy列）→ 価格帯3区分 → 35〜38L 3／40〜50L 5／50〜70L 2 のカード → 用途別の選び分け表（小屋泊／テント泊）→ ボルダー／ヒューズボックスとの違い（4モデルの数値表）→ Tips5 → FAQ5（見出し形式：販売終了か／テラ35は日本で買えるか／55と65／S/MとL/XL／ボルダー・ヒューズボックスとの違い）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **数値の扱い**: テラの数値は楽天の国内正規取扱店（kompas・store-megasports・himarayaod）の商品説明の公表値（12/16・いずれも売り切れ表示のページ）。テラ65旧モデルの販売ページ価格はセールか通常価格か判別できず記載しない。代わりの10モデルは各公式店・正規販売店の商品説明と Amazon の商品情報。記載の無い項目（テルスエアー35 の背面長、スタウト45 の外寸、ドイター2モデルの背面長の数値）は「記載なし」と明記。
+- **価格注記**: 楽天とAmazonの差が3千〜5千円あるリッジ40プラス・ケストレル 38・リチウム 50・サースフェー NX 50+ は両方を併記し、どちらが安いかは断定していない。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 10記事（northface-backpack・northface-capacity-guide・northface-boulder-backpack・northface-fusebox・backpack-hut-stay・tent-camping-backpack・backpack-50l-60l・backpack-45l・backpack-back-length-guide・backpack-rain-cover）。既存→本記事: northface-capacity-guide（第11位テルス35の解説段落の末尾に1文）・northface-backpack（背面長の公表値の段落の末尾に1文）。いずれも updatedAt 不変。
+- **起票**: article-fix-backlog に6行（リチウム 50 の楽天 e-lodge/mam-253000760-0001 が売り切れ＝gregory-stout-mystic・mammut-model-guide／ケストレル 48 の Amazon B0FGXXGVLG が並行輸入品表記の出品に変わった＝backpack-45l・osprey-aether-ariel・osprey-backpack-capacity・tatonka-backpack）。
+- **効果測定**: 2027-01-06 前後の `campkit-seo-competitor-scan` で、本記事のテラ系クエリの表示・順位と、northface-backpack・northface-capacity-guide・northface-boulder-backpack の28日値（上の基準）を比較する。
+
+---
+
 ## 2026-12-15 順位押し上げ：vaude-backpack（campkit-20261215-P08）
 
 - **改修前（効果測定の基準）**: GSC 28日 表示 207・クリック 8・平均 8.9位。
