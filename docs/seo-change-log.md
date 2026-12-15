@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-16 deuter-reputation 新規（campkit-20261216-N148）
+
+- **2026-12-16 deuter-reputation 新規／狙いKW ドイター リュック ダサい／ドイター リュック 普段使い／ドイター リュック 評判（＋ドイター リュック 街使い）**。osprey-reputation（N80）に倣った「評判の数値化」型。
+- **基準: deuter-backpack 12/14取得 クリック61**（`data-campkit-gsc-page-28d-20261214.tsv` で再取得: **61クリック・738表示・8.1位**）。ほかの受け皿: deuter-commute-daypack **7クリック・17表示・4.8位**／deuter-capacity-guide **2クリック・10表示・4.6位**／outdoor-commute-backpack **29クリック・473表示・8.5位**／参考 osprey-reputation 11クリック・387表示・7.2位。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: すべて deuter-backpack が受けている（ページ単位の行）。ドイターリュック ダサい 1クリック・43表示・6.9位／ドイター リュック 普段使い 3・41・6.6位／ドイター リュック 1・18・12.5位／ドイター バックパック 1・9・15.7位／ドイター リュック 評判 0・8・9.1位／ドイター ザック 0・5・11.8位／deuter リュック 0・4・11.8位／ドイター ビジネスリュック 1・3・9.7位／deuter リュック 評判 0・2・9.0位 ほか。deuter-backpack の評判・ダサい・普段使いの各節アンカーでも 16〜34表示・5.3〜5.6位が出ているが、クリックは0。
+- **カニバリ確認: deuter-backpack・deuter-commute-daypack・deuter-capacity-guide・outdoor-commute-backpack**。deuter-backpack は登山〜街の総合10選（評判・ダサいの節あり）、deuter-commute-daypack は通勤機能の比較、capacity は容量、outdoor-commute は他ブランド込みの通勤。本記事は「評判の傾向（Amazon のレビュー件数・平均の数値表）×街使いモデルの容量・重量・外寸（奥行）・PC収納サイズ・税込価格の早見」で差別化。**既存記事の本文は被リンク1文の追加のみ**（deuter-backpack・deuter-commute-daypack、updatedAt 不変）。2〜3週後に「ドイター リュック ダサい」「ドイター リュック 普段使い」の deuter-backpack の順位と、本記事への表示の分かれ方を観測する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: YAMA HACK（ドイターザックの評判・ドイターのリュック）、CAMP HACK（ドイターの人気リュック30選）、hinata（ドイターの自転車用リュック7選 ほか）、rank-king（ドイターのザック10選・評判）。ドイター単独で10〜30モデルを並べる型と、評判を「背中が蒸れにくい／重い」と文章で述べる型が中心で、**販売ページのレビュー件数・平均を数値の表にした比較や、「ダサい」に外寸（奥行）と色の事実で答える構成**は見当たらなかった。
+- **変更内容**: 結論3行（両モールで買えたドイター10モデル・18〜28L・470〜980g、通勤はギガ382件★4.5、普段使いはゴーゴー279件★4.4、奥行13〜19cmなら街で張り出さない）→ QuickPick（ギガ・ゴーゴー・スイッチバック）→ はじめに → 評判の傾向（Amazon件数・平均の表・30件未満は不掲載）→ ダサい？見た目を左右する3要素の表 → 早見＋比較表（容量・重量・外寸・PC収納サイズ・レビュー・楽天/Amazon税込12/16・buy列）→ 普段使い5／通勤3／自転車・山兼用2 のカード → 向き不向き表（通勤・通学・普段使い・自転車・登山）→ Tips5 → FAQ5（見出し形式：評判／ダサい／普段使い／通勤／楽天とAmazon）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **数値の扱い**: 容量・重量・外寸は販売ページの公表値（12/16）。オルチャ 25の外寸は記事・販売ページで高さ43cm／48cmの差があるため比較表は「記載に差あり（奥行18cm）」。PC収納のインチはギガ（15インチまで）のみ記載があり、リエゾン 25・スイッチバックは「インチ非公表」。レビューは Amazon の件数・平均のみ（楽天は採用店で全0件）で、30件未満の5モデルは数値を載せていない。レビュー本文の引用なし。
+- **価格注記**: 7モデルで楽天とAmazonの価格が異なり、差は最大約8%（ギガ 楽天15,752円・Amazon14,507円）。どちらが安いかは断定せず両方を併記。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 8記事（deuter-backpack・deuter-commute-daypack・deuter-capacity-guide・outdoor-commute-backpack・osprey-reputation・deuter-speedlite-trailrunning・deuter-act-trail・bike-backpack）。既存→本記事: deuter-backpack（評判の節の末尾に1文）・deuter-commute-daypack（「ドイター以外の通勤・普段使いリュックも比べるなら」の節の末尾に1文）。
+- **起票**: article-fix-backlog に3行追加（deuter-capacity-guide のギガ＝楽天 e-lodge soldout／deuter-commute-daypack・outdoor-school-backpack のストラーセ 25＝Amazon 残り1点・楽天は値下げ表記）。ギガント wild-1 404（deuter-commute-daypack）と、deuter-commute-daypack・outdoor-commute-backpack のギガ e-lodge soldout は既存の pending 行と重複のため追記していない。
+- **効果測定**: 2027-01-06 前後の `campkit-seo-competitor-scan` で、本記事の評判・ダサい・普段使い系クエリの表示・順位と、deuter-backpack の28日値（上の基準）を比較し、deuter-backpack の順位が落ちていないかを確認する。
+
+---
 ## 2026-12-16 backcountry-ski-pack 新規（campkit-20261216-N147）
 
 - **2026-12-16 backcountry-ski-pack 新規／狙いKW バックカントリー スキー ザック／BC スキー バックパック／バックカントリースキー バックパック／BC スキー ザック**。冬の季節需要に合わせて早めに公開。
