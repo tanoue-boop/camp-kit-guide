@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-17 jackwolfskin-model-guide 新規（campkit-20261217-N150）
+
+- **2026-12-17 jackwolfskin-model-guide 新規／狙いKW ジャックウルフスキン リュック／jack wolfskin リュック／ジャックウルフスキン リュック 容量／ジャックウルフスキン リュック おすすめ モデル**。「ジャックウルフスキン本体のモデル別の容量・重量・背面長・税込価格の早見と、用途別（通勤・通学／日帰りハイク／旅行）の選び分け」型。
+- **基準（`data-campkit-gsc-page-28d-20261214.tsv`・28日）**: jackwolfskin-backpack **13クリック・490表示・10.0位**／outdoor-commute-backpack **29クリック・473表示・8.5位**／day-hike-backpack **1クリック・15表示・6.5位**。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: ジャックウルフスキン リュック 1クリック・131表示・11.7位／ジャック ウルフスキン リュック 0・51・12.0位／jack wolfskin リュック 0・26・12.8位／リュック ジャックウルフスキン 0・15・11.4位／jackwolfskin リュック 0・9・12.6位／ジャックウルフスキン バックパック 0・8・10.1位／ジャック ウルフ スキン リュック 30l 0・3・8.7位 ほか（すべて jackwolfskin-backpack）。「容量」「モデル」を含むクエリは0件。outdoor-commute-backpack・day-hike-backpack にジャックウルフスキン系クエリは無し。
+- **カニバリ確認: jackwolfskin-backpack・outdoor-commute-backpack・day-hike-backpack**（あわせて outdoor-school-backpack）。jackwolfskin-backpack はブランド・背面システム・並行輸入品の見分け方まで説明する「おすすめ8選」、outdoor-commute／outdoor-school は多ブランドの通勤・通学リュック、day-hike は日帰り登山の装備量別。本記事は「ジャックウルフスキン本体のモデル×容量の数値早見（容量・重量・サイズ・背面長・PC収納・両モール税込）＋用途からの逆引き」に絞った。**既存記事の本文は被リンク1文の追加のみ**（jackwolfskin-backpack・outdoor-commute-backpack、updatedAt 不変）。2〜3週後に「ジャックウルフスキン リュック」「jack wolfskin リュック」の jackwolfskin-backpack の順位と本記事への表示の分かれ方を観測する。
+- **両モールで条件を満たしたジャックウルフスキン本体は2モデル**（JP FL HIKER SACK V2 カーキ／マルチフィールド クーラーデイバッグ キャメル）。jackwolfskin-backpack（11/14）の3モデルのうち、プレライトベント30（グリーン）は Amazon が在庫切れ、FL HIKER のブラウンは楽天が soldout・Amazon は販売元が変わり22,000円。結論に「本体2モデル」と明記し、同じ20〜30Lの他ブランド7モデルを比較枠として加えた（計9製品）。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: yamahack・CAMP HACK・BE-PAL（大容量リュック・おすすめリュック25選など多ブランドの「◯選」にモアブジャム30・キングスクロス・バークレー等が1〜2点入る型）、ヨドバシの通勤リュック特集、欧州通販（galaxus・tradeinn）・公式（jack-wolfskin.com）の英語の一覧。日本の楽天・Amazonで実際に買える国内正規品に絞ってモデル×容量で横並びにした日本語の比較は見当たらなかった。
+- **変更内容**: 結論3行（FL HIKER SACK V2 24.5L・610g／クーラーデイバッグ 20〜25L・660g／国内の両モールで買えた本体は2モデル・比較枠7モデル580〜980g・楽天12,650〜16,890円）→ QuickPick（FL HIKER・クーラーデイバッグ・ホットショット）→ はじめに → 早見表（区分・型番・容量・重量・サイズ・背面長・PC収納・楽天/Amazon税込12/17・buy列）→ 容量別の目安 → モデル別9カード → 用途別の選び分け（表＋通勤・通学／日帰りハイク／旅行）→ jackwolfskin-backpack との違い → Tips5 → FAQ5（見出し形式：何リットル／通勤・通学／FL HIKER の色／登山／本物か）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **数値の扱い**: 容量・重量・寸法・背面長・PC収納は販売ページのメーカー公表値（12/17）。背面長はクーラ 20（43cm）とタトラ25（45cm）のみ公表、ほかは「非公表」。FL HIKER の寸法は楽天46×28×18cm・Amazon46×29×16cmで、楽天の表記を表に載せ本文で併記。レビューはジャックウルフスキン2モデルが30件未満のため点数・件数とも不掲載（比較枠も点数は載せていない）。
+- **価格注記**: 楽天とAmazonの差は、ジャックウルフスキン2モデルとトレイルブレイザー 30が同額、最大はクーラ 20（楽天15,400円・Amazon12,859円・約17%）。本文ではどちらが安いかを断定していない。最高÷最低は約2.1倍で、1万円未満／1万円台前半／1万円台後半に区切った。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 10記事（jackwolfskin-backpack・outdoor-commute-backpack・outdoor-school-backpack・day-hike-backpack・backpack-25l・backpack-20l・backpack-30l-35l-womens・camp-backpack-capacity-guide・mountain-backpack-30l・backpack-rain-cover）。既存→本記事: jackwolfskin-backpack（ポイント1の段落末に1文）・outdoor-commute-backpack（ジャックウルフスキンへの案内文の末尾に1文）。
+- **起票**: article-fix-backlog に1行追加（jackwolfskin-backpack の FL HIKER SACK V2 ブラウン＝楽天 soldout・Amazon 販売元変更22,000円）。プレライトベント30 の Amazon 在庫切れ、スターレンジ23L（galleria・stylifemen）の楽天 soldout、タトラ25 Black の Amazon 購入ボックスなし、ドイター ギガ（e-lodge）の楽天 soldout は既存の pending 行と重複のため追記していない。
+- **効果測定**: 2027-01-07 前後の `campkit-seo-competitor-scan` で、本記事のジャックウルフスキン系クエリの表示・順位と、jackwolfskin-backpack・outdoor-commute-backpack・day-hike-backpack の28日値（上の基準）を比較する。
+
+---
 ## 2026-12-17 ortlieb-model-guide 新規（campkit-20261217-N149）
 
 - **2026-12-17 ortlieb-model-guide 新規／狙いKW オルトリーブ バックパック／ortlieb リュック／オルトリーブ ラックパック／オルトリーブ ベロシティ／オルトリーブ リュック 容量**。「モデル別の容量・重量・防水規格（メーカー公表値）・税込価格の早見と、通勤／ツーリング／登山の選び分け」型。
