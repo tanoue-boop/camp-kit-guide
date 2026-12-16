@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-17 naturehike-model-guide 新規（campkit-20261217-N151）
+
+- **2026-12-17 naturehike-model-guide 新規／狙いKW ネイチャーハイク リュック／naturehike バックパック／ネイチャーハイク リュック 容量／naturehike 18l**。「ネイチャーハイク本体のモデル別（容量違いを別モデルとして数える）の容量・重量・耐水・税込価格の早見と、用途別（日帰り／軽量・ミニマル／旅行）の選び分け」型。
+- **基準（`data-campkit-gsc-page-28d-20261214.tsv`・28日）**: naturehike-backpack **18クリック・373表示・7.4位**（CTR 4.83%）／ultralight-backpack **3クリック・24表示・4.7位**／hiking-backpack-cospa **1クリック・38表示・8.1位**／ultralight-pack-under-1kg は同ファイルに行なし（28日の表示0）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: ネイチャーハイク リュック 0クリック・40表示・9.8位／ネイチャーハイク バックパック 0・15・8.0位／naturehike バックパック 0・6・10.5位／ネイチャーハイク ザック 0・6・7.8位／naturehike 18l 0・2・9.0位／ハイク リュック 0・1・12.0位（すべて naturehike-backpack）。「ネイチャーハイク リュック 容量」など「容量」を含むネイチャーハイク系クエリは0件。ultralight-backpack・hiking-backpack-cospa・ultralight-pack-under-1kg にネイチャーハイク系クエリは無し。
+- **カニバリ確認: naturehike-backpack・ultralight-backpack・hiking-backpack-cospa・ultralight-pack-under-1kg**。naturehike-backpack はネイチャーハイク5モデル＋国内定番ブランドの比較枠4モデルで「どのくらい安いか」を見る記事、ultralight-backpack／ultralight-pack-under-1kg は1kg以下の軽量ザック（ネイチャーハイクは不採用）、hiking-backpack-cospa は多ブランドの1万円以下。本記事は比較枠を入れず、ネイチャーハイクの容量違い（18/22L、40L+5L/60L+5L、アップグレード版45L/60L）を1行ずつ並べた数値早見に絞った。**既存記事の本文は被リンク1文の追加のみ**（naturehike-backpack・hiking-backpack-cospa、updatedAt 不変）。2〜3週後に「ネイチャーハイク リュック」「naturehike バックパック」「naturehike 18l」の naturehike-backpack の順位・CTRと本記事への表示の分かれ方を観測する。
+- **両モールで条件を満たしたネイチャーハイク本体は8モデル**（楽天 Naturehike 楽天市場店／Amazon Naturehike 公式直営店・Amazon配送）。アップグレード版 30L（M）は Amazon が Amazon Global Store の出品のみ（19,850円）で不採用。アップグレード版は楽天の色軸が「黒｜白」の1文字値で、check-card-name-vs-sku が黒を名指しと扱わず着地時既定の白に選択SKUが落ちるため、両モールとも白（Amazon B0GZNMLJSR／B0GZNS7CTR）にそろえた。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: kinarino・yamahack・BE-PAL（多ブランドのリュック特集）、ライフハッカー・ジャパン（Amazonセールのネイチャーハイク紹介）、naturehike.com（Longwa 18L など海外公式）、my-best。ネイチャーハイクの容量違いを国内の両モールの価格と重量で横並びにした日本語の比較は見当たらなかった。
+- **変更内容**: 結論3行（40L+5L 約1.06kg／18L 110g／60L+5L 約1.16kg・国内の両モールで買えた本体は8モデル・1万円未満は3モデル）→ QuickPick（40L+5L・18L・60L+5L）→ はじめに → 早見表（型番・容量・重量・サイズ・背面長・耐水・楽天/Amazon税込12/17・1Lあたり・buy列）→ 容量別の目安 → モデル別8カード → 用途別の選び分け（表＋日帰り／軽量・ミニマル／旅行）→ naturehike-backpack・ultralight-backpack との違い → Tips5 → FAQ5（見出し形式：18Lはどれ／何リットル／+5Lとは／1万円以下／アップグレード版とNH20BB113の違い）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **数値の扱い**: 容量・重量・寸法・耐荷重は Naturehike 楽天市場店の販売ページのメーカー公表値（12/17）。アップグレード版の重量（約1.15kg）と70L+5Lの耐荷重（約14kg）は Amazon の商品ページの記載で、本文に出典を明記。背面長の数値は全モデル非公表（70L+5Lは「調整可」のみ）。
+- **価格注記**: 8モデル中7モデルが両モール同額。大容量ザック 70L+5L のみ楽天16,990円・Amazon13,190円（約22%差・どちらも公式ショップ）。最高÷最低は約5.7倍で、1万円未満／1万円台前半／1万円台後半に区切った。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 13記事（naturehike-backpack・ultralight-backpack・ultralight-pack-under-1kg・hiking-backpack-cospa・packable-backpack・camp-backpack-capacity-guide・backpack-40l・backpack-50l-60l・day-hike-backpack・backpack-rain-cover・tent-camping-backpack・solo-camp-backpack・naturehike-tent）。既存→本記事: naturehike-backpack（ポイント1の段落末に1文）・hiking-backpack-cospa（他の記事で比べるに1行）。
+- **起票**: article-fix-backlog に1行（naturehike-backpack#nh-upgrade-60-m＝name・ASIN は黒だが楽天の選択SKUは白に着地・asin_mismatch）、rewrite-backlog に1行（hiking-backpack-cospa の「載せなかったモデル」で NH20BB113 40+5L を Amazon 在庫切れとしているが 12/17 は在庫あり・freshness）。
+- **効果測定**: 2027-01-07 前後の `campkit-seo-competitor-scan` で、本記事のネイチャーハイク系クエリの表示・順位と、naturehike-backpack・ultralight-backpack・hiking-backpack-cospa の28日値（上の基準）を比較する。
+
+---
 ## 2026-12-17 jackwolfskin-model-guide 新規（campkit-20261217-N150）
 
 - **2026-12-17 jackwolfskin-model-guide 新規／狙いKW ジャックウルフスキン リュック／jack wolfskin リュック／ジャックウルフスキン リュック 容量／ジャックウルフスキン リュック おすすめ モデル**。「ジャックウルフスキン本体のモデル別の容量・重量・背面長・税込価格の早見と、用途別（通勤・通学／日帰りハイク／旅行）の選び分け」型。
