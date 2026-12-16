@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-17 ortlieb-model-guide 新規（campkit-20261217-N149）
+
+- **2026-12-17 ortlieb-model-guide 新規／狙いKW オルトリーブ バックパック／ortlieb リュック／オルトリーブ ラックパック／オルトリーブ ベロシティ／オルトリーブ リュック 容量**。「モデル別の容量・重量・防水規格（メーカー公表値）・税込価格の早見と、通勤／ツーリング／登山の選び分け」型。
+- **基準（`data-campkit-gsc-page-28d-20261214.tsv`・28日）**: ortlieb-backpack **10クリック・354表示・8.2位**／waterproof-backpack **8クリック・326表示・8.6位**／bike-backpack **2クリック・14表示・6.1位**。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: ortlieb リュック 2クリック・38表示・9.9位／オルトリーブ バックパック 1・21・9.0位／オルトリーブ リュック 0・92・9.5位／オルトリーブ エートラック 0・2・8.0位／ortlieb packsack 0・1・3.0位（以上すべて ortlieb-backpack）／オルトリーブ ヴェロシティ 0・1・53.0位（/ranking）。「ラックパック」「ベロシティ」「リュック 容量」のクエリは0件。
+- **カニバリ確認: ortlieb-backpack・waterproof-backpack・bike-backpack**。ortlieb-backpack はブランド・保証・防水等級の意味まで説明する「おすすめ9選」、waterproof-backpack は他ブランド込みの防水リュック、bike-backpack は自転車用リュック全体。本記事は「モデル×容量の数値早見（容量・重量・サイズ・背面長・IP等級・両モール税込）＋用途からの逆引き」に絞り、ortlieb-backpack に無いコミューターデイパック・エートラック BP・ラックパック（背負わないダッフルと明記）を加えた。**既存記事の本文は被リンク1文の追加のみ**（ortlieb-backpack・bike-backpack、updatedAt 不変）。2〜3週後に「オルトリーブ リュック」「ortlieb リュック」の ortlieb-backpack の順位と本記事への表示の分かれ方を観測する。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: BE-PAL（バックパックおすすめ55選・大容量リュック21選）、gori.me（海外製大容量バックパック）、cyclingweekly・bikepacking.com・bikeradar（Commuter Daypack・Atrack の英語レビュー）、hinata。オルトリーブのモデルを容量・重量・IP等級・価格で横並びにした日本語の比較や、ラックパックを「背負わない」と区別した選び分けは見当たらなかった。
+- **変更内容**: 結論3行（通勤はヴェロシティ 23L・ツーリングはエートラック BP 25L・兼用はパックマンプロ2 25L／両モールで買えたのは10モデル11製品・17〜59L・330〜1,470g・楽天14,960〜39,600円／ラックパックは背負わないダッフル）→ QuickPick（上記3製品）→ はじめに → 早見表（型番・容量・重量・サイズ・背面長・IP・楽天/Amazon税込12/17・buy列）→ 容量別の目安 → モデル別11カード → 用途別の選び分け（表＋自転車通勤／ツーリング／登山・日常）→ ortlieb-backpack との違い → Tips5 → FAQ5（見出し形式：ベロシティ表記／何リットル／ラックパックは背負えるか／ツーリング／登山）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **数値の扱い**: 容量・重量・サイズ・IP・耐荷重は販売ページのメーカー公表値（12/17）。背面長はどのモデルも記載が無く「非公表」（エートラック BP は「調整式（数値は非公表）」）。レビューは全モデル30件未満のため点数・件数とも不掲載。
+- **価格注記**: 楽天とAmazonの差は多くが1割前後、最大はコミューターデイパック 21L（楽天28,985円・Amazon24,354円・約16%）で、本文ではどちらが安いかを断定していない。最高÷最低は約2.6倍で、2万円未満／2万円台／3万円台に区切った。割引率・セール価格は書いていない。description に価格は入れていない。
+- **内部リンク**: 本文→既存 8記事（ortlieb-backpack・waterproof-backpack・bike-backpack・backpack-rain-cover・packable-backpack・outdoor-commute-backpack・backpack-20l・backpack-25l）。既存→本記事: ortlieb-backpack（ポイント2の末尾に1文）・bike-backpack（ヴェロシティの解説段落の末尾に1文）。
+- **起票**: article-fix-backlog に3行追加（ortlieb-backpack のヴェロシティ 29L＝楽天 soldout・Amazon 購入ボックスなし／ortlieb-backpack の楽天価格上昇4枚／waterproof-backpack のライトパック2＝楽天 bebike qty=2）。ortlieb-backpack のヴェロシティ PS 23L（楽天404・ASIN が17Lに着地）とエクスプローラー 59L（楽天 bike-king soldout）は既存の pending 行と重複のため追記していない。
+- **効果測定**: 2027-01-07 前後の `campkit-seo-competitor-scan` で、本記事のオルトリーブ系クエリの表示・順位と、ortlieb-backpack・waterproof-backpack・bike-backpack の28日値（上の基準）を比較する。
+
+---
 ## 2026-12-16 llbean-capacity-guide 順位押し上げ（campkit-20261216-P07）
 
 - **種別: 順位押し上げ**（POLICY result-POLICY-20261127-rank-push.md）。表示が多く平均5〜10位の記事を上位3位へ。
