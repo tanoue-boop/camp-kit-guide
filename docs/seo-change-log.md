@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-18 karrimor-reputation 新規（campkit-20261218-N152）
+
+- **2026-12-18 karrimor-reputation 新規／狙いKW カリマー リュック 評判／karrimor 評判／カリマー イクリプス 33 レビュー／eclipse 20 レビュー**。「販売ページのレビュー件数・平均評価（楽天・Amazon・確認日つき）と、街使い／登山の向き不向き（容量・重量・背面長・税込価格）の早見」型。
+- **基準（`data-campkit-gsc-page-28d-20261214.tsv`・28日）**: karrimor-backpack **46クリック・739表示・8.7位**（CTR 6.22%）／karrimor-capacity-guide **3クリック・151表示・6.8位**／karrimor-eclipse-vt **3クリック・16表示・4.6位**／karrimor-ridge-sector 0・11・6.5位／参考 outdoor-commute-backpack 29・473・8.5位、osprey-reputation 11・387・7.2位。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`・すべて karrimor-backpack〔一部 /ranking〕が受けている）**: カリマー イクリプス 33 レビュー 3クリック・13表示・8.1位／eclipse 20 レビュー 1・7・10.4位（節アンカーにも各4表示）／vt day pack f 25 レビュー 1・2・26.5位／カリマー リュック 評判 0・9・7.1位／karrimor 評判 0・8・7.0位／カリマー 評判 0・7・6.1位／vt day pack r 27 レビュー 0・5・8.2位／カリマー eclipse 20 レビュー 0・3・21.7位／カリマー eclipse 27 レビュー 0・2・19.0位／カリマー タトラ 20 評判 0・1・26.0位／カリマー 評価 0・1・6.0位。karrimor-backpack の評判の節アンカー（#カリマーのリュックの評判は…）は 0・6・6.5位。
+- **カニバリ確認: karrimor-backpack・karrimor-ridge-sector・karrimor-capacity-guide・karrimor-eclipse-vt**。karrimor-backpack は総合10選で、評判の節は楽天のみ（10/4 時点の件数）。eclipse-vt はモデル比較（開き方・背面長）、ridge-sector はリッジ・セクター系、capacity-guide は容量軸。本記事は楽天とAmazonの件数・平均を12/18の値で並べ、街使い／登山の◎○△×の早見に絞った。**既存記事の本文は被リンク1文の追加のみ**（karrimor-backpack〔評判の節「VTデイパックFとRはどっちが人気？」の末尾〕・karrimor-capacity-guide〔他の記事で比べるに1行〕、updatedAt 不変）。2〜3週後に「カリマー リュック 評判」「karrimor 評判」「カリマー イクリプス 33 レビュー」の karrimor-backpack の順位・CTR と本記事への表示の分かれ方を観測し、karrimor-backpack が順位を落としていないかを確認する。
+- **両モールで条件を満たしたカリマー本体は11モデル**（VTデイパック F・R・R 27／コット25／イクリプス20・27・33／タトラ20・25／リッジ30プラス M・リッジ40プラス M）。他ブランドの比較枠なし。楽天とAmazonの価格差が15%を超えないよう、イクリプス20はダークチャコール、リッジはMサイズにそろえた。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: my-best（デイパック比較）、BE-PAL（カリマーの人気の理由）、hinata、YAMA HACK、ヨドバシのコミュニティ。評判を「軽い・背負いやすい」と文章で述べる型が中心で、モール別のレビュー件数・平均を数値の表にし、街使いと登山の向き不向きを容量・重量・背面長で並べた記事は見当たらなかった。
+- **変更内容**: 結論3行（タトラ20 457件・VT F 317件・イクリプス27 210件／両モールで買えた本体11モデル・20〜40L・470〜1,460g）→ QuickPick（イクリプス27・VTデイパック F・タトラ20）→ はじめに → 評判の傾向（楽天・Amazonの件数・平均の表＋傾向4点・引用なし）→ 街使い／登山の向き不向き早見 → 比較表（容量・重量・サイズ・背面長・楽天/Amazonレビュー・楽天/Amazon税込12/18・buy列）→ 価格帯3区分・在庫の注意 → 街向き3／兼用4／登山向き4 のカード → 街使いと登山の選び分け表 → karrimor-backpack・karrimor-eclipse-vt との違い → Tips5 → FAQ5（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **数値の扱い**: 容量・重量・サイズ・背面長は楽天の国内正規取扱店の販売ページの公表値（既存カリマー記事と同じ値）。レビューは12/18に楽天の掲載店の商品ページ・Amazonの商品ページで確認した件数・平均で、30件未満は平均を載せていない。傾向は表示中のレビューとAmazonの要約から抽象化し、引用符での引用はしていない。割引率・セール価格は書いていない（楽天の商品名の「SALE」表記には触れていない）。description に価格は入れていない。
+- **内部リンク**: 本文→既存 11記事（karrimor-backpack・karrimor-eclipse-vt・karrimor-ridge-sector・karrimor-capacity-guide・outdoor-commute-backpack・day-hike-backpack・backpack-rain-cover・osprey-reputation・deuter-reputation・backpack-20l・backpack-25l）。既存→本記事: karrimor-backpack・karrimor-capacity-guide。
+- **起票**: article-fix-backlog に1行（karrimor-eclipse-vt#kev-eclipse20＝Amazon B0G4W1GT1K が楽天比 -16.7%・price_unconfirmed）。
+- **効果測定**: 2027-01-08 前後の `campkit-seo-competitor-scan` で、本記事の評判・レビュー系クエリの表示・順位と、karrimor-backpack・karrimor-capacity-guide・karrimor-eclipse-vt の28日値（上の基準）を比較する。
+
+---
+
 ## 2026-12-17 naturehike-model-guide 新規（campkit-20261217-N151）
 
 - **2026-12-17 naturehike-model-guide 新規／狙いKW ネイチャーハイク リュック／naturehike バックパック／ネイチャーハイク リュック 容量／naturehike 18l**。「ネイチャーハイク本体のモデル別（容量違いを別モデルとして数える）の容量・重量・耐水・税込価格の早見と、用途別（日帰り／軽量・ミニマル／旅行）の選び分け」型。
