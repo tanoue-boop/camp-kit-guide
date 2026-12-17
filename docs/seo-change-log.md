@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-18 arcteryx-commute-guide 新規（campkit-20261218-N154）
+
+- **2026-12-18 arcteryx-commute-guide 新規／狙いKW アークテリクス リュック 通勤／アークテリクス バックパック ビジネス**（副: アークテリクス リュック PC／アークテリクス マンティス 通勤）。「通勤で使う PC 収納サイズ（インチ）・容量・重量・税込価格の早見」型。両モールで今買えるモデルに絞った。
+- **基準（`data-campkit-gsc-page-28d-20261214.tsv`・28日）**: arcteryx-backpack **65クリック・1,984表示・7.9位**／arcteryx-backpack-capacity **12クリック・467表示・6.9位**／arcteryx-mantis-daypack **6クリック・205表示・7.1位**（参考: arcteryx-arro22 24クリック・488表示・6.4位）。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: 通勤・ビジネス・PC を含むアークテリクス系クエリは「アークテリクス アロー22 通勤」0・1表示・10.0位（arcteryx-arro22）のみ。「ビジネス」「PC」「仕事」を含むクエリは0件。周辺は「アークテリクス リュック 普段使い」0・1・9.0位、「アークテリクス リュック 種類」1・36・9.8位、「何リットル」1・35・6.8位（arcteryx-backpack）、「アロー22 マンティス26 比較」0・5・8.2位（arcteryx-arro22）、「arcteryx mantis 26 vs 16」0・1・45.0位（arcteryx-mantis-daypack）、「arc'teryx granville 10」0・1・39.0位（capacity）。需要は既存記事側に薄く出ている段階で、本記事は「通勤×PCインチ」の受け皿を先に作る位置づけ。
+- **カニバリ確認: arcteryx-backpack・arcteryx-backpack-capacity・arcteryx-mantis-daypack・arcteryx-arro22**。本記事は通勤・ビジネスに限定し、PC収納インチを軸にした早見（ほかの3本はシリーズ全体／容量／マンティス2サイズ）。**arcteryx-backpack の本文には触れていない**（被リンク追記もなし）。既存→本記事は arcteryx-arro22（関連記事リストに1行）・arcteryx-mantis-daypack（ポイント4の節末に1文）の2本のみ、updatedAt 不変。2〜3週後に arcteryx-backpack の「アークテリクス リュック おすすめ／種類／何リットル」の順位が落ちていないかを観測する。
+- **両モールで条件を満たしたアークテリクス本体は6モデル**（マンティス26／アロー22／グランヴィル16／マンティス16／アロー16／ヒリアド15）。グランヴィル25は Amazon B0FBZ8QM7M に購入ボックスが無く不採用（N02 の申し送りと同じ結論）。グランヴィル16 は Amazon に国内正規在庫が戻っていたため採用（N02 時点からの変化）。7製品に満たないため比較枠に ザ・ノース・フェイス シャトルデイパック 28L／マムート セオン トランスポーター 25／オスプレー アーケインラージデイ を加え計9製品。
+- **上位記事（WebSearch・要約のみ）**: hinata（16選）、YAMA HACK（用途別14選）、my-best、マイナビおすすめナビ、CAMP HACK、GIZMODO など。10〜16モデルを紹介する型が中心で、PC対応インチ・容量・重量・税込価格を1表にし、今買えるモデルに絞った早見は見当たらなかった。
+- **数値の扱い**: PC収納のインチは販売ページ・メーカー公表値に明記があるものだけ（アロー22=15／アロー16=13／シャトル=15／セオン=17.3／アーケイン=16）。マンティス16・26・グランヴィル16は「インチ非公表」、ヒリアド15は「タブレット10インチまで」。価格は12/18の楽天・Amazon税込で、差があるもの（シャトル・セオン）は両方併記。description に価格は入れていない。
+- **内部リンク**: 本文→既存 9記事（arcteryx-backpack・arcteryx-backpack-capacity・arcteryx-mantis-daypack・arcteryx-arro22・outdoor-commute-backpack・mysteryranch-backpack・northface-commute-backpack・osprey-business-backpack・gregory-business-backpack）。
+- **起票**: article-fix-backlog に11行（グランヴィル16 beacle/531-06402 売切×3記事／グランヴィル25 楽天売切＋Amazon 購入ボックスなし×3記事／アクシオス10 beacle/531-10707 売切×2・wild-1/v0623555897774 404×2／outdoor-commute-backpack のアーケイン PC収納 15→16インチ表記）。
+- **効果測定**: 2027-01-08 前後の `campkit-seo-competitor-scan` で、本記事の表示・順位と上の4記事の28日値を比較する。
+
+---
+
 ## 2026-12-18 outdoor-brand-origin-guide 新規（campkit-20261218-N153）
 
 - **2026-12-18 outdoor-brand-origin-guide 新規／狙いKW osprey どこの国／アウトドアブランド どこの国／リュック ブランド どこの国／montane どこの国**。「ブランドの発祥国・創業年（公式サイトの公表値）と、代表モデル1本の容量・重量・サイズ・背面長・税込価格＋購入ボタンの早見」型。各ブランド記事へ内部リンクで送客する質問系の入口。
