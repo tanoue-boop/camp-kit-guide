@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-18 outdoor-brand-origin-guide 新規（campkit-20261218-N153）
+
+- **2026-12-18 outdoor-brand-origin-guide 新規／狙いKW osprey どこの国／アウトドアブランド どこの国／リュック ブランド どこの国／montane どこの国**。「ブランドの発祥国・創業年（公式サイトの公表値）と、代表モデル1本の容量・重量・サイズ・背面長・税込価格＋購入ボタンの早見」型。各ブランド記事へ内部リンクで送客する質問系の入口。
+- **基準（`data-campkit-gsc-page-28d-20261214.tsv`・28日）**: osprey-reputation **11クリック・387表示・7.2位**／osprey-backpack **33クリック・1,665表示・10.2位**／montane-rab-backpack **22クリック・242表示・7.6位**。
+- **GSC 該当クエリ（`data-campkit-gsc-qp-28d-20261214.tsv`）**: オスプレイ リュック どこ の 国 0・30表示・5.3位／osprey リュック どこ の 国 0・16・4.9位／オスプレイ どこの国 0・10・8.7位／osprey どこの国 0・6・6.3位／どこの国 0・1・2.0位・どこの国？ 0・1・5.0位（以上 osprey-reputation）／イスカ どこの国 0・11・7.4位（isuka-backpack）／llbean どこの国 0・8・10.9位（llbean-backpack）／soto どこの国 0・8・5.5位（soto-burner）／outbear どこの国 0・6・8.8位（/ranking）／ジャンスポ どこの国 0・5・7.0位／グレゴリー どこの国 0・4・9.0位（gregory-backpack）／montane どこ の 国 0・2・10.5位（montane-rab-backpack）／パーゴワークス・unigear・vaude・キャンピングムーン・ヴァストランド 各1〜2表示。
+- **カニバリ確認: osprey-reputation・osprey-backpack・montane-rab-backpack**。osprey-reputation は「オスプレーの評判＋どこの国（親会社・代理店まで）」、本記事は「13ブランドの国・創業年を横並び＋代表モデル1本」で、オスプレーの節は要約と osprey-reputation への誘導に留めた。**既存記事の本文は被リンク1文の追加のみ**（osprey-reputation〔「オスプレーはどこの国のブランド？」の節末〕・montane-rab-backpack〔「モンテインはどこの国のブランド？ラブとの違い」の節末〕、updatedAt 不変）。2〜3週後に「オスプレイ リュック どこ の 国」「osprey どこの国」の osprey-reputation の順位が落ちていないか、本記事への表示の分かれ方を観測する。
+- **両モールで条件を満たした代表モデルは13ブランド中11**（オスプレー デイライトプラス 20L／グレゴリー デイパック 26L／ドイター スピードライト 21／ミレー サースフェー NX 30+5 M／カリマー タトラ20／ザ・ノース・フェイス ホットショット 27L／アークテリクス ヒリアド15／ミステリーランチ イン＆アウト25／ラブ ムオン50／マムート リチウム 25／サロモン トレイルブレイザー 20）。モンテイン（国内の両モールで新品がそろわず）と L.L.Bean（日本支社が2027年2月で事業終了・公式オンラインストアは12/23で販売終了）は国・創業年の行のみで購入ボタンなし。アークテリクスはマンティス26が楽天で売切のためヒリアド15。
+- **上位記事（WebSearch・米国リージョン・要約のみ）**: BE-PAL（ブランドの原点・ブランド紹介）、YAMA HACK・CAMP HACK（ブランド一覧）、hinata（タウンユース向けブランド特集）。ブランドの歴史を文章で紹介する型が中心で、国・創業年を表で横並びにし、代表モデルの容量・重量・価格と購入先まで並べた記事は見当たらなかった。
+- **数値の扱い**: 発祥国・創業年は各ブランド公式サイト（会社概要・沿革）の記載のみ。公式で確認できない項目（グレゴリーの創業地など）は書いていない。製造国は「商品ごとに異なる（商品ページの表記を確認）」とだけ書いた。親会社・買収には触れていない。容量・重量・サイズ・背面長は販売ページの公表値（既存ブランド記事と同じ値）、価格は12/18の楽天・Amazon税込。description に価格は入れていない。
+- **内部リンク**: 本文→既存 17記事（osprey-reputation・osprey-backpack・gregory-backpack・deuter-backpack・millet-backpack・karrimor-reputation・karrimor-backpack・northface-backpack・arcteryx-backpack・mysteryranch-backpack・montane-rab-backpack・mammut-backpack・salomon-backpack・llbean-backpack・backpack-20l・backpack-25l・day-hike-backpack）。既存→本記事: osprey-reputation・montane-rab-backpack。
+- **起票**: article-fix-backlog に4行（arcteryx-mantis-daypack#amd-mantis16・arcteryx-backpack-capacity#acap-mantis16＝楽天 news-web/10055569 売切／mysteryranch-model-guide#mrm-district24＝Amazon 9〜10日発送／#mrm-ripruck24＝Amazon 楽天比 -23.9%）。
+- **効果測定**: 2027-01-08 前後の `campkit-seo-competitor-scan` で、「どこの国」系クエリの表示・順位と、osprey-reputation・osprey-backpack・montane-rab-backpack の28日値（上の基準）を比較する。
+
+---
+
 ## 2026-12-18 karrimor-reputation 新規（campkit-20261218-N152）
 
 - **2026-12-18 karrimor-reputation 新規／狙いKW カリマー リュック 評判／karrimor 評判／カリマー イクリプス 33 レビュー／eclipse 20 レビュー**。「販売ページのレビュー件数・平均評価（楽天・Amazon・確認日つき）と、街使い／登山の向き不向き（容量・重量・背面長・税込価格）の早見」型。
