@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-18 car-camp-goods 新規／狙う語 車中泊 グッズ おすすめ／車中泊 必需品／車中泊 冬 グッズ（campkit-20261218-X02）
+
+- **種別: 新規記事**（`car-camp-goods`・category=power）。同主題のまとめ記事は無し（車中泊の既存記事は car-camp-lighting・car-camp-mat・car-shade・car-camp-bed-kit・car-side-tarp・portable-power-vehicle-camp 等の個別テーマのみ）。
+- **根拠**: GSC 28日（12/14版）で「車中泊 ライト おすすめ」表示744・6位、「車中泊 ライト」367・11位、「車中泊 ランタン」157・10位、「車中泊 炊飯器 おすすめ」142・7位など、車中泊の語で合計表示2,691。受け皿が個別記事だけでまとめ記事が無かった。
+- **上位記事（WebSearch「車中泊 グッズ おすすめ」ほか）**: CAMP HACK・グーネット・MOTA・Motor Fan・Carnalism・BE-PAL×2・hinata・CAMP HACK（冬）・Jackery。必需品4点（マット・シェード・ランタン・寝袋）が固定、比較軸は寝袋温度・重量（7本）、マット厚さ・Wh・ルーメン（5本）。**全商品を横断する比較表は0本、容量×消費電力×時間の電力計算は0本、CO中毒を公的出典つきで書くのは1本**。これを本記事の切り口にした（6分野チェックリスト表・横断比較表・冬の一晩の電力計算表・国交省／JAFの出典つき注意）。
+- **title**: 「車中泊グッズおすすめ11選【2026年】必需品チェックリストと冬の寒さ対策」。description は144字・価格なし。
+- **本文**: 結論3行（cm・Wh・W の数字入り）→ QuickPickMdx（Bears Rock MT-108F／DJI Power 500／GENTOS EX-200PB）→ 6分野の必需品チェックリスト表 → 比較表（分野・主な数値・消費電力W・税込価格〔楽天・12/18確認〕・buy 列）→ 寝る／明かり／電源／寒さ対策（一晩の電力計算表 約406Wh）／食事／目隠し → 冬の注意（国交省 長岡国道事務所・JAF 2件）→ FAQ `### 〜？` 5問 → 選定基準と情報源 → まとめ表5行。
+- **商品（11製品・全製品 楽天 hb.afl＋amazonAsin・既存カードをコピー）**: Bears Rock MT-108F／QUICKCAMP QC-CM5／Bears Rock FX-403／GENTOS EX-200PB／Ledlenser ML4 Warm（価格 5,910→5,674円に更新）／DJI Power 500／MORITA TMB-S14KS／タケルくん JPN-JR001／LVYUAN 18L／セイワ IMP417／趣味職人 車カーテン。card-name-check 11枚 flags=OK・在庫あり、Amazon dp 11枚在庫あり。
+- **内部リンク**: 本文→car-camp-mat・inflatable-mat・sleeping-bag-winter-beginner・car-camp-lighting・portable-power-vehicle-camp・portable-power-large・electric-blanket-camp・camp-hot-carpet・camp-rice-cooker・portable-fridge・car-shade。被リンク: car-camp-lighting・camp-rice-cooker・portable-fridge に各1文（updatedAt 不変）。
+- **効果測定**: 2027-01-08 前後に「車中泊 グッズ おすすめ」「車中泊 必需品」「車中泊 冬 グッズ」の順位・表示と、車中泊系クエリ合計表示（基準 2,691）を確認する。
+
+---
+
 ## 2026-12-18 portable-power-disaster 新規／狙う語 ポータブル電源 防災／停電対策 ポータブル電源／防災 ポータブル電源 おすすめ（campkit-20261218-X01）
 
 - **種別: 既存記事のリライト（新規 slug は作らず）**。タスク指定の新規 slug `portable-power-disaster` と同じ主題の `disaster-portable-power`（防災用ポータブル電源おすすめ5選・2026-08-19公開）が既にあったため、手順2に従いリライト扱いとし、slug は `disaster-portable-power` のまま（新 slug を立てるとカニバリになるため）。
