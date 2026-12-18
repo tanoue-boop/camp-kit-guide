@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-18 portable-power-disaster 新規／狙う語 ポータブル電源 防災／停電対策 ポータブル電源／防災 ポータブル電源 おすすめ（campkit-20261218-X01）
+
+- **種別: 既存記事のリライト（新規 slug は作らず）**。タスク指定の新規 slug `portable-power-disaster` と同じ主題の `disaster-portable-power`（防災用ポータブル電源おすすめ5選・2026-08-19公開）が既にあったため、手順2に従いリライト扱いとし、slug は `disaster-portable-power` のまま（新 slug を立てるとカニバリになるため）。
+- **改修前の状態**: 5製品中4枚が壊れていた（card-name-check 12/15: Jackery 1000 New＝リンク先が 1000 New V2 に変わり spec_mismatch／EcoFlow RIVER 3 Max Plus＝spec_mismatch・Amazon 在庫切れ／BLUETTI AC70＝リンク先が AORA 100 mini に改名・model_mismatch／Jackery 240 New＝404）。
+- **上位記事（WebSearch「ポータブル電源 防災」ほか）**: Jackery公式ブログ2本・Anker公式2本・mybest・価格.com特集・ギズモード・BE-PAL・ねとらぼ・価格.comマガジン。比較軸は容量・定格出力が全記事、充電時間・重量・電池種類が6〜7割、UPS・サイクルは一部。**家電別×容量別の使用時間の表／家族の人数×備える日数の表／冬の電気毛布の時間／ソーラーで何日延ばせるかの計算**はどの記事にも無く、これを本記事の切り口にした。
+- **title**: 「防災用ポータブル電源おすすめ5選【2026年版】停電の容量目安」→「防災用ポータブル電源おすすめ10選【2026年】停電対策の容量を人数×日数で選ぶ」。
+- **description**: 価格入りの旧文 →「防災・停電対策のポータブル電源おすすめ10選。家族の人数（1・2・4人）と備える日数（1日・3日）から必要な容量（Wh）を表で逆算し、冷蔵庫・電気毛布・照明・スマホを何時間動かせるかを家電メーカーの公表値で試算…」（価格なし）。updatedAt 2026-12-18、thumbnail・date は不変。
+- **本文**: 冒頭3行の結論（Wh・W・kg の数字入り）→ QuickPickMdx（Jackery 2000 New V2／Anker Solix C1000 Gen 2／DJI Power 500）→ 家電別×容量別（512/1024/1536/2048Wh）の使用時間早見表（パナソニック NR-B18C4・NR-F552XPV・DB-RM4M・HH-CK0825CA の公表値、スマホは Anker 公表値からの逆算）→ 比較表（容量Wh・定格出力W・重量kg・充電方法AC/ソーラー/車・電池の種類・税込価格〔楽天・12/18確認〕・購入 buy 列）→ 10選 → 人数（1/2/4人）×日数（1日/3日）×季節（最低限/冬）の必要容量表 → ソーラーパネルの組み合わせ（入力上限の一覧と1日の充電量の試算）→ FAQ `### 〜？` 5問 → 選定基準と情報源 → まとめ表5行。
+- **商品（10製品・全製品 楽天 hb.afl＋amazonAsin）**: Jackery 2000 New V2／EcoFlow DELTA 3 Max／Dabbsson 2000L／Jackery 1500 New／Anker Solix C1000 Gen 2／EcoFlow DELTA 3 Plus／BLUETTI AORA 100 V2／Anker Solix C800 Plus／DJI Power 1000 V2／DJI Power 500。すべて portable-power-large のカードを機械コピー（rank のみ振り直し）。card-name-check 10枚すべて flags=OK・在庫あり、Amazon dp 10枚すべて在庫あり・型番一致。不採用: Anker Solix C2000 Gen 2（楽天 soldout）、EENOUR P2001PLUS（楽天の通常価格が259,990円でクーポン価格でしか比較できない）。価格を更新: Dabbsson 2000L 89,000→190,000円・DJI Power 1000 V2 59,980→69,850円（楽天の現価格）。
+- **内部リンク**: 本文→portable-power-large・camp-portable-power-beginner・jackery-power-station・anker-power・ecoflow-power・bluetti-power・solar-portable-power・solar-panel-folding・camp-hot-carpet・electric-blanket-camp・disaster-camp-gear。被リンク: camp-portable-power-beginner の電池の節に1文追加（updatedAt 不変）。portable-power-large からは既存リンク2本。
+- **効果測定**: 2027-01-08 前後に「ポータブル電源 防災」「停電対策 ポータブル電源」「防災 ポータブル電源 おすすめ」の順位・表示を確認する。
+
+---
+
 ## 2026-12-18 camp-tent-recommend ハブ新設（campkit-20261218-H04）
 
 - **種別: ハブ強化**（H01〜H03 と同じ背景：表示が週約19,000〜20,000で頭打ち、表示の58%がリュック系に偏り、「テント おすすめ／比較／ランキング」で1ページ目が0本）。ハブは**新規 slug `camp-tent-recommend`**（テントのまとめ候補 `tent-size-beginner-guide` は人数別サイズ目安の記事で「おすすめ・比較」の主題と合わず、`solo-tent-overall`・`family-camp-tent` は人数を絞った子記事のため不採用）。category=tent。
