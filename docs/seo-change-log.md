@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-19 winter-sleeping-bag-ranking 新規（campkit-20261219-N162）
+
+- **2026-12-19 winter-sleeping-bag-ranking 新規／狙いKW 冬用 寝袋 ランキング／シュラフ 冬 快適温度**（副: 冬 寝袋 おすすめ／寝袋 ランキング 2026）。2026-12-18 方針変更（リュック以外の大きな検索語へ広げる）の施策。冬の季節需要に合わせ、「快適温度の帯（-5℃／-10℃／-15℃）×ダウン／化繊×税込価格の早見」型で、ハブ（寝袋全般・比較・おすすめ）と役割を分けた。category=sleeping-bag。
+- **基準（GSC 28日・`data-campkit-gsc-page-28d-20261214.tsv`／`data-campkit-gsc-qp-28d-20261214.tsv`）**: sleeping-bag-recommend **3クリック・1,893表示・25.2位**／sleeping-bag-temperature-guide **55クリック・3,277表示・6.4位**。クエリ: 「寝袋 ランキング 2026」0・406表示・15.1位（recommend）／「寝袋 比較」0・664・40.5位（recommend）／「寝袋 おすすめ」0・206・38.6位（recommend）／「シュラフ 快適温度 冬」0・14・20.6位（temperature-guide）。「冬用 寝袋 ランキング」「冬 寝袋 おすすめ」は qp-28d に行なし（表示0）。
+- **カニバリ確認: sleeping-bag-recommend・sleeping-bag-winter-beginner・nanga-sleeping-bag・sleeping-bag-temperature-guide**。役割分担: recommend＝寝袋全般の比較ハブ／winter-beginner＝初めての冬キャンプ向けの手頃な5選／nanga＝ナンガのモデル同士／temperature-guide＝温度表記の読み方と早見表／本記事＝冬用10モデルの温度帯別ランキング。本文「他の寝袋の記事との違い」で4本それぞれの役割を1文ずつ示した。recommend（選び方の温度の段落末）と temperature-guide（まとめの末尾）に被リンク各1文のみ追加（updatedAt 不変）。効果測定ではこの5記事の上記クエリの配分を見る。
+- **上位記事（WebSearch「冬用 寝袋 ランキング おすすめ 2026」「寝袋 -10℃ おすすめ シュラフ 冬」）**: my-best（冬用寝袋・ダウンシュラフのランキング）・BE-PAL（選び方＋ランキング、最強の冬用シュラフ18選）・マイナビおすすめ・ランク王（初心者・コスパ10選）・ねとらぼ（車中泊の冬用3選）・CAMP HACK。製品数は3〜18、見出しは「選び方（中綿・形・快適温度・収納・重さ）→ランキング」型。温度帯（快適温度）で区切り、メーカーごとに違う温度表記を快適温度にそろえて並べた早見は見当たらなかった。
+- **製品（10・全製品 楽天 hb.afl＋amazonAsin・card-name-vs-sku 10枚 OK）**: -5℃帯＝コールマン マルチレイヤースリーピングバッグ・バンドック BDK-61・イスカ スーパースノートレック1500・ロゴス 丸洗いソフトタッチシュラフ・-4／-10℃帯＝Bears Rock FX-453G・コールマン タスマン L-15・Snugpak ベースキャンプ スリープシステム・ナンガ オーロラテックス 750DX・900DX／-15℃帯＝イスカ ダウンプラス デナリ900。ナンガ 600DX は Amazon が「通常13〜14日以内に発送」で見送り、イスカ ニルギリEX は楽天が各店1〜2点で見送り、Naturehike CW700 は Amazon の出品者が別ブランド名義（windhike）で見送り。帯内の順位は Amazon のレビュー件数順（本文に明記）。
+- **構成**: 結論（3行・数値・両モールで買えた10モデル）→ QuickPick（BDK-61・FX-453G・900DX）→ はじめに → 早見表（温度帯・快適温度・下限/使用可能温度・表記の種類・重量・収納サイズ・中綿・楽天/Amazon 税込12/19・buy 列）と注記（帯の分け方・EN/ISO の有無・価格帯3区分・価格差・在庫）→ -5℃帯4 → -10℃帯5 → -15℃帯1 → ダウンと化繊の選び分け表 → 他の寝袋の記事との違い → FAQ 5問（見出し形式）→ 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **内部リンク**: 本文→既存 8本（sleeping-bag-recommend・sleeping-bag-winter-beginner・nanga-sleeping-bag・sleeping-bag-temperature-guide・isuka-sleeping-bag・sleeping-bag-cover・camp-sleeping-mat・winter-camp-guide）。既存→本記事 2本（sleeping-bag-recommend・sleeping-bag-temperature-guide）。
+- **効果測定**: 2〜3週間後の金曜スキャンで、上記クエリと「冬用 寝袋 ランキング」「冬 寝袋 おすすめ」の表示・順位がどの記事に付くかと、本記事の表示・CTR を確認する。
+
 ## 2026-12-19 trunk-cargo-guide 新規（campkit-20261219-N161）
 
 - **2026-12-19 trunk-cargo-guide 新規／狙いKW トランクカーゴ おすすめ／トランクカーゴ サイズ おすすめ／トランクカーゴ 種類／トランクカーゴ キャスター付き**。2026-12-18 方針変更（リュック以外の大きな検索語へ広げる）の施策。「容量(L)・外寸(cm)・耐荷重(kg)・重量・積み重ね可否・フタ形状・税込価格の早見」型で、収納ボックス全般ではなくトランクカーゴ型のハードボックスに絞った。category=chair-table（gear-storage-box と同じ）。
