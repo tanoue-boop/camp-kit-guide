@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-18 car-camp-portable-power 新規／狙う語 車中泊 ポータブル電源／車中泊 電源 おすすめ／車中泊 電気毛布 ポータブル電源（campkit-20261218-X03）
+
+- **種別: 既存記事のリライト（新規 slug は作らず）**。タスク指定の新規 slug `car-camp-portable-power` と同じ主題の `portable-power-vehicle-camp`（車中泊向けポータブル電源5選・2026-04-24公開）が既にあったため、手順2に従いリライト扱いとし、slug は `portable-power-vehicle-camp` のまま（新 slug はカニバリになり、既存の被リンク約10本も活かせないため。X01 と同じ判断）。
+- **根拠**: GSC で「ポータブル電源 ホットカーペット 何時間」表示48・8位、「ホットカーペット ポタ電」36・8位など、電源×冬の暖房の語に表示がある。
+- **改修前の状態**: 5製品・FAQ なし・比較表に購入列なし。第5位 EcoFlow RIVER 3 は楽天 soldout（backlog pending）、第2位 Jackery 500 New はカード価格が旧値（59,800→現 69,800円）、第4位 KYOCERA DPS1800 は1601.5Wh・23万円台で車中泊の主力から外れていた。
+- **上位記事（WebSearch「車中泊 ポータブル電源 おすすめ」「車中泊 電気毛布 ポータブル電源 何時間」）**: BE-PAL×2・Anker公式マガジン・Jackery公式ブログ×2・ねとらぼ・Jackery 電気毛布記事。比較軸は容量・定格出力が全記事、重量・充電時間・価格は一部。**家電×一晩の必要容量の早見表／電気毛布の枚数×人数の容量表／シガーソケット充電で何時間かかるかの計算／車内の置き場所と温度の注意／FAQ** はどの記事にも無く、これを本記事の切り口にした。
+- **title**: 「車中泊向けポータブル電源5選【2026年版】容量別に選ぶ」→「車中泊のポータブル電源おすすめ10選【2026年】電気毛布を一晩使える容量とシガーソケット充電を比較」。
+- **description**: 製品名入りの旧文 →「車中泊向けポータブル電源のおすすめ10選。電気毛布（40W）を一晩8時間使うと約320Wh、2人なら約640Wh。…容量・定格出力・重量・シガーソケット充電の可否を1つの表で比べます。」（144字・価格なし）。updatedAt 2026-12-18、date・thumbnail は不変。
+- **本文**: 結論3行（Wh・kg・W の数字入り）→ QuickPickMdx（Anker Solix C1000 Gen 2／Jackery 500 New／Jackery 1500 New）→ 家電×容量（288〜2048Wh）の使用時間早見表（MORITA TMB-S14KS 40W・パナソニック DB-RM4M・山善 SUT-102・BougeRV CR Pro 20・クレイモア ULTRA MINI の公表値、スマホは Anker 公表値からの逆算）→ 人数×暖房の必要容量表 → 比較表（容量Wh・定格出力W・重量kg・シガーソケット充電・税込価格〔楽天・12/18確認〕・buy 列）→ 10選 → 車内での置き場所と走行充電（シガー充電 約85Wh/h の計算・走行充電器・固定・夏冬の温度）→ FAQ `### 〜？` 5問 → 選定基準と情報源 → まとめ表5行。
+- **商品（10製品・全製品 楽天 hb.afl＋amazonAsin・既存カードをコピー）**: Anker Solix C1000 Gen 2／EcoFlow DELTA 3 Plus／Jackery 1500 New／BLUETTI AORA 100 V2／DJI Power 1000 V2／Anker Solix C800 Plus／Jackery 500 New／DJI Power 500／BLUETTI AORA 30 V2／EcoFlow DELTA 3 Max。card-name-check 10枚 flags=OK・在庫あり・価格一致、Amazon dp 10枚在庫あり・型番一致（人手 ok）。不採用: Jackery 1000 New（楽天のリンク先が 1000 New V2 に変わり spec_mismatch）、EcoFlow RIVER 3・Anker Solix C300（楽天 soldout）、Jackery 240 New・RIVER 3 Max Plus 旧URL（404）、KYOCERA DPS1800（車中泊には重く高価）。
+- **内部リンク**: 本文→portable-power-large・camp-portable-power-beginner・camp-hot-carpet・electric-blanket-camp・anker-power・ecoflow-power・jackery-power-station・bluetti-power・car-camp-lighting・portable-electric-kettle・camp-rice-cooker・portable-fridge・car-camp-goods。被リンク: car-camp-lighting に1文追加。既存の被リンクのうち掲載数「5選」の3本（car-camp-goods・portable-power-guide・portable-power-large）を「10選」に更新。いずれも updatedAt 不変。
+- **効果測定**: 2027-01-08 前後に「車中泊 ポータブル電源」「車中泊 電源 おすすめ」「車中泊 電気毛布 ポータブル電源」「ポータブル電源 ホットカーペット 何時間」（基準 表示48・8位）の順位・表示を確認する。
+
+---
+
 ## 2026-12-18 car-camp-goods 新規／狙う語 車中泊 グッズ おすすめ／車中泊 必需品／車中泊 冬 グッズ（campkit-20261218-X02）
 
 - **種別: 新規記事**（`car-camp-goods`・category=power）。同主題のまとめ記事は無し（車中泊の既存記事は car-camp-lighting・car-camp-mat・car-shade・car-camp-bed-kit・car-side-tarp・portable-power-vehicle-camp 等の個別テーマのみ）。
