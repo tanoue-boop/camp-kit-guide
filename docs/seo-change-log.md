@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-20 portable-fridge リライト（campkit-20261220-R31）
+
+- **2026-12-20 portable-fridge リライト／狙いKW 車載冷蔵庫 おすすめ・車載冷蔵庫 クーラーボックス どっち／リライト前: クリック0・表示130・平均18.0位（GSC 28日・12/14取得）（カニバリ確認: camp-cooler-box-overall・portable-power-guide）**。最新 tsv（data-campkit-gsc-page-28d-20261214・ページ単位）では クリック3・表示249・平均13.6位。qp-28d-20261214 の主要語: 車載冷蔵庫 おすすめ 45｜0｜18.6／車載冷蔵庫 クーラーボックス どっち 24｜0｜16.9／ポータブル冷蔵庫 おすすめ 13｜0｜32.5／ポータブル冷蔵庫 ブランド 8｜0｜19.8／車載冷蔵庫 ポータブル電源 3｜0｜19.3。
+- **競合（WebSearch 上位）**: ichioshi（27選）・my-best・マイナビおすすめナビ・Moovoo（9選）・360life・autoc-one・hinata・CAMP HACK・ギズモード・レンティオ。比較ブランドはマキタ・EENOUR・PowerArQ・BougeRV・Alpicool系・ICECO・ドメティック・アイリスオーヤマ。見出しは「選び方→ランキング」型が中心で、消費電力（W）を揃えた比較表とポータブル電源での稼働時間を機種ごとに出した記事は無い。
+- **商品**: 5→8製品（全て楽天 hb.afl＋amazonAsin・両モール新品在庫あり・check-card-name-vs-sku flags=OK）。残した: BougeRV CR Pro 20（Amazon ASIN 引継ぎ B0B9GP5LMQ）・LVYUAN 18L（B092VPS6ZN）・Re:Gear 12L ホワイトへ固定（B0D8PTKGM2）・PowerArQ ICEBERG 12L コヨーテタンへ固定（B0FGJQSKCW は12L単品だったため旧カードの「29L/12L 2室」表記を訂正）・EENOUR D18 18L ブラック本体のみ（旧 B0BYSLVM7Z は B0CSSSNSMR へ着地するため後者に）。追加: BougeRV CR Pro 29L（B0B9GLXPYH）・LVYUAN 30L（B092VN8BZR）・マキタ CW004GZ 29L 青（B0C9YHG1BF）。
+- **構成**: 結論3行（モデル数8を明記）→QuickPick（BougeRV 20／Re:Gear 12L／LVYUAN 30L）→H2「車載冷蔵庫とクーラーボックスはどっちがいい？」（用途別の選び分け表＋比較表）→H2「容量・冷却方式・消費電力の早見」（容量帯表・コンプレッサー/ペルチェ・購入列 buy つき10列の比較表）→8製品→H2「ポータブル電源で車載冷蔵庫は何時間動く？」（Wh×0.8÷W と 512/1024/2048Wh の機種別表）→FAQ 見出し形式5問→選定基準と情報源（載せなかったモデルと理由）→他の記事で比べる→まとめ表。
+- **title**: 「車載冷蔵庫おすすめ5選【2026年】クーラーボックスとどっちか比較」→「車載冷蔵庫おすすめ8選【2026年】12〜30Lを消費電力で比較｜クーラーボックスとどっち？」。description は価格なし・モデル数・容量帯・計算式を記載。updatedAt 2026-12-08→2026-12-20。thumbnail 不変。
+- **カニバリ整理**: camp-cooler-box-overall＝電源なしの保冷、portable-power-guide／portable-power-large／portable-power-vehicle-camp＝電源側の容量・出力、本記事＝冷蔵庫側の消費電力と選び分け、と本文で1文ずつ明示。他記事のアンカー文言「おすすめ5選」は rewrite-backlog に起票のみ。
+- **効果測定**: 2〜3週間後に「車載冷蔵庫 おすすめ」18.6位・「車載冷蔵庫 クーラーボックス どっち」16.9位→10位以内（1ページ目）か。
+
+---
+
 ## 2026-12-19 日次PDCA：torch-burner（campkit-20261219-D04）
 
 - **種別: 日次PDCA**（戦略doc「campkit キーワード戦略」優先カテゴリ バーナー・コンロ）。前回は 2026-11-27 の順位押し上げ（campkit-20261127-P09）。title の付け替えは今回で累計2回目＝**次に動かなければ本文の作り直し・統合に切り替える**。
