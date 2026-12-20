@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-20 Amazon クリスマスSale の案内と高単価記事への導線（campkit-20261220-S06）
+
+- **狙い**: Amazon クリスマスSale（2026年12月17日(木)9:00～12月23日(水)23:59・7日間）の期間中、日程を探す検索に camp-gear-sale-timing で答え、流入上位記事の冒頭で「今はセール期間」と伝えて購入ボタンと sale-timing へ送る。sale-timing からは2万円以上のギアを扱う7記事へ送る。割引率・価格は書いていない。カード・QuickPick・比較表の商品行・アフィリリンクは不変更。
+- **日程の出典**（タスク定義で確定した値・本タスクでは外部ページを開いていない）: PHILE WEB（2026-12-17）https://www.phileweb.com/sp/news/hobby/202612/17/8819.html ／ Impress Watch（2026-12-18）https://www.watch.impress.co.jp/docs/news/2166177.html 。Amazon 初売り 2027 は「未発表（前年は1月3日～7日）」とだけ書き、予想日付は書いていない。
+- **camp-gear-sale-timing（updatedAt 2026-12-14→2026-12-20・title 不変）**: description（日程入り・価格なし）、冒頭リード、結論「日程」、新設 H2「Amazon クリスマスSale 2026はいつ？12月17日(木)〜23日(水)」（段落＋7記事のタイトルリンク: portable-power-large／jackery-power-station／winter-camp-tent／camp-table-set／nanga-sleeping-bag／nanga-down-jacket／family-camp-cot）、2026年日程表に行追加、日程の確認元に出典2本、「年末年始・初売り」節の本文と表（クリスマスSale 行を追加・初売り 2027 は未発表（前年は1月3日～7日））、年間表に12月の行を追加、FAQ 1問目を「Amazonのクリスマスセールと初売りはいつですか？」に差し替え（問数は不変）、まとめ表1行目、情報源欄に出典2本。「12月14日時点」の表記を「12月20日時点」に更新。
+- **流入上位記事への1行追加（37記事・各 +2/-0・updatedAt 不変・`_file/_work/S06-1220-xmas.cjs`）**: C07（30記事）＋S04b（7記事）。S07/S08 で元の案内行は撤去済みだったため、判断は次のとおり。
+  - 撤去済みの29記事: S08 直前の版（`ca1f24b~1`）で楽天スーパーSALE行があった位置（＝C07/S04b の挿入位置）に「Amazonのクリスマスセール（2026年12月17日(木)9:00～12月23日(水)23:59）もセール対象になることがあります。 → [キャンプ用品のセール時期と買い時](/posts/camp-gear-sale-timing)」を追加（元の行が持っていた sale-timing へのリンクを補った）。段落が後から書き換わり位置が一意に決まらない記事は、C07 の規則（QuickPick 後／はじめに後）か「セール期間に買うと差が大きい高単価ギア」行の直前に置いた（pup-tent・naturehike-tent・nanga-sleeping-bag＝QuickPick 後、camp-rice-cooker・car-camp-lighting・mountain-camp-lantern＝高単価ギア行の直前、car-side-tarp・portable-power-large＝はじめに末尾、camp-table-set＝結論の直後）。対象: arcteryx-backpack／backcountry-backpack／camp-air-pump／camp-backpack-beginner／camp-backpack-capacity-guide／camp-rice-cooker／camp-table-set／car-camp-lighting／car-side-tarp／deuter-backpack／family-camp-cot／guy-rope-recommend／helinox-chair／inflatable-mat／jackery-power-station／karrimor-backpack／mountain-camp-lantern／mysteryranch-backpack／nanga-down-jacket／nanga-sleeping-bag／naturehike-tent／ogawa-tent／osprey-daily-backpack／portable-power-large／pup-tent／sleeping-bag-temperature-guide／soto-burner／torch-burner／winter-camp-tent
+  - S08 で一般文（「セール時期の目安：大型セールの日程と買い時は…にまとめています。」）に書き換え済みの8記事: その行の直下に同じ1文（リンクなし・直上の行に sale-timing へのリンクがあるため）を追加。一般文は日程を含まず内容が食い違わないので残した。対象: cassette-gas-heater／gregory-backpack／gregory-daypack／iwatani-stove／kids-sleeping-bag／osprey-backpack／portable-electric-kettle／sleeping-bag-recommend
+  - 手順5の7記事（portable-power-large／jackery-power-station／winter-camp-tent／camp-table-set／nanga-sleeping-bag／nanga-down-jacket／family-camp-cot）はすべて上の37記事に含まれるため、重複を避けて1行（sale-timing へのリンク付き）だけにした。置き場所は冒頭の結論の直後（camp-table-set は「結論」節の末尾、結論節の無い6記事は C07/S04b と同じ冒頭の結論ブロック＝QuickPick 後／はじめに末尾）。
+- **対象外**: C07/S04b に含まれない camp-hot-carpet・co-checker・dutch-oven・electric-blanket-camp・stove-fan・winter-camp-guide は変更していない。
+- **撤去予定日：2026-12-24（Amazon クリスマスSale 終了の翌日）。この日に手順4・5で追加した行を外す**（37記事の「Amazonのクリスマスセール（2026年12月17日(木)9:00～12月23日(水)23:59）もセール対象になることがあります。」の段落。あわせて camp-gear-sale-timing のクリスマスSale を「終了」の過去形にし、新設 H2 の7記事リンクは「2万円以上のギア」節へ寄せるか外す）。
+- **効果測定**: 12/17〜12/23 の対象37記事のアフィリエイトクリックと camp-gear-sale-timing への内部遷移、sale-timing から7記事への遷移を見る。
+
+---
+
 ## 2026-12-20 backpack-40l 順位押し上げ（campkit-20261220-P08）
 
 - **種別: 順位押し上げ**（POLICY result-POLICY-20261127-rank-push.md）。**改修前: 表示70・クリック7・平均6.7位（GSC 28日・タスク定義の値）**。qp-28d-20261214 でこのURLに出ていた検索語は1語のみ（「レビュー記事はある？」1｜1｜1.0、残りは匿名化）。qp-28d-20261207 も同じ1語。
