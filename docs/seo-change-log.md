@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-20 楽天大感謝祭の案内と高単価記事への導線（campkit-20261220-S07）
+
+- **狙い**: 楽天大感謝祭（2026年12月19日(土)20:00～12月24日(木)01:59・6日間）の期間中、日程を探す検索に camp-gear-sale-timing で答え、流入上位記事の冒頭で楽天側のセール期間も伝える。sale-timing からは2万円以上のギアを扱う7記事へ送る（S06 のリンク列を共用）。割引率・価格は書いていない。カード・QuickPick・比較表の商品行・アフィリリンクは不変更。
+- **日程の出典**（タスク定義で確定した値・本タスクでは外部ページを開いていない）: アプリオ（2026-12-19）https://appllio.com/rakuten-special-thanks-festival-schedule ／ 楽天市場 特設ページ https://event.rakuten.co.jp/campaign/thanks/ 。楽天の1月のお買い物マラソン・新春セールは「未発表」とだけ書き、予想日付は書いていない。
+- **camp-gear-sale-timing（updatedAt 2026-12-20 のまま・title 不変）**: description（楽天大感謝祭の日程を先頭に・価格なし）、冒頭リード、結論「日程」、S06 の H2 を「Amazon クリスマスSale・楽天大感謝祭 2026はいつ？」に改め楽天大感謝祭の段落を追加（7記事のリンク列はその直後に既存のものを共用＝重複させていない）、2026年日程表に行追加、日程の確認元に出典2本、「年末年始・初売り」節の本文と表（楽天大感謝祭の行・楽天お買い物マラソン（2027年1月）＝未発表の行を追加）、年間表に12月の行追加、月別カレンダー12月に楽天大感謝祭を併記、FAQ 1問目を「年末のAmazon・楽天のセールはいつですか？」に差し替え（問数は不変）、まとめ表1行目、情報源欄に出典2本。
+- **流入上位記事への1行追加（37記事・各 +2/-0・updatedAt 不変・`_file/_work/S07-1220-thanks.cjs`）**: C07（30記事）＋S04b（7記事）。全記事に S06 の「Amazonのクリスマスセール（…）もセール対象になることがあります。」行が1件ずつあったので、そのすぐ下に「楽天大感謝祭（2026年12月19日(土)20:00～12月24日(木)01:59）もセール対象になることがあります。」を追加（リンクなし・直上の S06 行または一般文に sale-timing へのリンクがある）。S08 で一般文に書き換え済みの8記事も、一般文は日程を含まず食い違わないため S06 行の下に置いた。対象: osprey-daily-backpack／camp-backpack-capacity-guide／sleeping-bag-temperature-guide／deuter-backpack／arcteryx-backpack／camp-rice-cooker／gregory-backpack／karrimor-backpack／mysteryranch-backpack／nanga-down-jacket／ogawa-tent／car-camp-lighting／mountain-camp-lantern／family-camp-cot／iwatani-stove／naturehike-tent／backcountry-backpack／gregory-daypack／kids-sleeping-bag／portable-electric-kettle／torch-burner／pup-tent／camp-backpack-beginner／inflatable-mat／nanga-sleeping-bag／guy-rope-recommend／helinox-chair／soto-burner／camp-air-pump／car-side-tarp／portable-power-large／jackery-power-station／sleeping-bag-recommend／winter-camp-tent／cassette-gas-heater／osprey-backpack／camp-table-set
+  - 手順5の7記事（portable-power-large／jackery-power-station／winter-camp-tent／camp-table-set／nanga-sleeping-bag／nanga-down-jacket／family-camp-cot）は上の37記事に含まれるため、重複を避けて1行だけ（冒頭の結論直後の S06 行の下）。7記事とも sale-timing へのリンクが既にあることをスクリプトで確認。
+- **撤去予定日：2026-12-24（楽天大感謝祭 終了日。01:59 終了後）。この日に手順4・5で追加した行を外す**（37記事の「楽天大感謝祭（2026年12月19日(土)20:00～12月24日(木)01:59）もセール対象になることがあります。」の段落。あわせて camp-gear-sale-timing の楽天大感謝祭を「終了」の過去形にする。S06 の撤去と同日）。
+- **効果測定**: 12/19〜12/24 の対象37記事の楽天アフィリエイトクリックと camp-gear-sale-timing への内部遷移を見る。
+
+---
+
 ## 2026-12-20 Amazon クリスマスSale の案内と高単価記事への導線（campkit-20261220-S06）
 
 - **狙い**: Amazon クリスマスSale（2026年12月17日(木)9:00～12月23日(水)23:59・7日間）の期間中、日程を探す検索に camp-gear-sale-timing で答え、流入上位記事の冒頭で「今はセール期間」と伝えて購入ボタンと sale-timing へ送る。sale-timing からは2万円以上のギアを扱う7記事へ送る。割引率・価格は書いていない。カード・QuickPick・比較表の商品行・アフィリリンクは不変更。
