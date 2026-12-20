@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-21 duo-tent リライト（campkit-20261221-R36）
+
+- **2026-12-21 duo-tent リライト／狙いKW 二人用テント おすすめ・ふたりソロキャンプ テント・デュオキャンプ テント 2ルーム／リライト前: クリック1・表示425・平均20.8位（GSC 28日・12/14取得）（カニバリ確認: camp-tent-recommend・tent-size-beginner-guide・solo-tent-overall）**。最新 tsv（data-campkit-gsc-page-28d-20261214・ページ単位。12/14 が最新）では クリック16・表示689・平均16.5位（アンカー付き URL の行は別集計で各0クリック・3〜4表示）。qp-28d-20261214 の主要語: 二人用テント 19｜0｜12.3／ふたりソロキャンプ テント 17｜0｜18.3／二人用 テント 17｜0｜14.2／テント 一人用 二人用 16｜0｜28.1／デュオキャンプ テント 2ルーム 15｜0｜29.0／ソロデュオテント 14｜0｜34.2／ツーリングテント 二人用 12｜0｜23.4／テント デュオ 10｜1｜29.8。タスクの根拠値（クリック1・425表示・20.8位）は qp 行の合計に近く、ページ単位の値とは集計が異なるため両方を記録。
+- **競合（WebSearch 上位）**: BE-PAL（2人用テントおすすめ23選・選び方は広さ/設営/耐水/重さ）・my-best（2人用テント比較ランキング）・ランク王（19選・おしゃれ/コスパ）・hinata（素材・耐水圧の解説）・smartlog・sakidori。デュオ2ルームは BE-PAL・CAMP HACK・マイナビが個別製品（コールマン ルーミーフロント2ルーム・ランドネストドームM 等）を紹介。製品数は4〜23で、見出しは「選び方（サイズ/形状/耐水圧/重さ）→おすすめN選」型が中心。人数×荷物量で床面積（㎡）を示す早見と、ふたりソロ／デュオ／2ルームを分けて選ばせる構成の記事は無い。
+- **商品**: 5→10製品（全て楽天 hb.afl＋amazonAsin・両モール新品在庫あり・check-card-name-vs-sku flags=OK・Amazon dp で購入ボックスと在庫表記を確認）。継続: コールマン ツーリングドーム/ST（B08P5811G7）・ツーリングドーム/LX（B08P589XPT）・DOD ワンタッチテント T2-629-TN（B07QS8DRHK）。追加: Bears Rock ハヤブサテント TS-201H カーキ（B074FVFZCF）・VASTLAND ドームテント デュオ タン（B0D22DSC52）・スノーピーク ランドネストドーム S（B0BXSTCF5T）・DOD ライダーズワンタッチテント T2-275 ブラック（B00W0TQ8GY。楽天 naturum の表記はグレー・JAN 4589946130423 で同一型番）・Naturehike The hills 1LDK（B0CCNFQW8C）・OneTigris RAVEN NEST（B0FRFXL116）・テンマクデザイン サーカスTC DX+（B09ZH9W52Z）。外した: DOD ライダーズバイクインテント T2-466（Amazon 購入ボックスなし）・ネイチャーハイク 超軽量ドーム（楽天が1人用/2人用/3人用を同じページで選ばせる出品＝判定基準 §11-6 追補(b)-5 に該当）。
+- **構成**: 結論3行（床面積㎡・kg・両モールで買えた10モデル）→QuickPick（VASTLAND デュオ／ツーリングドーム/ST／The hills 1LDK）→H2「二人用テントの選び方：ふたりソロ・デュオ・ファミリー寄りの違い」→H2「人数×荷物量の床面積早見と10モデルの比較表」（早見＋buy 列つき11列比較表）→10製品→H2「構造別の選び分け」→Tips（小物3点は継続）→FAQ 見出し形式6問→選定基準と情報源→他の記事で比べる→まとめ表。
+- **title**: 「二人用テントおすすめ5選【2026年】床幅120〜180cmで比較」→「二人用テントおすすめ10選【2026年】ふたりソロ・デュオ・2ルームを床面積と重さで比較」。description は価格なし・モデル数と床面積帯あり。updatedAt 2026-12-18→2026-12-21。slug・thumbnail 不変。
+- **内部リンク**: 本文→camp-tent-recommend（H04）・tent-size-beginner-guide・solo-tent-overall・solo-tent-lightweight・pup-tent・two-room-tent-guide・one-touch-tent・camp-gear-rental・forged-peg・guy-rope-recommend・tent-waterproof-spray。被リンク: H04 の「人数別」節の本記事リンク文言を「5選」→「10選」に更新（商品カード不変更）。coleman-tent・dod-tent・tent-size-beginner-guide の「5選」文言は rewrite-backlog に起票。
+
 ## 2026-12-21 anker-power リライト（campkit-20261221-R35）
 
 - **2026-12-21 anker-power リライト／狙いKW アンカー ポータブル電源 おすすめ／リライト前: 「アンカー ポータブル電源 おすすめ」21表示・0クリック・22.1位、「anket ポータブル電源」15表示・24.0位（GSC 28日・12/14取得）（カニバリ確認: portable-power-large・disaster-portable-power・portable-power-vehicle-camp・portable-power-guide。Anker を軸にした既存記事は本記事のみ）**。最新 tsv（data-campkit-gsc-page-28d-20261214・ページ単位。12/14 が最新）では クリック1・表示208・平均13.9位。qp-28d-20261214 の主要語: アンカー ポータブル電源 おすすめ 21｜0｜22.1／anket ポータブル電源 15｜0｜24.0／アンカー ポータブル電源 9｜0｜14.2／anker ポータブル電源 おすすめ 6｜0｜20.3／ポータブル電源 anker 5｜0｜13.6／アンカー ポータブル電源 口コミ・比較 各4。根拠値と一致。
