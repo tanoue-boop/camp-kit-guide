@@ -4,6 +4,7 @@
 
 ---
 
+- 2026-12-22 mobile-battery-camp 修正（campkit-20261222-R39F）: 実機に関する断り書きを削除
 - 2026-12-22 torch-burner 修正（campkit-20261222-R38F）: 実機に関する断り書きを削除
 - 2026-12-22 camp-air-pump 修正（campkit-20261222-R37F）: 実機に関する断り書きを削除
 
