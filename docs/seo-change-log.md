@@ -4,6 +4,8 @@
 
 ---
 
+- 2026-12-22 camp-air-pump 修正（campkit-20261222-R37F）: 実機に関する断り書きを削除
+
 ## 2026-12-22 mobile-battery-camp リライト（campkit-20261222-R39）
 
 - 2026-12-22 mobile-battery-camp リライト／狙いKW キャンプ モバイルバッテリー おすすめ・防水 モバイルバッテリー アウトドア／リライト前: クリック8・表示306・平均9.1位（GSC 28日・12/21取得。最新tsv＝data-campkit-gsc-page-28d-20261221 も同値：8・306・CTR2.61%・9.1位。12/14取得時は クリック5・285表示・9.5位）（カニバリ確認: portable-power-large・disaster-portable-power）
