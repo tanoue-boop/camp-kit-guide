@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-23 mountain-tent-cheap リライト（campkit-20261223-R40）
+
+- **2026-12-23 mountain-tent-cheap リライト／狙いKW 登山 テント おすすめ・軽量 登山 テント・登山 テント 安い／リライト前: クリック10・表示259・平均13.0位（GSC 28日・12/21取得。最新tsvも同じ 2026-12-21 版で同値。12/14取得は クリック7・表示253・13.8位）（カニバリ確認: solo-tent-lightweight・duo-tent・solo-tent-overall・tent-camping-backpack）**
+- **リライト前の上位流入クエリ（qp-28d 2026-12-21）**: テント 登山 32表示・10.0位／テント 登山 軽量 12・24.7位／登山 テント 10・24.0位／登山テント 軽量 安い 8・9.5位／登山テント おすすめ 7・24.3位／テント 軽量 登山 4・27.3位／軽量山岳テント 4・22.5位（クリックの出た語は無し）。直近の改修は 12/08 P07・12/22 D02（いずれも商品は5製品のまま見出し追加）。今回は商品構成と比較表を作り直し、見出しの型を変えて差別化。
+- **競合（WebSearch「登山 テント おすすめ」「軽量 登山 テント おすすめ」「登山 テント 安い おすすめ」）**: 楽天特集 event.rakuten.co.jp/market/outdoor/article/002/（9選）・my-best 604／1359・CAMP HACK 1383／11910／13979・BE-PAL 346023（9選）／428444（26選）／666711／693299・マイナビ 1443／11349・ねとらぼ 3921218。比較ブランドはモンベル・MSR・NEMO・アライテント・ヘリテイジ・Naturehike・ビッグアグネス。製品数 9〜26。見出しの型は「シングル/ダブルウォール→自立/非自立→重量→定員→おすすめN選」。上位に無い切り口として、重さの帯（1kg未満／1〜1.5kg／1.5kg超）の表、最小重量と総重量を分けた buy 列つき数値比較表、山行スタイル別（日帰り＋テント泊入門／縦走／冬〜春）の選び分け、冬〜春の結露・耐風・底冷えの注意を採用。
+- **商品**: 5製品→7製品（1人用4・2人用3。下限7で公開）。継続 Tenplay ts-d2・TOMOUNT NY TENT 2、新規 Naturehike Cloud up Pro 1人用 ネイビー・Naturehike NH18A095-D・3F UL GEAR Lanshan1 グレー・TENPLAY TS-2DS・Teci 本体オリーブ。外した: OneTigris Hillridge（楽天404）・GEERTOP（楽天は ASIN 転用の出品のみ）・Naturehike クラウドアップ20D（既設置 ASIN B0GRGYYQSS は Cloud up PRO 1人用 20Dグリーン＝別商品で、Amazon に NH18T010-T の新品出品を確認できず。楽天 naturum も qty=1）・MOBI GARDEN LIGHT KNIGHT 1 JPN（楽天 oriental-outdoor で在庫ありだが Amazon /s 2本で出品なし）・BUNDOK ソロドーム1（販売ページに山岳用は避ける旨の注記）・Bears Rock ハヤブサ（約3.2kg）・TOMOUNT Pagonlin（楽天 soldout）。
+- **title**: 「登山テント 安い・軽量おすすめ5選【2026年】耐水圧と重さの目安」→「登山テントおすすめ7選【2026年】安い・軽量な1〜2人用を重さ550g〜で比較」。description は価格なしで書き直し。updatedAt 2026-12-22→2026-12-23。slug・thumbnail 不変。継続カードの id（fieldoor-dome100・onetigris-tetra）は維持。
+- **構成**: 結論3行 → 迷ったらこれ（3製品）→ はじめに → 選び方6ポイント（最小/総重量・収納・耐水圧・フライ構造・自立/非自立・シーズンと定員）→ 重さ別の表 → 7モデル数値比較表（定員・最小重量g・総重量g・収納cm・耐水圧フライ/フロアmm・フライ構造・設営形式・対応シーズン・楽天/Amazon価格・buy）→ 7選 → 用途別の選び分け（表＋3小節）→ Tips → FAQ 見出し形式6問 → 選定基準と情報源 → 他の記事で比べる → まとめ表（3列5行）。
+- **内部リンク（本文→既存）**: camp-tent-recommend（H04）・solo-tent-lightweight・duo-tent・solo-tent-overall・tent-camping-backpack・lightweight-mountain-tent。役割の違いを1文ずつ明示。被リンク: H04・tent-camping-backpack→本記事は既存。リンク表記の「5選」を「7選」に更新（camp-tent-recommend・tent-camping-backpack・mountain-camp-mat・solo-tent-lightweight の4本。リンク文言のみ・商品カード・updatedAt 不変）。
+- **効果測定**: 2〜3週間後に 登山 テント 24.0位／テント 登山 軽量 24.7位／登山テント おすすめ 24.3位 が1ページ目に入るか、テント 登山 10.0位・登山テント 軽量 安い 9.5位 の維持、ページ全体 平均13.0位・クリック10 からの変化を確認。
+
+---
+
 ## 2026-12-22 iwatani-stove 日次PDCA（campkit-20261222-D04）
 
 - **種別: 日次PDCA（既存記事の改善）**。戦略doc「campkit キーワード戦略」の優先カテゴリ11＝バーナー・コンロ。前回は 2026-11-27 P12（順位押し上げ）と 2026-12-08 R13（打ち直し：トーチ比較表の行追加・旧モデルH3・炎調節・注意書き）。
