@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-24 年末セール案内の撤去：Amazon 分（campkit-20261224-S09）
+
+- **種別: 期間限定表現の撤去**（12/20 の S06＝Amazon クリスマスSale・S07＝楽天大感謝祭 の後始末）。Amazon クリスマスSale（2026年12月17日(木)9:00～12月23日(水)23:59）は終了済み。
+- **楽天分は未実施**: 実行時刻が 2026-12-24 01:00 JST で、楽天大感謝祭（〜12月24日(木)01:59）の開催中だったため、タスク定義どおり楽天の案内行（B）と sale-timing の楽天大感謝祭の記載には触れていない（監督が再投入）。
+- **流入上位37記事（A＝Amazon 案内行の撤去・37本／B＝楽天案内行の撤去・0本）**: 「Amazonのクリスマスセール（…）もセール対象になることがあります。」の段落を削除。A 行に付いていた sale-timing への内部リンク（→ キャンプ用品のセール時期と買い時）は、残る B 行の末尾へ移した（29本。残り8本＝cassette-gas-heater・gregory-backpack・gregory-daypack・iwatani-stove・kids-sleeping-bag・osprey-backpack・portable-electric-kettle・sleeping-bag-recommend は A 行にリンクが無かった）。updatedAt は変えていない。
+  - 対象: arcteryx-backpack／backcountry-backpack／camp-air-pump／camp-backpack-beginner／camp-backpack-capacity-guide／camp-rice-cooker／camp-table-set／car-camp-lighting／car-side-tarp／cassette-gas-heater／deuter-backpack／family-camp-cot／gregory-backpack／gregory-daypack／guy-rope-recommend／helinox-chair／inflatable-mat／iwatani-stove／jackery-power-station／karrimor-backpack／kids-sleeping-bag／mountain-camp-lantern／mysteryranch-backpack／nanga-down-jacket／nanga-sleeping-bag／naturehike-tent／ogawa-tent／osprey-backpack／osprey-daily-backpack／portable-electric-kettle／portable-power-large／pup-tent／sleeping-bag-recommend／sleeping-bag-temperature-guide／soto-burner／torch-burner／winter-camp-tent
+- **camp-gear-sale-timing**: Amazon クリスマスSale の日程に「（終了）」を付け、description・リード・結論・日程表（2か所）・年間表・FAQ1問目・まとめ表・確認元の表現を過去形にした（月別カレンダーには元から Amazon クリスマスSale の記載が無い）。H2「Amazon クリスマスSale・楽天大感謝祭 2026はいつ？」→「Amazon クリスマスSale 2026（終了）・楽天大感謝祭 2026」に改め、冒頭1文を終了の記録に。7記事のリンク列は残し、「セール期間に買うかどうかで支払額の差が大きくなる」を「2万円以上のギアはセール時期に価格が動くことがある」に変更。FAQ1問目は「年末のAmazon・楽天のセールと、次のセールはいつですか？」に変え、Amazon 初売り 2027（前年は1月3日～7日）・楽天の1月のお買い物マラソン／新春セールが未発表であることを答える形に（予想日付なし・問数5のまま）。「（12月20日時点）」は「12月24日時点」に更新。title は変更なし。updatedAt 2026-12-20→2026-12-24。割引率・価格は追加していない。
+- **H2 を「…2026（終了）」にしなかった理由**: 楽天大感謝祭がまだ開催中のため、Amazon 側にだけ「（終了）」を付けた。楽天分の撤去時に「…2026（終了）」へまとめる。
+
+---
+
 ## 2026-12-23 forged-peg 日次PDCA（campkit-20261223-D04）
 
 - **種別: 日次PDCA（既存記事の改善）**。戦略doc「campkit キーワード戦略」の優先カテゴリ6＝テント（ペグ・設営用品）。前回は 2026-12-07 P06（title・description・冒頭・不足論点・FAQ・リンク元）。title の付け替えは今回で累計2回目。
