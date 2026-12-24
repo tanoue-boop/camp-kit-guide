@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-24 hiking-backpack-cospa 順位押し上げ検品の作り直し（description の価格削除・campkit-20261224-R45）
+
+- P01（8a604c7）の検品不合格を受け、description から「1万円以下」を外し「楽天とAmazonの両方で新品が買えた手頃な9モデル」に書き換え（142字・価格/円の表記なし。12/19 day-camp-tarp-cheap と同じ方針）。title・本文・カード・比較表・FAQ・affiliateUrl・amazonAsin・thumbnail・updatedAt は不変。
+
+---
+
 ## 2026-12-24 coleman-lantern 日次PDCA（campkit-20261224-D04）
 
 - **種別: 日次PDCA（既存記事の改善）**。戦略doc「campkit キーワード戦略」の優先カテゴリ9＝ランタン。前回の SEO 改修なし（git log -p で title は作成時 13f3360＋変更1回＝1e134de 2026-07-21。今回が累計2回目の付け替え＝以後 title は変えない）。
