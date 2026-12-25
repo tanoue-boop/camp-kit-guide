@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-25 foldable-solar-panel 新規（campkit-20261225-N02）→ 既存 solar-panel-folding のリライトとして実施
+
+- **2026-12-25 foldable-solar-panel 新規／狙う語 ソーラーパネル 折りたたみ おすすめ／ポータブル電源 ソーラーパネル 折りたたみ／キャンプ ソーラーパネル**。
+- **新規ではなくリライトにした理由**: 同主題の既存記事 `solar-panel-folding`（2026-06-08 公開・折りたたみソーラーパネル5選・GSC 表示12・平均8.7位）があり、被リンクも7記事（solar-portable-power・portable-power-guide・anker-power・ecoflow-power・disaster-portable-power・portable-power-large・solar-lantern）から集まっている。別 slug `foldable-solar-panel` を立てると同じ語で食い合うため、タスク手順2の規定どおり既存 slug をリライトした（URL 不変）。
+- **起点（qp-28d 2026-12-21）**: ソーラーパネル 折りたたみ 中古 表示7・7.9位（着地は /posts/ranking＝専用記事に着地していない）／ポータブル電源 ソーラーパネル セット おすすめ 9・30.7位（solar-portable-power）。
+- **競合（WebSearch「ソーラーパネル 折りたたみ おすすめ」ほか）**: BE-PAL（12選・出力別）・jackery.jp ブログ（自社2選）・rentio・my-best・mynavi・360life。比較されるのは Jackery・Anker・EcoFlow・BLUETTI・LACITA などで、軸は出力W・重量・変換効率・防水。**容量Wh×出力Wの充電時間表、端子形状と電源側入力（DC8020／XT60／DC5521／Anderson）の対応表、開放電圧の確認**まで数値で並べた記事は無い → これを切り口にした。
+- **変更**: 5製品→9製品（Jackery SolarSaga 100・Anker Solix PS100 Dual・EcoFlow 160W 軽量両面・PowerArQ Solar 120W 2枚折り・AFERIY AF-S200・LACITA 81W・山善 ELEIN YSP-M100・LVYUAN 100W・BigBlue 60W）。TogoPower 120W は楽天の着地SKUが BALDR ブランドで Amazon（B08NP5L3C8）と価格差+68%のため外した（台帳 #576 の論点）。PowerArQ・LACITA の price を現行に更新（台帳 #344・#345 の解消）。構成: 結論3行（1,000Whを1日で満充電するにはパネル合計約300W・100W級1枚で約14時間・100W級約2.8〜3.5kg／160〜200W級約3.8〜5.6kg）→QuickPick（Jackery・EcoFlow 160W・山善）→出力W別の充電時間早見（目安式 容量÷(W×0.7)・公表値なしと明記）→比較表（定格W・変換効率%・重量kg・展開／収納cm・出力端子・防水等級・対応電源・楽天税込12/25・buy）→9枚のカード→接続（コネクタ対応表・開放電圧・直列/並列と最大入力）→冬・曇り・車内の注意→FAQ見出し形式5問→選定基準と情報源→まとめ表。
+- **title**: 「折りたたみソーラーパネルおすすめ9選【2026年】ポータブル電源用60〜200Wを出力・重量・端子で比較」。description は数値入り・価格なし。updatedAt 2026-10-16→2026-12-25。thumbnail 不変。
+- **内部リンク**: 本文→solar-portable-power・portable-power-guide・jackery-power-station・anker-power・ecoflow-power・solar-lantern・portable-power-vehicle-camp・disaster-portable-power。被リンクは既存（solar-portable-power・portable-power-guide ほか）。リンク文言の「5選」を「9選」に直した（portable-power-guide・disaster-portable-power・portable-power-large の各1か所・updatedAt 不変）。
+- **効果測定**: 2〜3週間後に「ソーラーパネル 折りたたみ」系の着地が /posts/ranking → 本記事に移るか、本記事の平均順位8.7位・表示12が伸びるか。
+
 ## 2026-12-25 portable-power-cooking 新規（campkit-20261225-N01）
 
 - **2026-12-25 portable-power-cooking 新規／狙う語 ポータブル電源 ホットプレート／ポータブル電源 炊飯器／ホットプレート バッテリー**。
