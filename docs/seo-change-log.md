@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-25 portable-power-cooking 新規（campkit-20261225-N01）
+
+- **2026-12-25 portable-power-cooking 新規／狙う語 ポータブル電源 ホットプレート／ポータブル電源 炊飯器／ホットプレート バッテリー**。
+- **起点（qp-28d 2026-12-21）**: ホットプレート バッテリー 表示22・11.3位（着地は /category/power＝専用記事なし）／ポータブル電源 炊飯器 24・23.6位（camp-rice-cooker）／蓄電池 炊飯器 10・19.5位／ポータブルバッテリー 炊飯器 5・22.2位。
+- **競合（WebSearch「ポータブル電源 ホットプレート」「ポータブル電源 炊飯器」）**: 上位はメーカーブログ（jackery.jp 複数・ankerjapan.com）が占め、他は tacklenote（10選）・my-best・jafmate・BE-PAL。メーカー記事は自社製品のみ、比較記事は容量順の羅列で、**家電ごと×容量ごとに「何分・何回」を同じ式で並べた表**が無い。→ この記事の切り口は「家電メーカーの公表値（象印 CK-LA08 1100W・BRUNO BOE021／タイガー CRC-A300 1200W・山善 YGF-W130 1300W・クマザキエイム MC-107 300W）×容量1024／1536／2048Wh」の早見表＋定格1500W以上に絞った8台の比較。
+- **構成**: 結論3行（定格1500W以上・1024Whで約41分／2048Whで約82分・炊飯器とケトルの回数）→QuickPick（AORA 100 V2・Jackery 1500 New・DELTA 3 Max）→計算式→家電別早見表→比較表（容量・定格・瞬間最大・重量・充電方法・電池・楽天税込12/25・buy）→8台のカード→使い方の注意（定格超え・正弦波と周波数・保温・温度）→キャンプ／車中泊／停電の使い分け表→FAQ見出し形式5問→選定基準と情報源→まとめ表。
+- **title**: 「ポータブル電源でホットプレート・炊飯器は使える？容量別の使用時間と定格1500W以上のおすすめ8選【2026年】」。description は数値入り・価格なし。
+- **内部リンク**: 本文→camp-rice-cooker・camp-electric-grill・portable-electric-kettle・portable-power-vehicle-camp・disaster-portable-power・portable-power-guide・anker-power・jackery-power-station・bluetti-power・ecoflow-power。被リンク: portable-power-guide（1000Whクラスの段落末に1文・updatedAt 不変）。camp-rice-cooker は 12/21 R の直後のため被リンク元にしない。
+- **効果測定**: 2〜3週間後に「ホットプレート バッテリー」の着地が /category/power → 本記事に移るか、「ポータブル電源 炊飯器」23.6位・「蓄電池 炊飯器」19.5位が改善するか（camp-rice-cooker との食い合いが出ていないかも確認）。
+
 ## 2026-12-25 camp-cooker-beginner 日次PDCA（campkit-20261225-D03）
 
 - **種別: 日次PDCA（既存記事の改善）**。戦略doc の優先カテゴリ＝バーナー・コンロ（クッカー）。**狙う語**: キャンプ用品 クッカー 選び方。**改修前（qp-28d 2026-12-21）**: 表示9・クリック0・17.2位（ページ計 表示9・クリック0）。
