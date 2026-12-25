@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-25 ヘッド語押し上げ K01：sleeping-bag-recommend（campkit-20261225-K01）
+
+- **種別: ヘッド語押し上げ**（日次PDCA 8〜30位の対象外・個別実施）。**改修前（qp-28d 2026-12-21）**: 寝袋 比較＝表示664・40.5位・クリック0／寝袋 おすすめ＝表示210・38.2位・クリック0。
+- **競合（WebSearch「寝袋 比較」「寝袋 おすすめ」）**: my-best.com/255・bepal.net/archives/738825・rank-king.jp/article/6927・camphack.nap-camp.com/14236・bepal.net/archives/324464・autoc-one.jp/knowhow/5021632。この記事に無かったもの＝**モンベル（ダウンハガー）の掲載**、**コールマン マルチレイヤー（重ねて使う通年モデル）**、**冒頭で季節×温度×ダウン/化繊を数字で答える段落**、**用途別（冬キャンプ・ソロ・ファミリー・子供）の節**（車中泊・防災のみ既存）。比較表の列・ダウン/化繊比較・FAQ は既に揃っていた。
+- **変更**: 冒頭に季節別の快適温度目安（夏10〜15℃／3シーズン0〜5℃／冬は氷点下）と、0℃前後でダウン約1kg・化繊約1.75kgの差を2〜3文で追加。比較表を17→19製品（モンベル ダウンハガー650 #3＝montbell-sleeping-bag のカード、コールマン マルチレイヤー＝coleman-sleeping-bag のカードを affiliateUrl・amazonAsin そのままコピー）、第18・19位のカードと解説、数字で比べる表・季節別表・価格帯別表・まとめ表に反映。H3「用途別：冬キャンプ・車中泊・ソロ・ファミリー・子供」（H4×5）を新設し、winter-sleeping-bag-ranking／sleeping-bag-winter-beginner／winter-camp-guide／car-camp-mat／car-camp-goods／mummy-sleeping-bag／solo-camp-beginners-guide／rectangle-sleeping-bag／family-camp-mat／kids-sleeping-bag へリンク。FAQ は既存6問のまま（5問以上あり、比較・おすすめの質問も含むため据え置き）。体験談なし・価格断定なし。
+- **title**: 「寝袋おすすめ17選【2026年】比較ランキング｜温度・重量で選ぶ」→「寝袋比較・おすすめ19選【2026年】季節×温度×ダウン/化繊で選ぶ」。description も「寝袋（シュラフ）19製品を比較し、おすすめを…」に書き換え（価格なし）。updatedAt 2026-12-18→2026-12-25。
+- **内部リンク（文脈内・1文追加・updatedAt 不変）14記事 → sleeping-bag-recommend**: camp-blanket／camp-electric-heater／camp-gear-initial-cost／camp-gear-where-to-buy／camp-heater-recommend／camp-hot-carpet／car-camp-goods／disaster-camp-gear／electric-blanket-camp／solo-camp-beginners-guide／winter-camp-guide／camp-pillow／family-camp-cot／air-mat。slug に sleeping-bag を含む記事（自身を除く17本）は全て既にリンク済み。本文に寝袋が出るだけのバックパック・レンタル系記事は、寝袋を荷物・貸出品として触れているだけで比較の文脈が無いため対象外にした。
+- **効果測定**: 2〜3週間後に「寝袋 比較」40.5位・「寝袋 おすすめ」38.2位 → 20位以内に入るか。
+
+---
+
 ## 2026-12-25 trailrun-pack 順位押し上げ（campkit-20261225-P08）
 
 - **種別: 順位押し上げ**（POLICY result-POLICY-20261127-rank-push.md）。**改修前: 表示51・クリック4・平均7.2位（GSC 28日・タスク定義の値。page-28d-20261221 でも 51・4・7.2）**。qp-28d-20261221／20261214 にはこのURLの検索語の行が0件（すべて匿名化クエリ）。
