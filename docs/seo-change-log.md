@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-26 inverter-generator 新規／狙う語 インバーター発電機 おすすめ／発電機 キャンプ／発電機 防災（campkit-20261226-N02）
+
+- 狙う語: インバーター発電機 おすすめ／発電機 キャンプ／発電機 防災（qp-28d 2026-12-21 には表示なし。戦略doc B 防災・停電対策の新しい語）
+- 重複確認: content/posts に発電機・generator を主題にした記事は無し（portable-power-guide 等で単語として触れるのみ）→ 新規
+- 上位（マイナビおすすめナビ・my-best・CAMP HACK・Moovoo 等）は燃料別（ガソリン／カセットボンベ）・出力・連続運転時間・静音性の観点で10〜17機種を比較。上位に無い切り口として「家電メーカー公表の消費電力から必要な kVA を引く早見表（ケトル・ホットプレート・電気ストーブ・冷蔵庫×0.9／1.6〜1.8／2.9kVA）」「ポータブル電源との使い分け表（騒音・使える場所・燃料と充電・手入れ・キャンプ場）」「ホンダ（LWA）と工進・京セラ（7m）の騒音表記の違いの説明」を入れた
+- title: 「インバーター発電機おすすめ9選【2026年】キャンプ・防災向けをkVA・連続運転時間・運転音で比較」
+- description: 9機種・定格0.9〜2.9kVA・燃料・連続運転時間・運転音・重量、必要出力・一酸化炭素・ポータブル電源との使い分け（価格は入れていない）
+- 製品: ホンダ EU9i／EU9iGB／EU18i、工進 GV-16i／GV-9ig／GV-29i、EENOUR GS2200iD-B、京セラ EGIN090G、ナカトミ EIVG-900D（全カード 楽天 hb.afl＋amazonAsin・card-name-check flags=OK）
+- 内部リンク: 本文→ portable-power-cooking・camp-electric-heater・portable-power-guide・disaster-portable-power・portable-power-large・jackery-power-station。被リンク: portable-power-guide の FAQ「飛行機やキャンプ場に持ち込める？」末尾に1文（updatedAt 不変）
+
+---
+
 ## 2026-12-26 portable-cooler-aircon リライト（タスク上は car-camp-portable-cooler 新規／campkit-20261226-N01）
 
 - 狙う語: ポータブルクーラー 車中泊／車中泊 クーラー おすすめ／ポータブルエアコン 車中泊（qp-28d 2026-12-21 には表示なし）
