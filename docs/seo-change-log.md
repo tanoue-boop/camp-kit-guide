@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-26 portable-cooler-aircon リライト（タスク上は car-camp-portable-cooler 新規／campkit-20261226-N01）
+
+- 狙う語: ポータブルクーラー 車中泊／車中泊 クーラー おすすめ／ポータブルエアコン 車中泊（qp-28d 2026-12-21 には表示なし）
+- 新規 slug `car-camp-portable-cooler` の指示だったが、同主題の既存記事 `portable-cooler-aircon`（2026-07-31公開「ポータブルクーラーのおすすめ5選…車中泊・猛暑キャンプの冷房対策」）があったため、カニバリを避けて既存記事のリライトとして実施（slug・date・thumbnail は維持、updatedAt 2026-12-26）
+- title: 「ポータブルクーラーのおすすめ5選【2026年版】車中泊・猛暑キャンプの冷房対策」→「車中泊のポータブルクーラー（ポータブルエアコン）おすすめ9選【2026年】消費電力とポータブル電源で動く時間を比較」
+- description: 価格の列挙をやめ、「200W台の小型機なら1,000Whで約4時間・500W台は約1.5時間」の数値と計算式・排熱/結露の注意を入れた（価格なし）
+- 構成: 結論3行（数値入り）→ QuickPick（PowerArQ／EENOUR PA800／EcoFlow WAVE 3セット）→ 電源別の早見（内蔵バッテリー／シガーソケット12V／ポータブル電源AC）＋計算式（容量Wh×0.8÷消費電力W）と1,000/1,500Wh の時間表 → 比較表（冷房能力W・消費電力W・電源方式・バッテリーWh・排熱ダクト・重量kg・運転音dB・楽天税込・buy列）→ 製品9＋ポータブル電源2 → 使い方の注意（排熱・断熱・エンジン停止と一酸化炭素・結露排水・電源の置き場所）→ 冷風扇・車載エアコンとの違い → FAQ 5問（見出し＝質問）→ 選定基準と情報源 → まとめ表
+- 商品: 旧5（アイリス・ナカトミ・EENOUR PA800・THREEUP・QUADS）→ 新9（PowerArQ ポイントクーラー／山善 YBC-C04／サンコー ワイルドクーラー／EENOUR PA800／EcoFlow WAVE 3＋専用バッテリー／BougeRV PC35／ロゴス エレキャン・エアコン-BF／アイリスオーヤマ IPP-2226U-H／ナカトミ MAC-20N）＋ポータブル電源2（Jackery 1500 New・BLUETTI AORA 100 V2 は既存カードからコピー）。上位記事（MOTA・マイナビ・hinata・BE-PAL）に無い切り口として「全機種を同じ式で 1,000/1,500Wh の稼働時間に換算」を採用
+- 内部リンク（本文→既存）: portable-power-vehicle-camp・portable-power-guide・car-shade・car-camp-bed-kit・car-camp-lighting・portable-fridge／被リンク: portable-power-vehicle-camp の FAQ「1泊だけなら小型…」末尾に1文追加（updatedAt 不変）
+- 効果測定: 2〜3週間後に上記3語の表示・順位と、記事全体のクリックを確認
+
 ## 2026-12-26 car-side-tarp 順位押し上げ（campkit-20261226-P08）
 
 - 対象: content/posts/car-side-tarp.mdx（前回 updatedAt: 2026-12-19）
