@@ -262,6 +262,19 @@
 
 ---
 
+## 2026-12-27 car-camp-ff-heater 新規／狙う語 FFヒーター 車中泊 おすすめ／ポータブル FFヒーター／車中泊 暖房 おすすめ（campkit-20261227-N01）
+
+- 狙う語: FFヒーター 車中泊 おすすめ／ポータブル FFヒーター／車中泊 暖房 おすすめ（qp-28d 2026-12-21 には表示なし。戦略doc A 車中泊の冬の語）
+- 重複確認: content/posts の全文検索（FFヒーター・ディーゼルヒーター・ff-heater）で主題にした記事は無し → 新規。camp-electric-heater（電気式）・cassette-gas-heater（カセットガス式）は別主題として相互リンクで役割分担
+- 上位（BE-PAL「車中泊にぴったりの暖房。FFヒーターや電気毛布…」・CAMP HACK「FFヒーターで車中泊を快適に」・ねとらぼ調査隊の比較記事）は据え付けFFの費用（工事込み約30万円）・電気毛布・セラミックヒーターの紹介が中心。上位に無い切り口として「運転時・点火時の消費電力から512/1024Whで何時間動くかの表」「満タン（5L/10L）での運転時間表」「点火時15Aとポータブル電源のシガーソケット出力の上限の関係（AC出力＋付属ACアダプター推奨）」「電気敷毛布・セラミックヒーターとの電力の比較表」を入れた
+- title: 「車中泊のFFヒーターおすすめ4選【2026年】ポータブル型を出力kW・燃費L/h・消費電力Wで比較」
+- description: 4機種・最大出力5〜8kW・燃料消費L/h・運転時/点火時の消費電力W・タンク容量、ポータブル電源での稼働時間、電気式との使い分け、排気と一酸化炭素（価格は入れていない）
+- 製品: BougeRV 一体型FFヒーター DHG103、LVYUAN 8KW AC100V/DC12V/24V対応 ブラック、LVYUAN 8KW 一体式 12V、LVYUAN 5KW 分離型 12V＋関連アイテム FieldNew 一酸化炭素チェッカー FN047A（全カード 楽天 hb.afl＋amazonAsin・card-name-check flags=OK）
+- 内部リンク: 本文→ camp-electric-heater・portable-power-vehicle-camp・co-checker・electric-blanket-camp・car-camp-bed-kit・winter-camp-guide・cassette-gas-heater・car-camp-goods。被リンク: car-camp-goods の寒さ対策の節（電気毛布・ホットカーペットの案内文の末尾）に1文（updatedAt 不変）
+- 効果測定: 2027-01-17 前後に上記3語の表示・順位を確認する
+
+---
+
 ## 2026-12-26 inverter-generator 新規／狙う語 インバーター発電機 おすすめ／発電機 キャンプ／発電機 防災（campkit-20261226-N02）
 
 - 狙う語: インバーター発電機 おすすめ／発電機 キャンプ／発電機 防災（qp-28d 2026-12-21 には表示なし。戦略doc B 防災・停電対策の新しい語）
