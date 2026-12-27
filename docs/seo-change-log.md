@@ -262,6 +262,19 @@
 
 ---
 
+## 2026-12-27 mountain-gps 新規／狙う語 登山 GPS おすすめ／登山用GPS ハンディ／GPS 腕時計 登山（campkit-20261227-N02）
+
+- 狙う語: 登山 GPS おすすめ／登山用GPS ハンディ／GPS 腕時計 登山（qp-28d 2026-12-21 には表示なし。戦略doc C アウトドアのガジェット（GPS／無線））
+- 重複確認: content/posts の全文検索（GPS・gps・スマートウォッチ・inReach・eTrex・GPSMAP・プロトレック）で主題にした記事は無し（backcountry-backpack が持ち物として GPS に触れるのみ）→ 新規
+- 上位（my-best「登山用GPSのおすすめ人気ランキング」・マイナビおすすめナビ「登山用GPS 13選」・BE-PAL「登山におすすめのスマートウォッチ」・hinata「GPS時計のおすすめ18選」・YAMA HACK）はハンディ／腕時計の2分類とランキングが中心。上位に無い切り口として「ハンディGPS・GPS腕時計・衛星通信端末・スマホアプリの4タイプ比較表」「公表モード名を添えた電池持ちの長い順の表」「日帰り／山小屋泊／テント泊／縦走の日数別に必要な電池持ちの表」「技適・衛星通信の契約・地図データの入れ方の注意」を入れた
+- title: 「登山用GPSおすすめ8選【2026年】ハンディGPS・GPS腕時計・衛星通信端末を電池持ち時間で比較」
+- description: 4タイプ・8機種・GPSモードの電池持ち（30〜130時間）・重量・防水等級・地図表示の有無・スマホアプリとの使い分け（価格は入れていない）
+- 製品: ガーミン eTrex Touch／Instinct 3 Dual Power 45mm ブラック／inReach Mini 2 Flame Red、スント VERTICAL 2 ARCTIC GRAY／RACE S GRAVEL GRAY、COROS NOMAD ダークグレー／APEX 4 42mm ブラック／PACE 4 シリコン ブラック（全カード 楽天 hb.afl＋amazonAsin・card-name-check flags=OK）
+- 内部リンク: 本文→ mobile-battery-camp・disaster-radio・petzl-headlight・trekking-pole・mens-hiking-backpack。被リンク: petzl-headlight の選び方の節末（関連記事の案内文の後）に1文（updatedAt 不変）
+- 効果測定: 2027-01-17 前後に上記3語の表示・順位を確認する
+
+---
+
 ## 2026-12-27 car-camp-ff-heater 新規／狙う語 FFヒーター 車中泊 おすすめ／ポータブル FFヒーター／車中泊 暖房 おすすめ（campkit-20261227-N01）
 
 - 狙う語: FFヒーター 車中泊 おすすめ／ポータブル FFヒーター／車中泊 暖房 おすすめ（qp-28d 2026-12-21 には表示なし。戦略doc A 車中泊の冬の語）
