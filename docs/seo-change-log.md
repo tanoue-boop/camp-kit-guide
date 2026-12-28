@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-29 camp-cooker-beginner リライト（campkit-20261229-R58）
+
+- **2026-12-29 camp-cooker-beginner リライト／狙いKW キャンプ クッカー おすすめ・キャンプ用品 クッカー 選び方／変更前: 「キャンプ用品 クッカー 選び方」10表示・17.2位（GSC 28日・12/21取得。内訳 camp-cooker-beginner 9表示・17.2位＋トップページ 1表示・17.0位。最新 tsv 12/28 版では camp-cooker-beginner 8表示・19.1位＋トップ 1表示・17.0位）（カニバリ確認: camp-rice-cooker・camp-kettle-recommend）**
+- **ページ全体（page-28d）**: 12/21 版 クリック0・表示39・平均9.0位／12/28 版 クリック1・表示38・CTR 2.63%・平均9.6位。qp-28d に載る本ページのクエリは「キャンプ用品 クッカー 選び方」のみ（アンカー付き行なし）。カニバリ: 「キャンプ クッカー 炊飯」「ライスクッカー」系は camp-rice-cooker、「キャンプ ケトル クッカー」は camp-kettle-recommend が受けており、本記事とは重ならない（導入で役割を1文ずつ明記）。
+- **前回の改修**: 2026-12-25 D03（冒頭の答え・QuickPick・素材別表・熱源/スタッキング/手順の H3・FAQ 5問）。D03 で足した H3（素材／容量／形状／セット内容／スタッキング／熱源／選び方の手順）と H2「クッカーの選び方」「初心者がよくやるクッカーの失敗と対策」は文言を維持。title は D03 時点で累計2回付け替え済みだったが、本タスクの指示（title を狙いKWと数値に合わせて見直す）に従い3回目の付け替えを行った。
+- **競合（WebSearch「キャンプ クッカー おすすめ」「キャンプ用品 クッカー 選び方」「キャンプ クッカー 初心者」）**: BE-PAL（177040 クッカー8選・68232・374347 鍋6選・457388）・my-best（19493・157）・CAMP HACK（10195・13255）・hinata（799548723037232276）・CARPRIME（17470 19選）・autoc-one（鍋11選）・Honda（調理器具）。比較ブランドはスノーピーク（パーソナルクッカー・チタントレック）・コールマン（パックアウェイ ソロ）・ロゴス（SOLO KIT 900）・ユニフレーム（山クッカー角型3・fan5）・キャプテンスタッグ・SOTO 等で製品数は6〜19。見出しの型は「素材→人数・容量→深型/浅型→収納→N選」。**人数別に容量・重量を並べた早見表と、容量(ml)・重量(g)・収納サイズ(cm)・熱源の公表範囲・楽天/Amazon価格を同じ単位で並べた比較表は上位に無い**ので、そこを切り口にした。
+- **変更内容**: (1) 冒頭に結論3行（SCS-020R 1,150＋800ml・約500g／パックアウェイ 1.7L・約480g／ラグナ Lセット 約2kg、両モールで買えた9製品）。(2) QuickPick に家族枠（ラグナ Lセット）を追加して3枠に（既存2枠＝パックアウェイ・SCS-020R は維持。パックアウェイの楽天リンクはカードと同じ takeda-sports に揃えた）。(3) 素材表に「この記事のモデル」列、H3 容量に人数別（ソロ・デュオ・ファミリー）の容量・重量早見表を追加。(4) H2「9製品の数値比較表」（素材・容量ml・セット内容・重量g・収納cm・熱源の公表範囲・楽天/Amazon税込12/29・buy列。affiliateUrl/amazonAsin はカードと同値）。旧「比較表まとめ」（buy列なし5行）は撤去。(5) 製品 5→9（10前後を目指したが下限7以上の9で公開）。(6) H2「人数別のおすすめ（ソロ・デュオ・ファミリー）」新設。(7) FAQ を見出し形式6問（素材の選び方／ソロとファミリーの容量／何点セットから／IH／焚き火／2026年のおすすめの決め方）。(8) 「選定基準と情報源」「他の記事で比べる」新設、旧「クッカーと一緒に揃えたいアイテム」は他の記事で比べるに統合。
+- **商品**: 残した UH-4121（jism・B0C1BYC2GJ）／SCS-020R（snowpeak-official・B0CQYLGV9S）／コールマン パックアウェイ 2000010530（楽天を supersportsxebio→takeda-sports/0002500005429 に付け替え。xebio は検出器で set_mismatch、takeda は flags=OK・qty=9）／TITAN MANIA 900ml+350ml（**amazonAsin B0DMNLDXWP→B08XM4N6P9**。旧 ASIN は同 dp の変種一覧で 1100ml+350ml だった）。追加 キャプテンスタッグ ラグナ ステンレスクッカーLセット M-5504（naturum 442164・B000AR4TPU＝B07FVVC8TZ の変種一覧から L セットを特定）／SOTO ナビゲータークックシステム SOD-501（enetroom 7259915・B07JHNFFD2）／コールマン パックアウェイ ソロ 2000012957（store-megasports 34299131・B00B1LCS1G）／ロゴス SOLO KIT 900 81280310（naturum 3179528・B08W8YJ2HZ）／エバニュー Ti U.L. Solo set 750 ECA540（naturum 3292861・B09VK4FXSK）。撤去 VASTLAND 4点セット（Amazon B0B8LYQH14 が「通常3～4日以内に発送」で在庫あり表記なし）。不採用: スノーピーク チタントレック900（楽天 qty=1 のみ・Amazon「通常4～5日以内に発送」）、プリムス ライテックトレックケトル&パン P-731722（Amazon ASIN を特定できず。/s 1本目が bm-verify 型で結果不使用・回避せず）、ユニフレーム 山クッカー角型3（廃盤）、fan5DX（廃番・クラッドプラスは価格帯外）。レビュー30件未満（UH-4121・パックアウェイ・TITAN・SOD-501・ソロ・SOLO KIT・ECA540）は評価を省略（§12-5-10 条文5。UH-4121・パックアウェイ・TITAN の旧評価表示も削除）。同一メーカーは2製品まで（キャプテンスタッグ・スノーピーク・コールマン各2→チタントレック撤去後はスノーピーク1）。最高÷最低価格（楽天）は 8,800÷3,795＝約2.3倍。Amazon アクセス: dp 13回（すべて 90秒以上間隔・直前時刻をファイル永続化・ブロック直後は180秒）・/s 1回（bm-verify で不使用）。
+- **title**: 「キャンプ用クッカー初心者おすすめ5選【2026年版】選び方も解説」→「キャンプクッカーおすすめ9選【2026年】選び方は素材と人数別の容量で決める」。description は素材・人数別容量・9製品・比較軸（価格なし）。updatedAt 2026-12-25→2026-12-29。slug・date・thumbnail 不変。
+- **内部リンク**: 本文→ camp-rice-cooker・camp-kettle-recommend・titanium-cooker・camp-burner-beginner・soto-burner・mestin-recommend・solo-camp-beginners-guide・dutch-oven・camp-skillet・iwatani-stove・torch-burner・sierra-cup。被リンク: torch-burner（「料理用バーナーと着火用トーチの違い」の段落末に1文・updatedAt 不変）。camp-rice-cooker・camp-kettle-recommend からは既存リンクあり（追記なし）。調理器具（cookware）のハブ記事（H/X タスク）は未作成のため相互リンクなし。
+- **台帳**: card-name-check の本記事行を9枚に入れ替え（すべて flags=OK）。amazon-asin-check に9枚の人手 ok を記録。article-fix-backlog に titanium-cooker #1 チタントレック900（楽天リンク先 mitsuyoshi が soldout）を out_of_stock で起票。
+- **効果測定**: 2〜3週間後に「キャンプ用品 クッカー 選び方」（12/21: 10表示・17.2位）が10位以内に入るか、「キャンプ クッカー おすすめ」で表示が出始めるか、ページ全体の28日値（12/28: 1クリック・38表示・9.6位）を比較する。
+
+---
+
 ## 2026-12-29 group-camp-tent リライト（campkit-20261229-R57）
 
 - **2026-12-29 group-camp-tent リライト／狙いKW テント 人数・グループキャンプ テント／変更前: 「テント 人数」14表示・23.3位（GSC 28日・12/21取得。group-camp-tent 5表示・42.6位＋tent-size-beginner-guide 9表示・13.0〜11.0位の合算。最新 tsv 12/28 版では group-camp-tent 4表示・46.8位／tent-size-beginner-guide 計22表示・7.0〜12.1位）（カニバリ確認: tent-size-beginner-guide・family-camp-summer-tent）**
