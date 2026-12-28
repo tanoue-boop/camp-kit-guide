@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-28 Amazon 初売り 2027 の案内と高単価記事への導線（campkit-20261228-S11）
+
+- **狙い**: 週次PDCA（12/28）手順6。12/24 に年末セールの案内を撤去して以降、楽天クリックが 12/14〜20 の約38/日 → 12/21〜27 の約24/日に減った。Amazon 初売り 2027（2027年1月3日(日)9:00～1月7日(木)23:59・ポイントアップのエントリーは12月29日(火)0:00から）の発表を受け、S06・S07 と同じ形で sale-timing と流入上位記事に案内を戻し、2万円以上のギア7記事へ送る。割引率・価格は書いていない。カード・QuickPick・比較表・アフィリリンクは不変更。
+- **日程の出典**: Amazon＝PHILE WEB（Yahoo!ニュース転載・2026-12-27）https://news.yahoo.co.jp/articles/814b486d2d49bf310d69d4bce3a772d99bf17926 ／ FUNQ https://www.funq.jp/flick/article/1067272/ （タスク定義の確定値・外部ページは開いていない）。楽天＝WebFetch で楽天市場の公式特集ページ https://event.rakuten.co.jp/newyear/ （「初売り・福袋特集2027」）を確認し、開催期間「2026年12月26日(土)10:00～2027年1月15日(金)09:59」を採用。楽天の1月のお買い物マラソンは未発表のまま。
+- **camp-gear-sale-timing（updatedAt 2026-12-24→2026-12-28・title 不変）**: description（Amazon 初売り日程を先頭に・価格なし）、冒頭リード、結論「日程」、S09/S10 の H2「Amazon クリスマスSale 2026（終了）・楽天大感謝祭 2026（終了）」を新設 H2「Amazon 初売り 2027はいつ？1月3日(日)〜7日(木)」に置き換え（段落の直後に7記事のタイトルリンク: portable-power-large／jackery-power-station／winter-camp-tent／camp-table-set／nanga-sleeping-bag／nanga-down-jacket／family-camp-cot。クリスマスSale・大感謝祭の終了はリンク列の下の1段落に集約）、日程表 H2 を「2026〜2027年のセール日程（12月28日更新）」にして Amazon 初売り 2027・楽天 初売り・福袋特集2027 の行を追加、日程の確認元に出典3本、「年末年始・初売り」節（本文・表：Amazon 初売り 2027＝発表済み、楽天 新春セール行→楽天市場 初売り・福袋特集2027 行）、年間表に 2027年1月の行、FAQ 1問目の回答、まとめ表1行目、情報源欄。
+- **流入上位37記事への1行追加（各 +2/-0・updatedAt 不変・`_file/_work/s11-add-hatsuuri.cjs`＋`s11-add-rakuten.cjs`、いずれも dry-run NG 0 件を確認して適用。位置が一意に決まらない7記事は手で配置）**: S10 で撤去した楽天案内行があった位置（S10 直前 `86ecc935~1` の前後行で HEAD 上の位置を特定）に「Amazonの初売り（2027年1月3日(日)9:00～1月7日(木)23:59）・楽天市場の初売り（2026年12月26日(土)10:00～2027年1月15日(金)09:59）もセール対象になることがあります。→ [キャンプ用品のセール時期と買い時](/posts/camp-gear-sale-timing)」を追加。直前の行が既に sale-timing へリンクしている9記事（arcteryx-backpack・cassette-gas-heater・gregory-backpack・gregory-daypack・iwatani-stove・osprey-backpack・portable-electric-kettle・portable-power-large・sleeping-bag-recommend）と kids-sleeping-bag は、S06 と同じくリンクなしの1文（同一リンクの連続を避ける）。12/24 以降に冒頭が改修された7記事は冒頭の結論ブロックの直後へ（camp-table-set・helinox-chair・sleeping-bag-temperature-guide＝結論の QuickPick の直後、nanga-sleeping-bag・naturehike-tent＝QuickPick の直後、car-side-tarp＝はじめに末尾、kids-sleeping-bag＝「セール時期の目安」行の直後）。
+  - 対象: arcteryx-backpack／backcountry-backpack／camp-air-pump／camp-backpack-beginner／camp-backpack-capacity-guide／camp-rice-cooker／camp-table-set／car-camp-lighting／car-side-tarp／cassette-gas-heater／deuter-backpack／family-camp-cot／gregory-backpack／gregory-daypack／guy-rope-recommend／helinox-chair／inflatable-mat／iwatani-stove／jackery-power-station／karrimor-backpack／kids-sleeping-bag／mountain-camp-lantern／mysteryranch-backpack／nanga-down-jacket／nanga-sleeping-bag／naturehike-tent／ogawa-tent／osprey-backpack／osprey-daily-backpack／portable-electric-kettle／portable-power-large／pup-tent／sleeping-bag-recommend／sleeping-bag-temperature-guide／soto-burner／torch-burner／winter-camp-tent
+  - 2万円以上の7記事はすべて上の37記事に含まれるため、追加は0本（重複させていない）。
+- **撤去予定日：2027-01-08（Amazon 初売り終了の翌日）。この日に手順4で追加した行を外し、camp-gear-sale-timing の初売りの記載を終了済みにする**（37記事の「Amazonの初売り（2027年1月3日(日)9:00～1月7日(木)23:59）・楽天市場の初売り（…）もセール対象になることがあります。」の段落。楽天の初売り・福袋特集は 1/15 09:59 まで続くが、案内行は1行にまとめているので 1/8 に行ごと外す。sale-timing の楽天特集の記載は 1/15 以降に終了済みへ）。
+- **効果測定**: 12/29〜1/7 の対象37記事の楽天・Amazon アフィリエイトクリックと camp-gear-sale-timing への内部遷移、sale-timing から7記事への遷移を 12/21〜27 と比べる。
+
+---
+
 ## 2026-12-28 順位押し上げ：camp-knife-beginner（campkit-20261228-P01）
 
 - **狙い**: 表示が多く平均12.0位の記事を1ページ目へ押し上げてクリックを増やす（POLICY result-POLICY-20261127-rank-push.md の対象。12/08 の P04 に続く2回目の押し上げ）。
