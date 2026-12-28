@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-29 sleeping-bag-comparison 新規（campkit-20261229-N163）
+
+- **2026-12-29 sleeping-bag-comparison 新規／狙いKW 寝袋 比較・寝袋 ランキング・シュラフ 比較（＋寝袋 封筒型 マミー型 違い）／基準: sleeping-bag-recommend の28日値 クリック8・表示2,018・平均24.1位（page-28d-20261228）。qp-28d-20261228 で同ページに付く語: 寝袋 比較 664表示・0クリック・40.5位／寝袋 ランキング 2026 406表示・15.1位／寝袋 ランキング 10表示・40.3位（タスク根拠の 12/21 取得値 664・40.5／406・15.1／9・40.1 とほぼ同じ）。「シュラフ 比較」は qp-28d に行なし（カニバリ確認: sleeping-bag-recommend・winter-sleeping-bag-ranking・sleeping-bag-temperature-guide）**
+- **役割分担**: おすすめの総合＝sleeping-bag-recommend（ハブ・R49。title に「寝袋比較・おすすめランキング15選」を含むため「寝袋 比較」で競合する可能性がある）、冬の序列＝winter-sleeping-bag-ranking（N162）、温度表記の読み方＝sleeping-bag-temperature-guide。本記事は順位を付けず「比べる5軸（形・中綿・快適温度と下限温度・重量・収納サイズ）の解説と軸ごとの早見表」に絞った。本文 H2「おすすめ総合・冬用ランキングの記事との違い」で3記事の役割を1文ずつ明記。2〜3週間後に「寝袋 比較」の表示がどちらのページに付くかを見て、recommend 側の順位が下がる場合は title の「寝袋比較」を外すか検討する（rewrite-backlog 起票はせず、効果測定で判断）。
+- **競合（WebSearch「寝袋 比較 おすすめ 2026」「シュラフ 比較 おすすめ 封筒型 マミー型 違い」）**: my-best（255・589・12577・27574）・BE-PAL（595425 選び方＋ランキング／738825 オールシーズン13選／576739 18選／717821 マミー型11選／396416 封筒型14選）・hinata・CAMP HACK（6673・13649）・ヨドバシ・autoc-one（10選）。比較ブランドはモンベル・ナンガ・イスカ・コールマン中心で製品数は10〜18。見出しの型は「選び方（季節・形・中綿・サイズ）→ランキング」。**形×中綿×快適温度×重量を同じ単位で1表に並べ、温度表記の種類（快適温度／使用可能温度／最低使用温度・規格の有無）を列で分けた早見は上位に見当たらない**ので、そこを切り口にした。
+- **構成**: 結論3行（コールマン パフォーマーIII/C5 快適5℃・約1.4kg／Bears Rock FX-451G 快適域0℃・約1.75kg／ナンガ 450DX 快適0℃・下限-5℃・約920g、両モールで買えた11モデル）→ QuickPick（同3製品）→ はじめに → 比べる5軸の解説（H3×5）→ 11モデルの数値比較表（形状・中綿・快適温度℃・下限/使用可能温度℃・表記の種類・重量g・収納サイズcm・楽天/Amazon税込12/29・buy列）＋規格・価格帯・価格差・在庫の注記 → 軸別の早見表（重さ順・季節別・収納サイズ）→ 封筒型6 → マミー型5 → ダウンと化繊の選び分け表 → 他記事との違い → FAQ 見出し形式5問 → 選定基準と情報源 → 他の記事で比べる → まとめ（3列5行）。
+- **製品（11・全カード楽天 hb.afl＋amazonAsin・card-name-vs-sku 全 OK）**: 封筒型＝イスカ エアドライト140（geak・B08ZVC2YDV）／Naturehike nh21msd09 ブラウン M（naturehike-direct・B08CV9F2XP）／キャプテンスタッグ フェレール1200 M-3475（j-shop・B003AKZ6F6）／コールマン パフォーマーIII/C5（himaraya・B07HRQMV4M）／ロゴス 丸洗いスランバーシュラフ・2（a-price・B079572465）／Bears Rock MX-604 スモーキーネイビー（gorilla55・B0B17P4VG1）。マミー型＝ナンガ オーロラライト450DX GLD/NVY レギュラー（sakaiya・B07W4Z8V2Z）／バンドック BDK-61（jism・B08VW7D8ZB）／Bears Rock FX-451G シルキーブラウン（gorilla55・B098RKVH74）／コールマン タスマン L-15（store-megasports・B00SLO7GIQ）／イスカ デナリ900（jism・B09NJNPP86）。
+- **title**: 「寝袋（シュラフ）比較【2026年】封筒型とマミー型の違い・ダウンと化繊を快適温度・重量で比べる早見表｜11モデル」。description は形・中綿・温度幅（15℃〜-25℃）・重量幅（300g〜3.4kg）・モデル数・ブランド名（価格なし）。category=sleeping-bag、thumbnail はフォールバック /images/outdoor-03.png。
+- **内部リンク**: 本文→ sleeping-bag-recommend・winter-sleeping-bag-ranking・sleeping-bag-temperature-guide・nanga-sleeping-bag・washable-sleeping-bag・mummy-sleeping-bag・rectangle-sleeping-bag・isuka-sleeping-bag・sleeping-bag-cover・camp-sleeping-mat。被リンク: sleeping-bag-recommend（「形×中綿の4タイプで比べる」の段落末に1文）・sleeping-bag-temperature-guide（「他の記事で比べる」に1行）。いずれも updatedAt 不変。
+- **効果測定**: 2〜3週間後に「寝袋 比較」（recommend 側 664表示・40.5位）・「寝袋 ランキング 2026」（406表示・15.1位）・「シュラフ 比較」で本記事に表示が付くか、recommend 側の順位が落ちていないかを比較する。
+
+---
+
 ## 2026-12-29 camp-cooker-beginner リライト（campkit-20261229-R58）
 
 - **2026-12-29 camp-cooker-beginner リライト／狙いKW キャンプ クッカー おすすめ・キャンプ用品 クッカー 選び方／変更前: 「キャンプ用品 クッカー 選び方」10表示・17.2位（GSC 28日・12/21取得。内訳 camp-cooker-beginner 9表示・17.2位＋トップページ 1表示・17.0位。最新 tsv 12/28 版では camp-cooker-beginner 8表示・19.1位＋トップ 1表示・17.0位）（カニバリ確認: camp-rice-cooker・camp-kettle-recommend）**
