@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-28 car-alternator-charger 新規（campkit-20261228-N01）
+
+- **2026-12-28 car-alternator-charger 新規／狙う語 走行充電器 おすすめ／走行充電器 ポータブル電源／車中泊 走行充電**（qp-28d〔2026-12-21〕には表示なし。戦略doc A 車中泊の隣接ジャンル拡大）
+- **title**: 「走行充電器おすすめ8選【2026年】ポータブル電源を車中泊で走行充電｜出力W・1時間の充電量で比較」。description（148字）は出力560〜1,000W・12V/24V・シガー約100Wとの差を入れ、価格・価格帯は入れていない。
+- **上位との差（狙った切り口）**: 上位（POWERBANKS・SOLAPOTA・nebukuro.net・bloomeria ほか、メーカーブログ）はタイプ分類（片方向/双方向/ソーラー統合）と機種紹介が中心。本記事は ①1時間の走行で何Wh・何%たまるか（512/1024/2048Wh）、②計算値とメーカー公表の充電時間の対照表、③シガー・走行充電器・ソーラーの1,000Wh充電時間比較（EcoFlow公表値）、④容量別（256〜2048Wh）の満充電までの走行時間表、⑤要工事（バッテリー直結）と工事不要（シガー）を別表で比較、⑥サブバッテリー用DC-DC充電器（RENOGY）との違い、を入れた。
+- **製品**: EcoFlow Alternator Charger 600・Jackery ドライブチャージャー 600W・BLUETTI Charger 1・EcoFlow Alternator Charger Plus 1000・Dabbsson Charger S・RENOGY RBC40D1U・RBC20D1U・Jackery シガーソケット充電ケーブル（8製品・全カード楽天 hb.afl＋amazonAsin、比較表2つに buy 列、QuickPick 3製品）。
+- **役割分担**: 既存 `portable-power-vehicle-camp` は「車中泊の電源全体（容量の選び方）」、本記事は「走行充電器の製品比較」。既存側の走行充電の節末に1文リンクを追加（本文は削らず updatedAt 不変）。`car-camp-portable-power` は content/posts に存在しないためリンク対象外。
+- **内部リンク**: 本文→ portable-power-vehicle-camp・solar-portable-power・solar-panel-folding・ecoflow-power・jackery-power-station・bluetti-power・portable-fridge・portable-power-large・car-camp-goods。
+
 ## 2026-12-28 Amazon 初売り 2027 の案内と高単価記事への導線（campkit-20261228-S11）
 
 - **狙い**: 週次PDCA（12/28）手順6。12/24 に年末セールの案内を撤去して以降、楽天クリックが 12/14〜20 の約38/日 → 12/21〜27 の約24/日に減った。Amazon 初売り 2027（2027年1月3日(日)9:00～1月7日(木)23:59・ポイントアップのエントリーは12月29日(火)0:00から）の発表を受け、S06・S07 と同じ形で sale-timing と流入上位記事に案内を戻し、2万円以上のギア7記事へ送る。割引率・価格は書いていない。カード・QuickPick・比較表・アフィリリンクは不変更。
