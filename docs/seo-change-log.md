@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-30 portable-power-heating 新規（campkit-20261230-N165）
+
+- 2026-12-30 portable-power-heating 新規／狙いKW ポータブル電源 電気毛布・電気毛布 キャンプ・キャンプ 電気ストーブ／基準: 「電気ストーブ キャンプ」51表示・21.7位、「冬キャンプ 電気ストーブ」19表示・29.1位、「キャンプ 電気ストーブ」12表示・26.3位（GSC 28日・12/21取得。最新tsv＝12/28取得では「電気ストーブ キャンプ」52表示・19.1位、「冬キャンプ 電気ストーブ」22表示・20.4位、「キャンプ 電気ストーブ」9表示・23.2位〔いずれも camp-electric-heater〕。「ポータブル電源 電気毛布」「電気毛布 キャンプ」「ポータブル電源 暖房」は12/21・12/28とも表示なし。参考：「ポータブル電源 ホットカーペット」25表示・9.7位〔camp-hot-carpet〕）（カニバリ確認: camp-electric-heater・camp-hot-carpet・camp-ceramic-heater）
+- **副次KW：** ポータブル電源 暖房／冬キャンプ 電気ストーブ／ポータブル電源 電気毛布 何時間
+- **切り口（上位に無いもの）：** 上位（Jackery・Anker Japan のブログ、BE-PAL、マイベスト、hinata、CAMP HACK）は「電気毛布は50W前後・500Whで約8時間」の概算と電源本体のおすすめが中心で、暖房器具を製品単位で並べた容量別の表は無い。本記事は ①消費電力別（27Wh〜400W）の8時間必要容量表（W×h÷0.85）②9製品×300/500/1000/1500Whの使用時間早見表（メーカー公表の1時間あたり電力量を優先し、8時間以上を「一晩◯」、定格出力300W級で動かない組み合わせを×）③公表の自動オフ（5〜6時間）が一晩使用に与える影響 ④キャンプ・車中泊・停電の使い分け表 を加えた。
+- **役割分担：** 本記事＝電源容量別に「一晩使えるか」（電気毛布中心）。camp-electric-heater＝電気ストーブ10製品の比較、camp-ceramic-heater＝セラミックヒーター10製品（本記事のセラミックは KPH-0611 の1製品のみ）、camp-hot-carpet＝ホットカーペット5製品、electric-blanket-camp＝USB・バッテリー式を含む電気毛布、portable-power-large＝電源本体のハブ。
+- **製品：** 9製品（電気毛布3＝MORITA TMB-S14KS／椙山紡織 NA-013K／コイズミ KDK-75266D、ホットカーペット2＝山善 SUT-102 1畳／アイリスオーヤマ IHC-20-H 2畳、電気ヒーター4＝アイリスオーヤマ ぐるポカ APH-R12B-DT／TOKAIZ TPH-002S／コイズミ KPH-0611/C／山善 DS-D086）。全カード・比較表・QuickPick に楽天 hb.afl と amazonAsin。
+- **内部リンク（本文→既存）：** camp-electric-heater・camp-ceramic-heater・camp-hot-carpet・electric-blanket-camp・camp-heater-recommend（暖房ハブ）・portable-power-large（電源ハブ）・disaster-portable-power・disaster-camp-gear（防災）・car-camp-ff-heater・portable-power-vehicle-camp・winter-camp-guide。被リンク：camp-electric-heater（車中泊・防災の容量の段落）と disaster-portable-power（冬の停電で暖房に使う家電の段落）に1文ずつ（updatedAt 不変）。
+- **効果測定：** 2〜3週間後に「ポータブル電源 電気毛布」「電気毛布 キャンプ」「キャンプ 電気ストーブ」「冬キャンプ 電気ストーブ」の表示・順位と、camp-electric-heater・camp-hot-carpet 側の同クエリの順位（カニバリの有無）を確認する。
+
 ## 2026-12-30 portable-power-rice-cooker 新規（campkit-20261230-N164）
 
 - 2026-12-30 portable-power-rice-cooker 新規／狙いKW ポータブル電源 炊飯器・ポータブル電源 炊飯器 おすすめ／基準: 「ポータブル電源 炊飯器」24表示・23.0位、「ポータブル電源 炊飯器 おすすめ」8表示・12.5位前後（GSC 28日・12/21取得。最新tsv＝12/28取得では「ポータブル電源 炊飯器」33表示・24.5位、「ポータブル電源 炊飯器 おすすめ」9表示・9.2位・1クリック、「ポータブル電源 炊飯」7表示・26.3位、「車中泊 炊飯器 ポータブル電源」3表示・13.0位。いずれも camp-rice-cooker が拾っている）（カニバリ確認: camp-rice-cooker・portable-power-large・portable-power-disaster〔実在 slug は disaster-portable-power〕）
