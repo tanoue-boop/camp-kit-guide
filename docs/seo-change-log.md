@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-30 nanga-sleeping-bag リライト（campkit-20261230-R59）
+
+- **2026-12-30 nanga-sleeping-bag リライト／狙いKW ナンガ ダウンシュラフ・ナンガ ダウン シュラフ／変更前: 記事全体 表示113・平均15.1位、「ナンガ ダウンシュラフ」47表示・10.5位、「ナンガ ダウン シュラフ」8表示・17.3位（GSC 28日・12/21取得）。最新tsv（page-28d-20261228）: ページ全体 クリック12・表示400・平均10.3位／qp-28d-20261228:「ナンガ ダウンシュラフ」29表示・9.9位・1クリック、「ナンガ ダウン シュラフ」5表示・20.0位・1クリック、「ナンガ シュラフ 冬 おすすめ」5表示・9.2位、「ナンガ シュラフ おすすめ」3表示・87.3位（カニバリ確認: sleeping-bag-recommend・winter-sleeping-bag-ranking・sleeping-bag-comparison）**
+- **title**: 「ナンガ ダウンシュラフおすすめ6選｜冬用-10℃まで比較【2026年】」→「ナンガ ダウンシュラフおすすめ11選｜快適温度1℃〜-10℃・重量で比較【2026年】」。**description** を11モデル・快適温度幅・415g（ミニマリズム）入りに更新（価格なし）。updatedAt 2026-12-27→2026-12-30。tags に UDD BAG・オーロラテックス。
+- **商品 6→11（全カード楽天 hb.afl＋amazonAsin）**: 既存6（450DX さかいや・750DX/600DX/900DX ニッチ・800DX スクウェア・オリジナル460）を維持し、UDD BAG 450DX CHA（move/uddbag450・B09Z27TM7R）・UDD BAG 630DX BEG（heimat-berg/nng229030・B09XGZ8HQS）・UDD BAG 810DX BEG N1U8EG14（alpen/7100945082・B09XSKS7Q7）・オーロラテックスライト 600DX グレー NS2443-2A005（himaraya/0000001371498・B0DJBNTYL4）・ミニマリズム 5BELOW L.グレー N12YLR14（a-price/4938101074452・B09V2PHL5H）を追加。check-card-name-vs-sku 14枚 flags=OK、Amazon dp 11件すべて在庫あり（cart）。800DX スクウェアの Amazon 出品者は「インディーズ」（N163 時点の「ホームショッピング」から変化・新品・残り1点）で採用継続。750DX の価格 43,800→47,200（楽天現価）、460 は 36,800→33,500、付属小物2枚の価格を現価へ。
+- **構成**: 冒頭に「結論」3行（数値・11モデル）→ QuickPick（600DX・750DX・UDD BAG 450DX。800DX スクウェアは Amazon 残り1点のため UDD 450DX に差し替え）→ 選び方を5ポイント化（ポイント4「重量と収納サイズ」新設、ポイント5 に UDD を加えたシリーズ表）→ H2「ナンガ シュラフ11モデルの数値比較表」（形状・フィル量g・FP/比率・快適℃・下限℃・温度表記の種類・重量g・収納cm・楽天/Amazon税込12/30・buy列）→ ランキング（第1〜6位の見出しは維持・第7〜11位を追加）→ H2「温度帯別の案内：何度まで使うかで選ぶナンガ シュラフ」（11行表）＋H3「形状別」→ FAQ を見出し形式6問（どのモデル／何度まで／洗濯／オーロラとUDDの違い／別注／2026年のおすすめの決め方）→ H2「選定基準と情報源」（両モールの出品者を列挙）→ H2「他の記事で比べる」→ まとめ（3列5行）。当たっている H2/H3（種類・UDDとオーロラ・別注・サイズ感・一番暖かい・快適と下限・600/750/900DX の向く人・アフターケア）は維持。
+- **内部リンク（本文→既存）**: sleeping-bag-temperature-guide・winter-sleeping-bag-ranking・sleeping-bag-comparison・sleeping-bag-recommend（ハブ）・sleeping-bag-winter-beginner・mummy-sleeping-bag・rectangle-sleeping-bag・isuka-sleeping-bag・montbell-sleeping-bag・sleeping-bag-cover・sleeping-bag-furusato ほか既存分を維持。被リンクは temperature-guide・winter-ranking・comparison・recommend から既存のため追記なし（他記事の本文は不変）。
+- **台帳**: article-fix-backlog の本記事 600DX asin_mismatch（pending・12/26 起票）を done（Amazon 在庫あり・カートありを再確認）。sleeping-bag-furusato#2 の 750DX price_unconfirmed を C で起票。
+- **効果測定**: 2〜3週間後に「ナンガ ダウンシュラフ」「ナンガ ダウン シュラフ」「ナンガ シュラフ おすすめ」「ナンガ シュラフ 冬 おすすめ」「ナンガ UDD オーロラ 違い」の表示・順位と、上記カニバリ3記事のナンガ系クエリの配分を確認する。
+
 ## 2026-12-30 portable-power-heating 新規（campkit-20261230-N165）
 
 - 2026-12-30 portable-power-heating 新規／狙いKW ポータブル電源 電気毛布・電気毛布 キャンプ・キャンプ 電気ストーブ／基準: 「電気ストーブ キャンプ」51表示・21.7位、「冬キャンプ 電気ストーブ」19表示・29.1位、「キャンプ 電気ストーブ」12表示・26.3位（GSC 28日・12/21取得。最新tsv＝12/28取得では「電気ストーブ キャンプ」52表示・19.1位、「冬キャンプ 電気ストーブ」22表示・20.4位、「キャンプ 電気ストーブ」9表示・23.2位〔いずれも camp-electric-heater〕。「ポータブル電源 電気毛布」「電気毛布 キャンプ」「ポータブル電源 暖房」は12/21・12/28とも表示なし。参考：「ポータブル電源 ホットカーペット」25表示・9.7位〔camp-hot-carpet〕）（カニバリ確認: camp-electric-heater・camp-hot-carpet・camp-ceramic-heater）
