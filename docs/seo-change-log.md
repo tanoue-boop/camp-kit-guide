@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-30 portable-power-rice-cooker 新規（campkit-20261230-N164）
+
+- 2026-12-30 portable-power-rice-cooker 新規／狙いKW ポータブル電源 炊飯器・ポータブル電源 炊飯器 おすすめ／基準: 「ポータブル電源 炊飯器」24表示・23.0位、「ポータブル電源 炊飯器 おすすめ」8表示・12.5位前後（GSC 28日・12/21取得。最新tsv＝12/28取得では「ポータブル電源 炊飯器」33表示・24.5位、「ポータブル電源 炊飯器 おすすめ」9表示・9.2位・1クリック、「ポータブル電源 炊飯」7表示・26.3位、「車中泊 炊飯器 ポータブル電源」3表示・13.0位。いずれも camp-rice-cooker が拾っている）（カニバリ確認: camp-rice-cooker・portable-power-large・portable-power-disaster〔実在 slug は disaster-portable-power〕）
+- **副次KW：** ポータブル電源 炊飯器 何合／キャンプ 炊飯器 ポータブル電源
+- **切り口（上位に無いもの）：** 上位（Jackery・Anker Japan のブログ、マイベストのポータブル電源比較、ルーミー、JAF Mate など）はメーカーの解説記事が中心で「1回の炊飯は約100〜200Wh」「定格500W以上」といった概数どまり、合数×容量の表は無い。本記事は ①消費電力200〜500W×炊飯時間30/45/60分の必要Wh早見表（÷0.85）②炊飯器4台の公表値（炊飯時間・NESTOUT の1合約85Wh）から出した合数別の必要Wh表 ③288/512/1024/1536Wh別の炊飯回数表（定格出力が足りない組み合わせは×）④キャンプ・車中泊・防災（3日分）の使い分け表 を加えた。
+- **役割分担：** 本記事＝炊飯器×電源の組み合わせと必要容量の早見（炊飯器カードは4枚に限定）。camp-rice-cooker＝炊飯器9製品の比較、portable-power-large＝電源16台のハブ、disaster-portable-power＝停電対策の容量（人数×日数）、portable-power-cooking＝1,000W超の調理家電と大型電源、car-alternator-charger＝走行充電。
+- **製品：** 10製品（電源6＝BLUETTI AORA 30 V2／Jackery 500 New／DJI Power 1000 V2／EcoFlow DELTA 3 Plus／BLUETTI AORA 100 V2 グレー／Jackery 1500 New、炊飯器4＝PAOCK MRC-15／クマザキエイム MC-107R／エレコム NESTOUT COOKER-1／たけるくん JPN-JR001）。全カード・比較表2つ・QuickPick に楽天 hb.afl と amazonAsin。
+- **内部リンク（本文→既存）：** camp-rice-cooker・portable-power-large・disaster-portable-power・car-alternator-charger・portable-power-vehicle-camp・portable-power-cooking・camp-portable-power-beginner・car-camp-goods（車中泊のハブ）・disaster-camp-gear（防災）。被リンク：camp-rice-cooker（ポータブル電源の容量の節）と disaster-portable-power（停電中の炊飯の段落）に1文ずつ（updatedAt 不変）。
+- **効果測定：** 2〜3週間後に「ポータブル電源 炊飯器」「ポータブル電源 炊飯器 おすすめ」「ポータブル電源 炊飯器 何合」の表示・順位と、camp-rice-cooker 側の同クエリの順位（カニバリの有無）を確認する。
+
 ## 2026-12-29 camp-projector 新規（campkit-20261229-N02）
 
 - **狙う語：** キャンプ プロジェクター おすすめ／プロジェクター アウトドア／車中泊 プロジェクター
