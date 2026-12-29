@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-29 camp-projector 新規（campkit-20261229-N02）
+
+- **狙う語：** キャンプ プロジェクター おすすめ／プロジェクター アウトドア／車中泊 プロジェクター
+- **新規前の状況（qp-28d・2026-12-28）：** 3クエリとも表示なし（サイトにプロジェクターの記事が無かった。隣接ジャンル拡大＝戦略doc C アウトドアのガジェット）。
+- **切り口（上位に無いもの）：** 上位（ヤマダデンキ「キャンプ向けプロジェクターおすすめ27選」・マイベスト・CAMP HACK・BE-PAL・マイナビおすすめナビ）は機種紹介と選び方（ルーメン・バッテリー・防水・配信対応）が中心。本記事は ①ANSIルーメンとISOルーメンの違いと、規格表記の無い格安品を外した選定 ②明るさ別の画面サイズの目安と上映開始の目安（日の入り30分〜1時間後）③ポータブル電源256〜2000Wh別の再生時間の早見表（容量Wh×0.85÷W）と映画1本に必要なWh ④映す面（専用スクリーン・タープ・幕・シーツ）の向き不向き ⑤音・消灯時間・結露・私的視聴の範囲の注意（法令は断定しない）を加えた。
+- **製品：** 7製品（Anker Nebula Capsule 3／Capsule 3 Laser、XGIMI Nova、Yaber T2 Plus GTV、BenQ GV50、Aladdin Poca Laser 専用ポータブルキット、XGIMI 70インチスクリーン）。全カード・比較表・QuickPick に楽天 hb.afl と amazonAsin。
+- **内部リンク（本文→既存）：** portable-power-vehicle-camp・portable-power-large・mobile-battery-camp・car-camp-lighting・car-camp-goods・large-tarp-recommend・hexa-tarp。被リンク：car-camp-goods の電源の節に1文（updatedAt 不変）。
+- **効果測定：** 2〜3週間後に上記3クエリの表示・順位を確認する。
+
 ## 2026-12-29 camp-ceramic-heater 新規（campkit-20261229-N01）
 
 - **狙う語：** セラミックヒーター キャンプ／キャンプ セラミックヒーター おすすめ／冬キャンプ セラミックヒーター
