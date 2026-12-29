@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-29 camp-ceramic-heater 新規（campkit-20261229-N01）
+
+- **狙う語：** セラミックヒーター キャンプ／キャンプ セラミックヒーター おすすめ／冬キャンプ セラミックヒーター
+- **新規前の状況（qp-28d・2026-12-28）：** 「セラミックヒーター キャンプ」11表示・29.5位、「キャンプ セラミックヒーター おすすめ」5表示・17.8位（＋camp-heater-recommend 2表示・21.0位）、「冬キャンプ セラミックヒーター」5表示・25.4位。いずれも camp-electric-heater（電気ストーブ全般）が拾っているだけで専用記事が無かった。
+- **切り口（上位に無いもの）：** 上位（ヤマダデンキ「キャンプ用セラミックヒーター30選」・CAMP HACK・ねとらぼ・BIGLOBE くらしの比較・BE-PAL）は機種紹介と選び方が中心。本記事は ①強/弱の消費電力ごとのポータブル電源500〜2000Wh別使用時間の早見表（容量Wh×0.85÷W）②定格出力別に使える運転 ③電源サイトのアンペア上限（10A/15A）への当てはめ ④強運転の電流A・楽天/Amazon両価格を並べた比較表 ⑤テント内・車内で使う前の注意（取扱説明書に従う・断定しない）を加えた。
+- **製品：** 10機種（パナソニック DS-FB500・DS-FP600／ドウシシャ CHY-062J／コイズミ KPH-0611／山善 DMSF-J063・DMF-S061・HF-L122／スリーアップ CH-T2279／シャープ HX-TS1／アイリスオーヤマ ACH-KD12A）。全カード・比較表・QuickPick に楽天 hb.afl と amazonAsin。
+- **役割分担：** 本記事＝セラミックヒーターの製品比較と電源の目安。camp-electric-heater＝電気暖房の種類（パネル・カーボン・石英管・セラミック）と電源容量、camp-heater-recommend＝暖房全体のハブ。既存2記事のセラミックヒーターの節の末尾に本記事への1文リンクを追加（本文は削らず updatedAt 不変）。
+- **内部リンク（本文→既存）：** camp-electric-heater・camp-heater-recommend・portable-power-large・portable-power-vehicle-camp・camp-hot-carpet・car-camp-ff-heater・electric-blanket-camp・co-checker。
+- **効果測定：** 2〜3週間後に上記3クエリの表示・順位と、camp-electric-heater からの表示の移り方を確認する。
+
 ## 2026-12-29 順位押し上げ：camp-heater-recommend（campkit-20261229-P08）
 
 - **狙い**: 表示が多く平均10.3位の暖房ハブ記事を1ページ目（10位以内）へ押し上げてクリックを増やす（POLICY result-POLICY-20261127-rank-push.md の対象）。
