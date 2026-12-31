@@ -4,6 +4,21 @@
 
 ---
 
+## 2026-12-31 初売りの案内に差し替え＋「セールで狙いたい2万円以上の商品」（campkit-20261231-S01）
+
+- **狙い**: 本人指示（2026-12-25「進めて」）。年末セール（S06 Amazon クリスマスSale・S07 楽天大感謝祭）の案内を、公式発表で確認できた初売り・新春セールの日程に差し替える。高単価記事では冒頭に2万円以上の既存商品を2〜3点置き、1クリックあたりの売上（約10円）を上げる。割引率・セール価格・在庫は書いていない。WebFetch／WebSearch は使っていない（日程はタスク定義の確定値）。
+- **使った日程（確認日 2026-12-31）**: 楽天市場「初売り・福袋特集2027」2026年12月26日(土)10:00～2027年1月15日(金)09:59（https://event.rakuten.co.jp/newyear/ ）／楽天市場「新春ポイントアップ祭」ポイントアップ 2027年1月1日(金)00:00～1月3日(日)23:59・要エントリー（エントリー 2026年12月26日(土)10:00～2027年1月3日(日)23:59。https://event.rakuten.co.jp/newyear/campaign/pointup/ ）／Amazon 初売り 2027年1月3日(日)9:00～1月7日(木)23:59（Amazon のプレスリリース・PR TIMES 配信 2026-12-27 https://resemom.jp/release/prtimes/20261227/244712.html 、特設 https://www.amazon.co.jp/hatsuuri ）。楽天 新春スーパーSALE 2027 は未発表のため載せていない。
+- **年末セール文言（手順3）**: 37記事とも「Amazonのクリスマスセール（…）」「楽天大感謝祭（…）」の段落は 12/24 の S09/S10 で撤去済みで、残っていなかった（何もしていない）。代わりに 12/28 の S11 で入った「Amazonの初売り（…）・楽天市場の初売り（…）もセール対象になることがあります。」行が37記事にあったので、それを新しい案内段落に置き換えた（1記事1ブロック）。
+- **案内段落（41記事・updatedAt 不変・`_file/_work/S01-1231-hatsuuri.cjs`）**: 「楽天の初売り（2026年12月26日(土)10:00～2027年1月15日(金)09:59）、楽天の新春ポイントアップ祭（2027年1月1日(金)～1月3日(日)23:59・要エントリー）、Amazon 初売り（2027年1月3日(日)9:00～1月7日(木)23:59）の期間中は、この記事の商品も対象になることがあります。 → [キャンプ用品のセール時期と買い時](/posts/camp-gear-sale-timing)」。直前の行が既に sale-timing へリンクしている記事（arcteryx-backpack・cassette-gas-heater・gregory-backpack・gregory-daypack・iwatani-stove・kids-sleeping-bag・osprey-backpack・portable-electric-kettle・portable-power-large・sleeping-bag-recommend）はリンクを省いた（S11 と同じ規則・同一リンクの連続回避）。A の37記事は S11 行の位置で置換、B のうち A に無い4記事は冒頭 QuickPick の直後（solar-portable-power・camp-heater-recommend・camp-tent-recommend）／「セール時期の目安」行の直後（camp-hot-carpet）に挿入。portable-power-disaster は content/posts に無いので対象外。
+- **「セールで狙いたい2万円以上の商品」**: 段落の直後に `QuickPickMdx`（title="セールで狙いたい2万円以上の商品"・label「セール候補」）を置き、その記事の既存 ProductCard のうち price≧20000・楽天 hb.afl＋amazonAsin（amazonUrl なし）を満たすカードから最大3点を、affiliateUrl・amazonAsin・officialUrl/officialPixel（Jackery/BLUETTI）をカードからそのままコピーして載せた。冒頭の既存 QuickPick に既に出ている商品は後回し。spec・reason は付けず本文に価格を書いていない（anchor でカードへ飛ぶ）。ProductCard を複製しないので verify-deploy のカード枚数・href 照合は不変。
+  - 3点: portable-power-large／jackery-power-station／solar-portable-power／nanga-sleeping-bag／nanga-down-jacket／camp-heater-recommend／camp-tent-recommend／winter-camp-tent／arcteryx-backpack／backcountry-backpack／camp-backpack-beginner／car-side-tarp／cassette-gas-heater／deuter-backpack／gregory-backpack／gregory-daypack／helinox-chair／karrimor-backpack／mysteryranch-backpack／naturehike-tent／ogawa-tent／osprey-backpack／pup-tent
+  - 2点: camp-rice-cooker
+  - 1点（条件を満たすカードが1枚だけ）: sleeping-bag-recommend／camp-backpack-capacity-guide／family-camp-cot／inflatable-mat／sleeping-bag-temperature-guide
+  - 段落だけ（2万円以上のカードなし）: camp-table-set／camp-hot-carpet／camp-air-pump／car-camp-lighting／guy-rope-recommend／iwatani-stove／kids-sleeping-bag／mountain-camp-lantern／osprey-daily-backpack／portable-electric-kettle／soto-burner／torch-burner
+- **camp-gear-sale-timing（updatedAt 2026-12-28→2026-12-31）**: title「ブラックフライデー キャンプ用品は終了｜次は初売り【2026年】」→「キャンプ用品の初売り2027｜楽天・Amazonの日程と買い時」。description（初売り3本の日程・価格なし）、tags に「初売り」「福袋」、冒頭リード・結論「日程」を初売り3本中心に。H2「Amazon 初売り 2027はいつ？1月3日(日)〜7日(木)」→「楽天・Amazon 初売り 2027はいつ？」（段落を初売り3本に・7記事のリンク列は残す・直後のクリスマスSale/大感謝祭の終了段落は削除）。日程表（12月31日更新）からクリスマスSale・大感謝祭の行を外し新春ポイントアップ祭の行を追加、Amazon 初売り行を確定日程＋プレスリリースに。「年末年始・初売り」節（12月31日時点）の本文と表を同様に更新。年間表にはクリスマスSale・大感謝祭（終了）を残し、2027年1月に楽天 初売り・福袋特集／新春ポイントアップ祭の行を追加。日程の確認元・情報源欄に出典3本と確認日 2026-12-31（旧 PHILE WEB/FUNQ の報道出典と「ポイントアップのエントリーは12月29日から」の記載は外した）。FAQ 1問目の回答・まとめ表1行目を初売り3本に。
+- **撤去予定日：2027-01-15（楽天 初売り・福袋特集 終了日 09:59 以降）。この日に手順4のブロックを外す**（41記事の案内段落と「セールで狙いたい2万円以上の商品」QuickPick。sale-timing の初売りの記載は終了済みへ）。途中で 1/4 以降は新春ポイントアップ祭、1/8 以降は Amazon 初売りが終了するので、その時点で該当部分を外すのが望ましい。
+- **効果測定**: 12/31〜1/15 の対象記事の楽天・Amazon クリック数と1クリックあたり売上を 12/21〜27 と比べる。
+
 ## 2026-12-31 新規：portable-water-filter（campkit-20261231-N02）
 
 - **2026-12-31 portable-water-filter 新規／狙う語 携帯浄水器 おすすめ／携帯浄水器 防災／アウトドア 浄水器**（qp-28d 2026-12-28 には表示なし。戦略doc B 防災）
