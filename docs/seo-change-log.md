@@ -4,6 +4,20 @@
 
 ---
 
+## 2027-01-01 anker-power リライト（campkit-20270101-R64）
+
+- **2027-01-01 anker-power リライト／狙いKW アンカー ポータブル電源 おすすめ・anker ポータブル電源 比較／変更前: 「アンカー ポータブル電源 おすすめ」25表示・23.0位、「anker ポータブル電源 おすすめ」5表示・18.2位、「anker ポータブル電源 比較」3表示・23.7位（GSC 28日・12/28取得。最新tsvも data-campkit-gsc-qp-28d-20261228 で同値）（カニバリ確認: disaster-portable-power・portable-power-large・ecoflow-power）**。page-28d-20261228（ページ全体）: クリック0・表示148・平均14.3位。qp-28d-20261228 の流入語（表示順）: アンカー ポータブル電源 おすすめ 25｜0｜23.0／anket ポータブル電源 6｜0｜21.3／anker ポータブル電源 おすすめ 5｜0｜18.2／アンカー ポータブル電源 比較 4｜0｜21.8／anker ポータブル電源 比較 3｜0｜23.7／アンカー ポータブル電源 3｜0｜12.3／アンカー ポータブル電源 評判 2｜0｜18.5／anker solix c1000 plus 違い 1｜0｜2.0。
+- **競合（WebSearch「アンカー ポータブル電源 おすすめ」「anker ポータブル電源 比較」「anker ポータブル電源 防災」）**: docomo いちおし（Anker 15選・ソーラーセット・口コミと価格）・BE-PAL 626220（アンカー8モデル・ソーラーパネル・拡張バッテリー）・マイナビおすすめナビ 9419（11選・選び方は容量/ポート/波形/重量/安全性）・マイナビ農業（目的別3機種）・my-best・Anker Japan 公式（防災ページ・マガジン）・ねとらぼ（防災向け3機種）。製品数は3〜15、見出しは「選び方→おすすめN選」型。サイクル寿命を独立した列にした数値比較表、AC非搭載（DC）モデルの位置づけ、拡張バッテリーで4096Whにする在宅避難の選択肢、防災（停電）用とキャンプ・車中泊用を分けた選び方の節は上位に少ない。
+- **商品**: 8→10製品（Anker 9モデル＝本体5機種＋セット4、比較枠 EcoFlow DELTA 3 Plus 1。全て楽天 hb.afl＋amazonAsin・check-card-name-vs-sku 10枚 flags=OK・Amazon dp 10件 verdict ok・1/1確認）。継続: C800 Plus（B0CTYBTCH9・Amazon はマケプレ残り1点）・C1000 Gen 2（B0FK9YH385。N164 で起票の楽天売切は qty=573 で在庫復帰を確認）・DELTA 3 Plus（B0DB5WRJWN）・C2000 Gen 2 オフホワイト（B0FR4LJ6ZH）。追加: Solix C200 DC 192Wh（楽天 anker/a1727・B0D5X49K8Y）・C300 DC 288Wh（楽天 d-shop1one/4571411222306・B0D5XCRK6K）・C1000 Gen 2＋PS400 Dual（anker/b1763-7・B0FR4GS4L9）・C2000 Gen 2＋PS100 Dual（anker/b1783-1・B0FR4THBDL）・C2000 Gen 2＋BP2000 4096Wh（anker/b1783-4・B0FR4T64D7）。差し替え: C1000 Gen 2＋PS100 Compact（b1763-1 楽天売切）→＋PS100 Dual（anker/b1761-1・B0FR4GSV8G）。外した: Solix C300（楽天公式・他店とも売切）・Anker 535（売切）・Solix F1200（公式売切・他店は転売系の高値のみ）。見送り: Solix S2000（Amazon 購入ボックスなし）。
+- **構成**: 結論3行（Wh・W・kg・サイクル寿命・両モールで買えた Anker 9モデル）→QuickPick（C1000 Gen 2／**C200 DC**（C300 から差し替え）／C2000 Gen 2）→「向く人・向かない人」（維持）→**新設 H2「Ankerのポータブル電源の選び方（容量・出力・重量・サイクル寿命・ポート）」**（H3×6。容量の計算式、定格出力と DC モデル、重量、サイクル寿命、ポート、**容量表示と使える家電の目安（安全のために）**）→「容量（Wh）帯別の早見とスペック比較」（見出し維持。早見表9行、**数値比較表を11列に再構成＝サイクル寿命（回）列を新設・AC出力口数・充電時間・楽天/Amazon 税込（1/1）・buy**）→「用途別の選び分け（防災・車中泊・キャンプ）」（見出し維持・製品の前へ移動。**H3「防災（停電）用の選び方」「キャンプ・車中泊用の選び方」を新設**）→10選（容量順）→Tips（DC モデルの充電器を追加）→FAQ 見出し形式6問（「楽天とAmazonで価格が違うのは？」→「AC非搭載（DC）モデルでは何ができない？」に差し替え、他5問は数値を更新）→選定基準と情報源→他の記事で比べる→まとめ表。
+- **title**: 付け替えは 12/08 P03・12/21 R35 で累計2回の上限のため文言は変えず、事実の更新のみ（「8選」→「10選」、「288Wh〜2048Wh」→「192Wh〜4096Wh」。C300 の掲載終了で旧の数値が誤りになるため）。description は価格なし・モデル数・容量帯・サイクル寿命・防災/キャンプ車中泊の選び分け（133字）。updatedAt 2026-12-21→2027-01-01。tags に「anker ポータブル電源 比較」を追加。thumbnail・slug 不変。
+- **§12-5-10 条文5**: 楽天レビュー30件未満（C200 DC 27・C300 DC 1・C800 Plus 17・C2000 Gen 2 11・セット3種 0〜6）と、旧ページのレビューを引き継いでいる可能性があるセット（b1761-1 の873件）は rakutenRating／rakutenReviewCount を省略し、本文・badge でも触れない。比較表に rating 列は無い。
+- **内部リンク**: 本文→disaster-portable-power・portable-power-large（電源のハブ H02）・ecoflow-power・portable-power-vehicle-camp・solar-portable-power・**portable-power-heating**・**portable-power-rice-cooker**・**disaster-camp-gear**（防災）・solar-panel-folding・**compact-portable-power**・portable-power-guide・jackery-power-station・**bluetti-power**・camp-rice-cooker・portable-electric-kettle（太字は今回追加）。ハブ portable-power-large からの被リンクは既存（3か所）。その関連リンク節の文言「8選・288WhのC300から」と camp-portable-power-beginner の「5選」は rewrite-backlog に起票のみ。
+- **台帳**: article-fix-backlog の anker-power pending 5行（N164 の C1000 Gen 2 楽天売切・L53 の Amazon 購入ボックスなし4行）を、在庫復帰の確認またはカード削除により done。
+- **効果測定**: 2〜3週間後に「アンカー ポータブル電源 おすすめ」23.0位・「anker ポータブル電源 おすすめ」18.2位・「anker ポータブル電源 比較」23.7位→10位台前半か、ページ単位の表示148・平均14.3位からの変化を見る。
+
+---
+
 ## 2027-01-01 day-camp-tarp-cheap リライト（campkit-20270101-R63）
 
 - **2027-01-01 day-camp-tarp-cheap リライト／狙いKW タープ 安い・デイキャンプ タープ／変更前: 「タープ 安い」47表示・19.3位、「デイキャンプ タープ」10表示・20.4位（GSC 28日・12/28取得。最新tsvも data-campkit-gsc-qp-28d-20261228 で同値）（カニバリ確認: hexa-tarp・car-side-tarp・pup-tent）**。page-28d-20261228（ページ全体）: クリック2・表示116・平均14.9位。qp-28d-20261228 の流入語: タープ 安い 47｜0｜19.3／デイキャンプ タープ 10｜0｜20.4／タープ 激安 9｜0｜12.6／デイ キャンプ タープ 1｜0｜27.0。
