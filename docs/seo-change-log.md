@@ -4,6 +4,20 @@
 
 ---
 
+## 2027-01-03 solar-portable-power リライト（campkit-20270103-R69）
+
+- **2027-01-03 solar-portable-power リライト／狙いKW ポータブル電源 ソーラーパネル セット おすすめ／変更前: 「ポータブル電源 ソーラーパネル セット おすすめ」15表示・26.7位（GSC 28日・12/28取得。最新tsvも 12/28 版で同値）。ページ全体はクリック0・表示96・平均12.2位（page-28d 12/28）（カニバリ確認: solar-panel-folding・disaster-portable-power・portable-power-large・portable-power-vehicle-camp）**
+- **維持した見出し・語（12/28 qp-28d で当たっていたもの）**: 「蓄電池 家庭用 ポータブル ソーラー」10表示・4.9位（H「家庭用蓄電池とソーラー付きポータブル電源の違いは？」は文言維持・選び方の防災／キャンプの節の下へ移動）／「ソーラーパネル 蓄電池 セット おすすめ」6・14.2位／「ポータブル電源 ソーラーパネル付 ランキング」6・19.7位／「ポータブル電源 おすすめ ソーラー」4・13.5位／「ポータブル電源 2000w おすすめ」2・22.5位（H「2000W（定格2000W以上）のソーラーセットはどれ？」文言維持・ポイント2の下へ）。FAQ 6問の見出しも文言維持。
+- **競合（WebSearch「ポータブル電源 ソーラーパネル セット おすすめ」「ポータブル電源 ソーラーパネル」「ソーラーパネル ポータブル電源 おすすめ」）**: my-best 25632（売れ筋ランキング）・rank-king 6645（10選）・360life 43439（MPPT・波形の注意）・dime・ankerjapan（power-solar-set／solarpanel-for-power）・jackery.jp（セット選び方ガイド2本・必要性）・BE-PAL 354885／674479（ソーラーパネル12選）・kakaku。型は「セットのメリット→選び方（同一メーカー・MPPT・入力W）→おすすめN選」。**パネルW×日照時間→Wh の目安表、セット別のコネクタ規格（DC8020/XT60/MC4/USB-C）と入力電圧・電流の確認表、防災用／キャンプ用の選び分け表を数値で並べた記事は無かった**ので、そこを今回の切り口にした。
+- **変更内容**: (1) 結論3行を更新（パネル100W/200W×日照5時間の発電量の目安と、両モールで買えた9セット・2027-01-03確認）。QuickPick（1000 New V2+100W／2000 New V2+200W／DELTA 3 Plus+160W）は据え置き。(2) S01 の初売り段落は独立段落のまま維持。直後の「セールで狙いたい2万円以上の商品」QuickPick は、撤去した2セット（Anker・BLUETTI AORA 100 V2）を Jackery 1000 New V2+200W・Jackery 1500 New+100W に差し替え（全ボタン楽天hb.afl＋Amazon）。(3) 導入の役割分担を箇条書き4行（portable-power-large／disaster-portable-power／portable-power-vehicle-camp／solar-panel-folding）に。(4) 選び方を「容量・パネル出力・接続規格の順に決める」に再構成し、H4「電源とパネルの接続：入力電圧・電流とコネクタ規格」（DC8020・XT60(i)・MC4・USB-C の表）、H3「ポイント6：防災用とキャンプ用の選び分け」（比較表＋候補）を新設。(5) H2「ソーラーパネル単体の選び方：出力・変換効率・サイズ・コネクタ・防水」を新設。(6) 比較表を12列（容量Wh・定格W・ソーラー入力上限W・付属パネルW・容量÷パネル・満充電の目安・重量kg・サイズcm・楽天/Amazon税込1/3・buy）に。(7) H3「パネル何W×日照何時間で何Wh充電できるか」（45〜400W×日照3/4/5時間・発電70%の試算、断定しない注記つき）を新設し、セット別の満充電試算表を9セットに更新。(8) 製品入れ替え2件: Anker Solix C1000 Gen 2+PS100 Compact（楽天 soldout）→ Jackery 1000 New V2+200W（楽天 60-0820-jpb1d1 qty=20・Amazon B0DG55DWBP 在庫あり）、BLUETTI AORA 100 V2 グレー+130W（Amazon お届け 2/2〜3）→ EcoFlow RIVER 3+45W（楽天 river-3-45w qty=455・Amazon B0HNJT4GZ1 1/7お届け）。順位を並べ替え（新 #4 sp-jackery-1000-200・#9 sp-ecoflow-river3）。(9) 価格・レビューを 1/3 確認値に更新（DELTA 3 Plus 476件・DELTA 3 Classic 960件）。DELTA 3 Classic のソーラー入力を取扱説明書の公表値 500W に（旧「非公表」）。
+- **見送った候補**: Anker C1000 Gen 2+PS100 Dual（B0FR4GSV8G）・+PS400 Dual（B0FR4GS4L9）＝Amazon「通常4～5日以内に発送」、BLUETTI AORA 100 V2+220W（B0GCR66CD9）＝1/21〜22お届け、EcoFlow DELTA 3 Max+220W（B0FPCYXXT4）＝1/29、DELTA 3 Classic+220W（B0FRHLK1KH）＝1/27、DJI Power 1000 V2+200Wコンボ（楽天 setdji0000193 qty=15）＝Amazon で同構成のセットが見つからず。
+- **title**: 累計4回付け替え済み（7/21・12/20・12/22・12/25）のため変更なし（「9選」に製品数を合わせた）。description を数値中心に書き換え（138字・価格なし）。tags に「ポータブル電源 ソーラーパネル セット おすすめ」「ソーラーパネル 蓄電池 セット」を追加。updatedAt 2026-12-25→2027-01-03。slug・thumbnail 不変。
+- **内部リンク（本文→既存）**: portable-power-large（電源のまとめ H02）・disaster-portable-power（X01）・portable-power-vehicle-camp・solar-panel-folding・portable-power-guide（新規）・jackery-power-station・ecoflow-power・anker-power・bluetti-power・compact-portable-power・camp-gear-sale-timing。タスク定義の portable-power-disaster は content/posts に実在しないため、同主題の disaster-portable-power で代替。
+- **台帳**: card-name-check は9枚とも flags=OK（旧 rank の行6件を除去）。amazon-asin-check に9枚の人手 ok（--judge）と seller=official を記録。article-fix-backlog に ecoflow-power#5（DELTA 3 Max+220W・Amazon 1/29お届け）を out_of_stock で起票。
+- **効果測定**: 2〜3週間後に「ポータブル電源 ソーラーパネル セット おすすめ」26.7位・「ソーラーパネル 蓄電池 セット おすすめ」14.2位が上がるか、「蓄電池 家庭用 ポータブル ソーラー」4.9位を維持できるか、ページ全体のクリック0→発生するか。
+
+---
+
 ## 2027-01-02 新規：portable-washing-machine（campkit-20270102-N02）
 
 - **2027-01-02 portable-washing-machine 新規／狙う語 ポータブル洗濯機 おすすめ／ポータブル洗濯機 車中泊／ポータブル洗濯機 防災**（qp-28d 2026-12-28 には表示なし。戦略doc A 車中泊・B 防災。ポータブル電源への導線）
