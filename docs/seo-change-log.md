@@ -4,6 +4,16 @@
 
 ---
 
+## 2027-01-02 新規：portable-washing-machine（campkit-20270102-N02）
+
+- **2027-01-02 portable-washing-machine 新規／狙う語 ポータブル洗濯機 おすすめ／ポータブル洗濯機 車中泊／ポータブル洗濯機 防災**（qp-28d 2026-12-28 には表示なし。戦略doc A 車中泊・B 防災。ポータブル電源への導線）
+- **狙い**: 上位（BIGLOBEくらし「ポータブル洗濯機のおすすめ人気ランキング」・ねとらぼの比較記事群・360LiFE）は折りたたみ型・バケツ型・二槽式・手動式の違いと Amazon 売れ筋を並べる型。「ポータブル電源 洗濯機」の上位（Jackery・Anker のブログ）は家庭用の縦型・ドラム式が対象で、小型洗濯機の消費電力から回数を見積もる記事は無かった。消費電力W×運転時間からの電力量（Wh）と 500Wh/1000Wh の回数目安、1回の水量L（すすぎ込みで約2倍）、洗濯容量kgと服の枚数、脱水の有無、排水方法（ホース/傾け）、キャンプ場・RVパーク・道の駅の排水マナー、断水時の使い方で差別化。
+- **構成**: 結論3行（ダイヤ 058147 10W・約0.3kg・約2kg・折りたたみ9cm／ベルソス VS-H015 電源不要・約2kg／ダイヤ E103 3kg・160W）→ QuickPick 3製品 → 車中泊・キャンプ・防災で使う条件（電源・水・排水・置き場所）→ 比較表（方式・洗濯容量kg・脱水容量kg・消費電力W・1回の水量L・本体サイズcm・重量kg・電源・楽天/Amazon税込・buy）→ ポータブル電源で何回洗えるか（目安表）→ 用途別の選び方 → 製品別10製品 → 排水マナーと使える場所 → FAQ5問（見出し形式）→ 選定基準と情報源 → まとめ表。
+- **title**: ポータブル洗濯機おすすめ10選【2027年】車中泊・キャンプ・防災に｜消費電力10〜240W・ポータブル電源で何回洗えるかで比較（description 価格なし）。category=power（portable-shower に合わせた）。
+- **内部リンク**: 本文→ water-jug・portable-power-vehicle-camp・disaster-portable-power・car-camp-goods・disaster-camp-gear・portable-water-filter・portable-shower（タスク指定の portable-power-disaster・car-camp-portable-power は実在しないため、同主題の disaster-portable-power・portable-power-vehicle-camp に張った）。被リンク: portable-shower の用途別「防災」の段落末に1文追加（updatedAt 不変）。
+
+---
+
 ## 2027-01-02 新規：heated-vest（campkit-20270102-N01）
 
 - **2027-01-02 heated-vest 新規／狙う語 電熱ベスト おすすめ／電熱ベスト キャンプ／電熱ベスト アウトドア**（qp-28d 2026-12-28 には表示なし。戦略doc C アウトドアのガジェット＋冬の需要）
