@@ -4,6 +4,20 @@
 
 ---
 
+## 2027-01-02 日次PDCA：family-camp-summer-tent（campkit-20270102-D01）
+
+- **種別: 日次PDCA（既存記事の改善）**。戦略doc「campkit キーワード戦略」の優先カテゴリ＝テント。前回の改修は 2026-12-18 P11（9132276）。
+- **狙う語（qp-28d 2026-12-28 版）**: 夏 テント おすすめ 0・14・9.3位／夏用テント 0・6・12.0位／夏 テント 0・4・28.0位（関連: キャンプテント 2026 3・4.0位／テント 涼しい 2・11.5位／暑さ対策 テント 1・10.0位／ワンポールテント 夏 暑い 1・32.0位）。
+- **title は変更しない**: 本ログ上の title 変更が 2026-09-20（「夏テントおすすめ5選【2026年版】真夏でも涼しいファミリーテントを比較」）と 2026-12-18 P11 の累計2回に達しているため。title の「5選」と食い違わないよう、追加モデルは「家族用5選」とは別の H2「人数・タイプ別に追加で比べたい夏テント3モデル」（第6〜8位）として置いた。
+- **競合（WebSearch「夏 テント おすすめ」上位3件）**: biglobe くらし（夏向けテント30件・海の日よけ中心）・BE-PAL（夏におすすめのテント14選：ファミリー／ソロ区分、遮光生地・オールメッシュ＋タープ・ノーマル＋タープの室内温度検証、タープ紹介）・ランク王（夏用の涼しいテント10選：サーカスTC・タフスクリーン2ルームハウス等、タープ併用の H2）。自ページに無かったもの＝**掲載モデル数（5 vs 10〜14）、人数別（ソロ・ファミリー）の区分、遮光・メッシュの有無を並べた比較、タープ・扇風機・コットへの導線、遮光の効果を示す数値**。
+- **埋めた差**: description 差し替え（価格なし・8製品・ダークルーム／メッシュインナー／TC）。冒頭に数値入りの答え（LDX＋ 耐水圧フライ約3,000mm・TIMBER RIDGE 4面ドア・TriArc 2,500mm、BE-PAL 検証の遮光生地テント28.81℃ vs オールメッシュ＋タープ30.9℃）→ QuickPickMdx（LDX＋・TIMBER RIDGE・TriArc。affiliateUrl・amazonAsin は既存カード／camp-tent-recommend のカードからコピー）→ family-summer-large-tent・family-camp-tent・tent-size-beginner-guide との役割の違い1文。H2「人数別に選ぶ夏テント：ソロ・デュオ・ファミリー」（表）／H2「遮光・メッシュ・TC素材の有無で比べる夏テント8製品」（○×表・未確認は「—」）。商品を5→8モデル（TIMBER RIDGE ツールームテント＝メッシュインナー型、テンマクデザイン サーカスTC DX+＝TC型、コールマン ツーリングドーム/SDX＝全面メッシュインナー型。遮光型は既存の LDX＋。カードは camp-tent-recommend／duo-tent／solo-tent-overall からコピー。在庫は card-name-check・amazon-asin-check の直近巡回値で確認：TIMBER 楽天 qty=83（12/28）、サーカスTC DX+ Amazon 在庫あり（12/21）、SDX Amazon 在庫あり（12/12）。VASTLAND TCティピー ソロは Amazon 在庫切れ（12/12）のため不採用）。比較表・数値比較表・まとめ表に3行追加。H2「夏テントと合わせたい道具：タープ・扇風機・コット」（camp-tarp-beginner・large-tarp-recommend・camp-fan-summer・family-camp-cot・solo-camp-cot へ）。FAQ 2問追加（ダークルームは涼しいか／ソロ・デュオの夏テント）、TC の問を書き換え。
+- **TC の記述のずれを解消**: 旧 FAQ「TC素材は秋〜春が特に適している」と本文「TC は涼しさ最強クラス」を、販売ページの特長（遮光性と通気性の両立）に合わせて「夏に使える・ただし重く乾きにくい」に統一し、本文の「涼しさ最強クラス」は「日差しと熱気の両方に対策できる組み合わせ」に改めた。
+- **内部リンク**: 本文→ camp-tent-recommend（テントのハブ H04・既存）・family-camp-tent・family-summer-large-tent・tent-size-beginner-guide・solo-tent-overall・duo-tent・one-pole-tent。被リンク追記: tent-size-beginner-guide の「他の記事で比べる」に1行（カード・updatedAt 不変）。camp-tent-recommend・family-camp-tent・family-summer-large-tent からは既存リンクあり。
+- **不変**: 既存5カードの affiliateUrl・amazonAsin・価格、thumbnail。updatedAt は 2027-01-02。
+- **効果測定**: 2027-01-23 前後に3語の順位と記事の28日値を比較する。1月は季節外れで表示回数が減りうるため、**表示回数ではなく順位で評価する**。
+
+---
+
 ## 2027-01-02 順位押し上げ：ortlieb-backpack（campkit-20270102-P08）
 
 - **改修前（GSC 28日・タスク定義の値）**: 表示 616・クリック 27・平均 8.5 位。
